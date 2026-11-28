@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:IjDgZVUR",
- "updatedAt": "2026-11-28T08:09:49Z",
+ "updatedAt": "2026-11-28T17:17:20Z",
  "sources": [
   "lichess"
  ],
@@ -24,57 +24,57 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=7yApvMe9I2V1.webp&w=800&sig=b48e41203002365e7252f1dc0e44f2c070305f6e",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1795611600000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
+    "name": "Round 2",
     "startsAt": 1795698000000,
     "finished": true
    },
    {
-    "name": "Ronda 3",
+    "name": "Round 3",
     "startsAt": 1795784400000,
     "finished": true
    },
    {
-    "name": "Ronda 4",
+    "name": "Round 4",
     "startsAt": 1795870800000,
     "finished": null
    },
    {
-    "name": "Ronda 5",
+    "name": "Round 5",
     "startsAt": 1795942800000,
     "finished": null
    },
    {
-    "name": "Ronda 6",
+    "name": "Round 6",
     "startsAt": 1804683600000,
     "finished": null
    },
    {
-    "name": "Ronda 7",
+    "name": "Round 7",
     "startsAt": 1804770000000,
     "finished": null
    },
    {
-    "name": "Ronda 8",
+    "name": "Round 8",
     "startsAt": 1804842000000,
     "finished": null
    },
    {
-    "name": "Ronda 9",
+    "name": "Round 9",
     "startsAt": 1804863600000,
     "finished": null
    },
    {
-    "name": "Ronda 10",
+    "name": "Round 10",
     "startsAt": 1804942800000,
     "finished": null
    },
    {
-    "name": "Ronda 11",
+    "name": "Round 11",
     "startsAt": 1805014800000,
     "finished": null
    }
@@ -83,10 +83,68 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.denis-kadric",
+   "participantId": "p.valentin-baidetskyi",
    "participantType": "person",
    "stats": {
     "RANK": 1,
+    "PTS": 3.5,
+    "ELO": 2484,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.valentin-baidetskyi",
+    "name": {
+     "full": "Valentin Baidetskyi"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Mayrhofen Zell/Zillertal",
+    "performance": {
+     "rating": 2691,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.jakob-leon-pajeken",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 3.5,
+    "ELO": 2484,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.jakob-leon-pajeken",
+    "name": {
+     "full": "Jakob Leon Pajeken"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Malerei Edlinger Rapid Feffernitz",
+    "performance": {
+     "rating": 2754,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.denis-kadric",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
     "PTS": 3.0,
     "ELO": 2535,
     "GP": 3
@@ -111,11 +169,40 @@
    }
   },
   {
-   "rank": 2,
+   "rank": 4,
+   "participantId": "p.raja-rithvik-r",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.0,
+    "ELO": 2519,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.raja-rithvik-r",
+    "name": {
+     "full": "Raja Rithvik R"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Pinggau-Friedberg",
+    "performance": {
+     "rating": 2545,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
    "participantId": "p.maximilian-berchtenbreiter",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
+    "RANK": 5,
     "PTS": 3.0,
     "ELO": 2451,
     "GP": 3
@@ -140,14 +227,102 @@
    }
   },
   {
-   "rank": 3,
+   "rank": 6,
+   "participantId": "p.alexander-krastev",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 3.0,
+    "ELO": 2432,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.alexander-krastev",
+    "name": {
+     "full": "Alexander Krastev"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SV - Das Wien - St. Veit",
+    "performance": {
+     "rating": 2599,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.viktor-erdos",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "PTS": 2.5,
+    "ELO": 2566,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.viktor-erdos",
+    "name": {
+     "full": "Viktor Erdos"
+    },
+    "nationalities": [
+     "HU"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Pinggau-Friedberg",
+    "performance": {
+     "rating": 2449,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.leonardo-costa.2008",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 2.5,
+    "ELO": 2557,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.leonardo-costa.2008",
+    "name": {
+     "full": "Leonardo Costa"
+    },
+    "birthDate": "2008",
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "SK Austria Wien",
+    "performance": {
+     "rating": 2518,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
    "participantId": "p.rainer-buhmann",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
+    "RANK": 9,
     "PTS": 2.5,
     "ELO": 2546,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.rainer-buhmann",
@@ -163,17 +338,17 @@
    "extra": {
     "team": "SK Austria Wien",
     "performance": {
-     "rating": 2664,
-     "isUncertain": true
+     "rating": 2483,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 4,
+   "rank": 10,
    "participantId": "p.jergus-pechac",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 10,
     "PTS": 2.5,
     "ELO": 2543,
     "GP": 3
@@ -198,77 +373,19 @@
    }
   },
   {
-   "rank": 5,
-   "participantId": "p.raja-rithvik-r",
+   "rank": 11,
+   "participantId": "p.ruben-gideon-koellner",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
+    "RANK": 11,
     "PTS": 2.5,
-    "ELO": 2519,
-    "GP": 3
+    "ELO": 2526,
+    "GP": 4
    },
    "person": {
-    "id": "p.raja-rithvik-r",
+    "id": "p.ruben-gideon-koellner",
     "name": {
-     "full": "Raja Rithvik R"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Pinggau-Friedberg",
-    "performance": {
-     "rating": 2588,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 6,
-   "participantId": "p.valentin-baidetskyi",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 2.5,
-    "ELO": 2484,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.valentin-baidetskyi",
-    "name": {
-     "full": "Valentin Baidetskyi"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Mayrhofen Zell/Zillertal",
-    "performance": {
-     "rating": 2638,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 7,
-   "participantId": "p.jakob-leon-pajeken",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "PTS": 2.5,
-    "ELO": 2484,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.jakob-leon-pajeken",
-    "name": {
-     "full": "Jakob Leon Pajeken"
+     "full": "Ruben Gideon Koellner"
     },
     "nationalities": [
      "DE"
@@ -277,19 +394,106 @@
     "title": "IM"
    },
    "extra": {
-    "team": "Malerei Edlinger Rapid Feffernitz",
+    "team": "SV - Das Wien - St. Veit",
     "performance": {
-     "rating": 2723,
-     "isUncertain": true
+     "rating": 2619,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 8,
+   "rank": 12,
+   "participantId": "p.nikita-meshkovs",
+   "participantType": "person",
+   "stats": {
+    "RANK": 12,
+    "PTS": 2.5,
+    "ELO": 2518,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.nikita-meshkovs",
+    "name": {
+     "full": "Nikita Meshkovs"
+    },
+    "nationalities": [
+     "LV"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Malerei Edlinger Rapid Feffernitz",
+    "performance": {
+     "rating": 2609,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 13,
+   "participantId": "p.yuri-solodovnichenko",
+   "participantType": "person",
+   "stats": {
+    "RANK": 13,
+    "PTS": 2.5,
+    "ELO": 2500,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.yuri-solodovnichenko",
+    "name": {
+     "full": "Yuri Solodovnichenko"
+    },
+    "nationalities": [
+     "UA"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "SV - Das Wien - St. Veit",
+    "performance": {
+     "rating": 2599,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 14,
+   "participantId": "p.marco-baldauf",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 2.5,
+    "ELO": 2435,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.marco-baldauf",
+    "name": {
+     "full": "Marco Baldauf"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Schach ohne Grenzen",
+    "performance": {
+     "rating": 2608,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 15,
    "participantId": "p.david-berczes",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
+    "RANK": 15,
     "PTS": 2.5,
     "ELO": 2341,
     "GP": 3
@@ -314,11 +518,11 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 16,
    "participantId": "p.benedikt-huber",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
+    "RANK": 16,
     "PTS": 2.5,
     "ELO": 2308,
     "GP": 3
@@ -343,11 +547,11 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 17,
    "participantId": "p.aditya-mittal.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
+    "RANK": 17,
     "PTS": 2.0,
     "ELO": 2616,
     "GP": 3
@@ -373,11 +577,11 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 18,
    "participantId": "p.suri-vaibhav",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 18,
     "PTS": 2.0,
     "ELO": 2569,
     "GP": 3
@@ -402,43 +606,43 @@
    }
   },
   {
-   "rank": 12,
-   "participantId": "p.viktor-erdos",
+   "rank": 19,
+   "participantId": "p.felix-blohberger",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 19,
     "PTS": 2.0,
-    "ELO": 2566,
-    "GP": 3
+    "ELO": 2553,
+    "GP": 4
    },
    "person": {
-    "id": "p.viktor-erdos",
+    "id": "p.felix-blohberger",
     "name": {
-     "full": "Viktor Erdos"
+     "full": "Felix Blohberger"
     },
     "nationalities": [
-     "HU"
+     "AT"
     ],
     "isCuban": false,
     "title": "GM"
    },
    "extra": {
-    "team": "Pinggau-Friedberg",
+    "team": "1. SK Ottakring",
     "performance": {
-     "rating": 2436,
-     "isUncertain": true
+     "rating": 2497,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 13,
+   "rank": 20,
    "participantId": "p.peter-michalik",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 20,
     "PTS": 2.0,
     "ELO": 2534,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.peter-michalik",
@@ -454,17 +658,17 @@
    "extra": {
     "team": "Mayrhofen Zell/Zillertal",
     "performance": {
-     "rating": 2598,
-     "isUncertain": true
+     "rating": 2456,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 14,
+   "rank": 21,
    "participantId": "p.robert-markus",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 21,
     "PTS": 2.0,
     "ELO": 2531,
     "GP": 3
@@ -489,40 +693,40 @@
    }
   },
   {
-   "rank": 15,
-   "participantId": "p.ruben-gideon-koellner",
+   "rank": 22,
+   "participantId": "p.vitaly-kunin",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 22,
     "PTS": 2.0,
-    "ELO": 2526,
-    "GP": 3
+    "ELO": 2506,
+    "GP": 4
    },
    "person": {
-    "id": "p.ruben-gideon-koellner",
+    "id": "p.vitaly-kunin",
     "name": {
-     "full": "Ruben Gideon Koellner"
+     "full": "Vitaly Kunin"
     },
     "nationalities": [
      "DE"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "GM"
    },
    "extra": {
-    "team": "SV - Das Wien - St. Veit",
+    "team": "Malerei Edlinger Rapid Feffernitz",
     "performance": {
-     "rating": 2684,
-     "isUncertain": true
+     "rating": 2479,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 16,
+   "rank": 23,
    "participantId": "p.david-shengelia",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 23,
     "PTS": 2.0,
     "ELO": 2503,
     "GP": 3
@@ -547,11 +751,11 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 24,
    "participantId": "p.konstantin-peyrer",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 24,
     "PTS": 2.0,
     "ELO": 2498,
     "GP": 3
@@ -576,11 +780,69 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 25,
+   "participantId": "p.ivan-ivanisevic",
+   "participantType": "person",
+   "stats": {
+    "RANK": 25,
+    "PTS": 2.0,
+    "ELO": 2493,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.ivan-ivanisevic",
+    "name": {
+     "full": "Ivan Ivanisevic"
+    },
+    "nationalities": [
+     "RS"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Pinggau-Friedberg",
+    "performance": {
+     "rating": 2270,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 26,
+   "participantId": "p.michael-prusikin",
+   "participantType": "person",
+   "stats": {
+    "RANK": 26,
+    "PTS": 2.0,
+    "ELO": 2484,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.michael-prusikin",
+    "name": {
+     "full": "Michael Prusikin"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Schach ohne Grenzen",
+    "performance": {
+     "rating": 2408,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 27,
    "participantId": "p.leon-mons",
    "participantType": "person",
    "stats": {
-    "RANK": 18,
+    "RANK": 27,
     "PTS": 2.0,
     "ELO": 2475,
     "GP": 3
@@ -605,11 +867,11 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 28,
    "participantId": "p.georgii-arzumanian",
    "participantType": "person",
    "stats": {
-    "RANK": 19,
+    "RANK": 28,
     "PTS": 2.0,
     "ELO": 2464,
     "GP": 3
@@ -634,72 +896,43 @@
    }
   },
   {
-   "rank": 20,
-   "participantId": "p.marco-baldauf",
+   "rank": 29,
+   "participantId": "p.peter-schreiner",
    "participantType": "person",
    "stats": {
-    "RANK": 20,
+    "RANK": 29,
     "PTS": 2.0,
-    "ELO": 2435,
+    "ELO": 2415,
     "GP": 3
    },
    "person": {
-    "id": "p.marco-baldauf",
+    "id": "p.peter-schreiner",
     "name": {
-     "full": "Marco Baldauf"
+     "full": "Peter Schreiner"
     },
     "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Schach ohne Grenzen",
-    "performance": {
-     "rating": 2625,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 21,
-   "participantId": "p.alexander-krastev",
-   "participantType": "person",
-   "stats": {
-    "RANK": 21,
-    "PTS": 2.0,
-    "ELO": 2432,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.alexander-krastev",
-    "name": {
-     "full": "Alexander Krastev"
-    },
-    "nationalities": [
-     "DE"
+     "AT"
     ],
     "isCuban": false,
     "title": "IM"
    },
    "extra": {
-    "team": "SV - Das Wien - St. Veit",
+    "team": "Malerei Edlinger Rapid Feffernitz",
     "performance": {
-     "rating": 2563,
+     "rating": 2436,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 22,
+   "rank": 30,
    "participantId": "p.adrian-gschnitzer",
    "participantType": "person",
    "stats": {
-    "RANK": 22,
+    "RANK": 30,
     "PTS": 2.0,
     "ELO": 2406,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.adrian-gschnitzer",
@@ -715,20 +948,20 @@
    "extra": {
     "team": "LL-resources Fürstenfeld/TSV Hartberg",
     "performance": {
-     "rating": 2536,
-     "isUncertain": true
+     "rating": 2432,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 23,
+   "rank": 31,
    "participantId": "p.peter-lizak",
    "participantType": "person",
    "stats": {
-    "RANK": 23,
+    "RANK": 31,
     "PTS": 2.0,
     "ELO": 2388,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.peter-lizak",
@@ -744,17 +977,133 @@
    "extra": {
     "team": "Data Technology Pressbaum / Eichgraben",
     "performance": {
-     "rating": 2624,
+     "rating": 2501,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 32,
+   "participantId": "p.oliver-lehner",
+   "participantType": "person",
+   "stats": {
+    "RANK": 32,
+    "PTS": 2.0,
+    "ELO": 2382,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.oliver-lehner",
+    "name": {
+     "full": "Oliver Lehner"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Schachklub Schwaz",
+    "performance": {
+     "rating": 2490,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 33,
+   "participantId": "p.christoph-renner",
+   "participantType": "person",
+   "stats": {
+    "RANK": 33,
+    "PTS": 2.0,
+    "ELO": 2313,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.christoph-renner",
+    "name": {
+     "full": "Christoph Renner"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SV Sparkasse Grieskirchen",
+    "performance": {
+     "rating": 2378,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 34,
+   "participantId": "p.julian-leitgeb",
+   "participantType": "person",
+   "stats": {
+    "RANK": 34,
+    "PTS": 2.0,
+    "ELO": 2265,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.julian-leitgeb",
+    "name": {
+     "full": "Julian Leitgeb"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "LL-resources Fürstenfeld/TSV Hartberg",
+    "performance": {
+     "rating": 2383,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 35,
+   "participantId": "p.fabian-platzgummer",
+   "participantType": "person",
+   "stats": {
+    "RANK": 35,
+    "PTS": 2.0,
+    "ELO": 2255,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.fabian-platzgummer",
+    "name": {
+     "full": "Fabian Platzgummer"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Mayrhofen Zell/Zillertal",
+    "performance": {
+     "rating": 2251,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 24,
+   "rank": 36,
    "participantId": "p.liviu-dieter-nisipeanu",
    "participantType": "person",
    "stats": {
-    "RANK": 24,
+    "RANK": 36,
     "PTS": 1.5,
     "ELO": 2582,
     "GP": 3
@@ -779,21 +1128,20 @@
    }
   },
   {
-   "rank": 25,
-   "participantId": "p.leonardo-costa.2008",
+   "rank": 37,
+   "participantId": "p.dennis-wagner",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 37,
     "PTS": 1.5,
-    "ELO": 2557,
-    "GP": 3
+    "ELO": 2577,
+    "GP": 4
    },
    "person": {
-    "id": "p.leonardo-costa.2008",
+    "id": "p.dennis-wagner",
     "name": {
-     "full": "Leonardo Costa"
+     "full": "Dennis Wagner"
     },
-    "birthDate": "2008",
     "nationalities": [
      "DE"
     ],
@@ -803,75 +1151,17 @@
    "extra": {
     "team": "SK Austria Wien",
     "performance": {
-     "rating": 2431,
-     "isUncertain": true
+     "rating": 2348,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 26,
-   "participantId": "p.felix-blohberger",
-   "participantType": "person",
-   "stats": {
-    "RANK": 26,
-    "PTS": 1.5,
-    "ELO": 2553,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.felix-blohberger",
-    "name": {
-     "full": "Felix Blohberger"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "1. SK Ottakring",
-    "performance": {
-     "rating": 2518,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 27,
-   "participantId": "p.nikita-meshkovs",
-   "participantType": "person",
-   "stats": {
-    "RANK": 27,
-    "PTS": 1.5,
-    "ELO": 2518,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.nikita-meshkovs",
-    "name": {
-     "full": "Nikita Meshkovs"
-    },
-    "nationalities": [
-     "LV"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Malerei Edlinger Rapid Feffernitz",
-    "performance": {
-     "rating": 2548,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 28,
+   "rank": 38,
    "participantId": "p.roven-vogel",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
+    "RANK": 38,
     "PTS": 1.5,
     "ELO": 2515,
     "GP": 3
@@ -896,69 +1186,11 @@
    }
   },
   {
-   "rank": 29,
-   "participantId": "p.yuri-solodovnichenko",
-   "participantType": "person",
-   "stats": {
-    "RANK": 29,
-    "PTS": 1.5,
-    "ELO": 2500,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.yuri-solodovnichenko",
-    "name": {
-     "full": "Yuri Solodovnichenko"
-    },
-    "nationalities": [
-     "UA"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "SV - Das Wien - St. Veit",
-    "performance": {
-     "rating": 2532,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 30,
-   "participantId": "p.michael-prusikin",
-   "participantType": "person",
-   "stats": {
-    "RANK": 30,
-    "PTS": 1.5,
-    "ELO": 2484,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.michael-prusikin",
-    "name": {
-     "full": "Michael Prusikin"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Schach ohne Grenzen",
-    "performance": {
-     "rating": 2400,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 31,
+   "rank": 39,
    "participantId": "p.matej-sebenik",
    "participantType": "person",
    "stats": {
-    "RANK": 31,
+    "RANK": 39,
     "PTS": 1.5,
     "ELO": 2484,
     "GP": 2
@@ -983,11 +1215,69 @@
    }
   },
   {
-   "rank": 32,
+   "rank": 40,
+   "participantId": "p.yevgeniy-roshka",
+   "participantType": "person",
+   "stats": {
+    "RANK": 40,
+    "PTS": 1.5,
+    "ELO": 2482,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.yevgeniy-roshka",
+    "name": {
+     "full": "Yevgeniy Roshka"
+    },
+    "nationalities": [
+     "UA"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "LL-resources Fürstenfeld/TSV Hartberg",
+    "performance": {
+     "rating": 2617,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 41,
+   "participantId": "p.rafal-antoniewski",
+   "participantType": "person",
+   "stats": {
+    "RANK": 41,
+    "PTS": 1.5,
+    "ELO": 2454,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.rafal-antoniewski",
+    "name": {
+     "full": "Rafal Antoniewski"
+    },
+    "nationalities": [
+     "PL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "SV - Das Wien - St. Veit",
+    "performance": {
+     "rating": 2395,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 42,
    "participantId": "p.sanjin-culum",
    "participantType": "person",
    "stats": {
-    "RANK": 32,
+    "RANK": 42,
     "PTS": 1.5,
     "ELO": 2452,
     "GP": 4
@@ -1012,11 +1302,40 @@
    }
   },
   {
-   "rank": 33,
+   "rank": 43,
+   "participantId": "p.andreas-diermair",
+   "participantType": "person",
+   "stats": {
+    "RANK": 43,
+    "PTS": 1.5,
+    "ELO": 2441,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.andreas-diermair",
+    "name": {
+     "full": "Andreas Diermair"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Malerei Edlinger Rapid Feffernitz",
+    "performance": {
+     "rating": 2450,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 44,
    "participantId": "p.tim-janzelj",
    "participantType": "person",
    "stats": {
-    "RANK": 33,
+    "RANK": 44,
     "PTS": 1.5,
     "ELO": 2438,
     "GP": 4
@@ -1041,14 +1360,72 @@
    }
   },
   {
-   "rank": 34,
+   "rank": 45,
+   "participantId": "p.peter-balint",
+   "participantType": "person",
+   "stats": {
+    "RANK": 45,
+    "PTS": 1.5,
+    "ELO": 2434,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.peter-balint",
+    "name": {
+     "full": "Peter Balint"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "1. SK Ottakring",
+    "performance": {
+     "rating": 2359,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 46,
+   "participantId": "p.lukas-leisch",
+   "participantType": "person",
+   "stats": {
+    "RANK": 46,
+    "PTS": 1.5,
+    "ELO": 2422,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.lukas-leisch",
+    "name": {
+     "full": "Lukas Leisch"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SV Sparkasse Grieskirchen",
+    "performance": {
+     "rating": 2432,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 47,
    "participantId": "p.robert-ernst",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
+    "RANK": 47,
     "PTS": 1.5,
     "ELO": 2413,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.robert-ernst",
@@ -1064,17 +1441,46 @@
    "extra": {
     "team": "Data Technology Pressbaum / Eichgraben",
     "performance": {
-     "rating": 2500,
-     "isUncertain": true
+     "rating": 2417,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 35,
+   "rank": 48,
+   "participantId": "p.tadej-sakelsek",
+   "participantType": "person",
+   "stats": {
+    "RANK": 48,
+    "PTS": 1.5,
+    "ELO": 2407,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.tadej-sakelsek",
+    "name": {
+     "full": "Tadej Sakelsek"
+    },
+    "nationalities": [
+     "SI"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SV Gamlitz",
+    "performance": {
+     "rating": 2382,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 49,
    "participantId": "p.domen-tisaj",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
+    "RANK": 49,
     "PTS": 1.5,
     "ELO": 2397,
     "GP": 3
@@ -1099,11 +1505,40 @@
    }
   },
   {
-   "rank": 36,
+   "rank": 50,
+   "participantId": "p.petr-haba",
+   "participantType": "person",
+   "stats": {
+    "RANK": 50,
+    "PTS": 1.5,
+    "ELO": 2385,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.petr-haba",
+    "name": {
+     "full": "Petr Haba"
+    },
+    "nationalities": [
+     "CZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "SV Sparkasse Grieskirchen",
+    "performance": {
+     "rating": 2402,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 51,
    "participantId": "p.max-hess",
    "participantType": "person",
    "stats": {
-    "RANK": 36,
+    "RANK": 51,
     "PTS": 1.5,
     "ELO": 2384,
     "GP": 3
@@ -1128,14 +1563,14 @@
    }
   },
   {
-   "rank": 37,
+   "rank": 52,
    "participantId": "p.mario-schachinger",
    "participantType": "person",
    "stats": {
-    "RANK": 37,
+    "RANK": 52,
     "PTS": 1.5,
     "ELO": 2373,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.mario-schachinger",
@@ -1151,20 +1586,20 @@
    "extra": {
     "team": "SV - Das Wien - St. Veit",
     "performance": {
-     "rating": 2400,
-     "isUncertain": true
+     "rating": 2291,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 38,
+   "rank": 53,
    "participantId": "p.alexander-belezky",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 53,
     "PTS": 1.5,
     "ELO": 2310,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.alexander-belezky",
@@ -1180,46 +1615,17 @@
    "extra": {
     "team": "SV Sparkasse Grieskirchen",
     "performance": {
-     "rating": 2399,
-     "isUncertain": true
+     "rating": 2320,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 39,
-   "participantId": "p.julian-leitgeb",
-   "participantType": "person",
-   "stats": {
-    "RANK": 39,
-    "PTS": 1.5,
-    "ELO": 2265,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.julian-leitgeb",
-    "name": {
-     "full": "Julian Leitgeb"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "LL-resources Fürstenfeld/TSV Hartberg",
-    "performance": {
-     "rating": 2342,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 40,
+   "rank": 54,
    "participantId": "p.daniel-koelber",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 54,
     "PTS": 1.5,
     "ELO": 2227,
     "GP": 2
@@ -1243,11 +1649,11 @@
    }
   },
   {
-   "rank": 41,
+   "rank": 55,
    "participantId": "p.thomas-lentrodt",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 55,
     "PTS": 1.5,
     "ELO": 2216,
     "GP": 3
@@ -1272,11 +1678,11 @@
    }
   },
   {
-   "rank": 42,
+   "rank": 56,
    "participantId": "p.mietek-bakalarz",
    "participantType": "person",
    "stats": {
-    "RANK": 42,
+    "RANK": 56,
     "PTS": 1.5,
     "ELO": 2165,
     "GP": 2
@@ -1301,40 +1707,11 @@
    }
   },
   {
-   "rank": 43,
-   "participantId": "p.dennis-wagner",
-   "participantType": "person",
-   "stats": {
-    "RANK": 43,
-    "PTS": 1.0,
-    "ELO": 2577,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.dennis-wagner",
-    "name": {
-     "full": "Dennis Wagner"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "SK Austria Wien",
-    "performance": {
-     "rating": 2301,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 44,
+   "rank": 57,
    "participantId": "p.lorenzo-lodici",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 57,
     "PTS": 1.0,
     "ELO": 2565,
     "GP": 3
@@ -1359,164 +1736,78 @@
    }
   },
   {
-   "rank": 45,
-   "participantId": "p.vitaly-kunin",
+   "rank": 58,
+   "participantId": "p.bennet-hagner",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
+    "RANK": 58,
     "PTS": 1.0,
-    "ELO": 2506,
-    "GP": 3
+    "ELO": 2462,
+    "GP": 4
    },
    "person": {
-    "id": "p.vitaly-kunin",
+    "id": "p.bennet-hagner",
     "name": {
-     "full": "Vitaly Kunin"
+     "full": "Bennet Hagner"
     },
     "nationalities": [
      "DE"
     ],
     "isCuban": false,
-    "title": "GM"
+    "title": "IM"
    },
    "extra": {
-    "team": "Malerei Edlinger Rapid Feffernitz",
+    "team": "Schachklub Schwaz",
     "performance": {
-     "rating": 2384,
-     "isUncertain": true
+     "rating": 2299,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 46,
-   "participantId": "p.ivan-ivanisevic",
+   "rank": 59,
+   "participantId": "p.anastasiia-hnatyshyn.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 59,
     "PTS": 1.0,
-    "ELO": 2493,
-    "GP": 3
+    "ELO": 2462,
+    "GP": 4
    },
    "person": {
-    "id": "p.ivan-ivanisevic",
+    "id": "p.anastasiia-hnatyshyn.2010",
     "name": {
-     "full": "Ivan Ivanisevic"
+     "full": "Anastasiia Hnatyshyn"
     },
-    "nationalities": [
-     "RS"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Pinggau-Friedberg",
-    "performance": {
-     "rating": 2100,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 47,
-   "participantId": "p.yevgeniy-roshka",
-   "participantType": "person",
-   "stats": {
-    "RANK": 47,
-    "PTS": 1.0,
-    "ELO": 2482,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.yevgeniy-roshka",
-    "name": {
-     "full": "Yevgeniy Roshka"
-    },
+    "birthDate": "2010",
     "nationalities": [
      "UA"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "WFM"
    },
    "extra": {
     "team": "LL-resources Fürstenfeld/TSV Hartberg",
     "performance": {
-     "rating": 3083,
-     "isUncertain": true
+     "rating": 2264,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 48,
-   "participantId": "p.rafal-antoniewski",
+   "rank": 60,
+   "participantId": "p.laurenz-borrmann",
    "participantType": "person",
    "stats": {
-    "RANK": 48,
+    "RANK": 60,
     "PTS": 1.0,
-    "ELO": 2454,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.rafal-antoniewski",
-    "name": {
-     "full": "Rafal Antoniewski"
-    },
-    "nationalities": [
-     "PL"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "SV - Das Wien - St. Veit",
-    "performance": {
-     "rating": 2390,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 49,
-   "participantId": "p.andreas-diermair",
-   "participantType": "person",
-   "stats": {
-    "RANK": 49,
-    "PTS": 1.0,
-    "ELO": 2441,
+    "ELO": 2431,
     "GP": 1
    },
    "person": {
-    "id": "p.andreas-diermair",
+    "id": "p.laurenz-borrmann",
     "name": {
-     "full": "Andreas Diermair"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Malerei Edlinger Rapid Feffernitz",
-    "performance": {
-     "rating": 3173,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 50,
-   "participantId": "p.peter-balint",
-   "participantType": "person",
-   "stats": {
-    "RANK": 50,
-    "PTS": 1.0,
-    "ELO": 2434,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.peter-balint",
-    "name": {
-     "full": "Peter Balint"
+     "full": "Laurenz Borrmann"
     },
     "nationalities": [
      "AT"
@@ -1525,77 +1816,19 @@
     "title": "IM"
    },
    "extra": {
-    "team": "1. SK Ottakring",
+    "team": "SK Austria Wien",
     "performance": {
-     "rating": 2309,
+     "rating": 2915,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 51,
-   "participantId": "p.lukas-leisch",
-   "participantType": "person",
-   "stats": {
-    "RANK": 51,
-    "PTS": 1.0,
-    "ELO": 2422,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.lukas-leisch",
-    "name": {
-     "full": "Lukas Leisch"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "SV Sparkasse Grieskirchen",
-    "performance": {
-     "rating": 2392,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 52,
-   "participantId": "p.peter-schreiner",
-   "participantType": "person",
-   "stats": {
-    "RANK": 52,
-    "PTS": 1.0,
-    "ELO": 2415,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.peter-schreiner",
-    "name": {
-     "full": "Peter Schreiner"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Malerei Edlinger Rapid Feffernitz",
-    "performance": {
-     "rating": 2348,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 53,
+   "rank": 61,
    "participantId": "p.jens-uwe-maiwald",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 61,
     "PTS": 1.0,
     "ELO": 2397,
     "GP": 2
@@ -1620,98 +1853,11 @@
    }
   },
   {
-   "rank": 54,
-   "participantId": "p.petr-haba",
-   "participantType": "person",
-   "stats": {
-    "RANK": 54,
-    "PTS": 1.0,
-    "ELO": 2385,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.petr-haba",
-    "name": {
-     "full": "Petr Haba"
-    },
-    "nationalities": [
-     "CZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "SV Sparkasse Grieskirchen",
-    "performance": {
-     "rating": 2376,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 55,
-   "participantId": "p.oliver-lehner",
-   "participantType": "person",
-   "stats": {
-    "RANK": 55,
-    "PTS": 1.0,
-    "ELO": 2382,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.oliver-lehner",
-    "name": {
-     "full": "Oliver Lehner"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Schachklub Schwaz",
-    "performance": {
-     "rating": 2347,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 56,
-   "participantId": "p.christoph-renner",
-   "participantType": "person",
-   "stats": {
-    "RANK": 56,
-    "PTS": 1.0,
-    "ELO": 2313,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.christoph-renner",
-    "name": {
-     "full": "Christoph Renner"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "SV Sparkasse Grieskirchen",
-    "performance": {
-     "rating": 2255,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 57,
+   "rank": 62,
    "participantId": "p.zigurds-lanka",
    "participantType": "person",
    "stats": {
-    "RANK": 57,
+    "RANK": 62,
     "PTS": 1.0,
     "ELO": 2296,
     "GP": 2
@@ -1736,11 +1882,11 @@
    }
   },
   {
-   "rank": 58,
+   "rank": 63,
    "participantId": "p.florentin-stickler",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 63,
     "PTS": 1.0,
     "ELO": 2286,
     "GP": 3
@@ -1765,40 +1911,11 @@
    }
   },
   {
-   "rank": 59,
-   "participantId": "p.fabian-platzgummer",
-   "participantType": "person",
-   "stats": {
-    "RANK": 59,
-    "PTS": 1.0,
-    "ELO": 2255,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.fabian-platzgummer",
-    "name": {
-     "full": "Fabian Platzgummer"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Mayrhofen Zell/Zillertal",
-    "performance": {
-     "rating": 2109,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 60,
+   "rank": 64,
    "participantId": "p.andreas-ciolek",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 64,
     "PTS": 1.0,
     "ELO": 2225,
     "GP": 2
@@ -1823,11 +1940,11 @@
    }
   },
   {
-   "rank": 61,
+   "rank": 65,
    "participantId": "p.moriz-binder",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 65,
     "PTS": 1.0,
     "ELO": 2212,
     "GP": 3
@@ -1851,14 +1968,14 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 66,
    "participantId": "p.marco-stagl",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 66,
     "PTS": 1.0,
     "ELO": 2162,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.marco-stagl",
@@ -1873,17 +1990,46 @@
    "extra": {
     "team": "SV Gamlitz",
     "performance": {
-     "rating": 2033,
+     "rating": 1982,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 63,
+   "rank": 67,
+   "participantId": "p.gerald-hechl",
+   "participantType": "person",
+   "stats": {
+    "RANK": 67,
+    "PTS": 1.0,
+    "ELO": 2141,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.gerald-hechl",
+    "name": {
+     "full": "Gerald Hechl"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Data Technology Pressbaum / Eichgraben",
+    "performance": {
+     "rating": 2288,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 68,
    "participantId": "p.richard-singer",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 68,
     "PTS": 1.0,
     "ELO": 2132,
     "GP": 2
@@ -1908,14 +2054,14 @@
    }
   },
   {
-   "rank": 64,
+   "rank": 69,
    "participantId": "p.klaus-de-francesco",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 69,
     "PTS": 1.0,
     "ELO": 2115,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.klaus-de-francesco",
@@ -1931,108 +2077,49 @@
    "extra": {
     "team": "Schachklub Schwaz",
     "performance": {
-     "rating": 3153,
+     "rating": 2392,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 65,
-   "participantId": "p.bennet-hagner",
+   "rank": 70,
+   "participantId": "p.milos-perunovic",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 70,
     "PTS": 0.5,
-    "ELO": 2462,
-    "GP": 3
+    "ELO": 2504,
+    "GP": 1
    },
    "person": {
-    "id": "p.bennet-hagner",
+    "id": "p.milos-perunovic",
     "name": {
-     "full": "Bennet Hagner"
+     "full": "Milos Perunovic"
     },
     "nationalities": [
-     "DE"
+     "RS"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "GM"
    },
    "extra": {
-    "team": "Schachklub Schwaz",
+    "team": "Pinggau-Friedberg",
     "performance": {
-     "rating": 2191,
+     "rating": 2265,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 66,
-   "participantId": "p.anastasiia-hnatyshyn.2010",
-   "participantType": "person",
-   "stats": {
-    "RANK": 66,
-    "PTS": 0.5,
-    "ELO": 2462,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.anastasiia-hnatyshyn.2010",
-    "name": {
-     "full": "Anastasiia Hnatyshyn"
-    },
-    "birthDate": "2010",
-    "nationalities": [
-     "UA"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "LL-resources Fürstenfeld/TSV Hartberg",
-    "performance": {
-     "rating": 2163,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 67,
-   "participantId": "p.tadej-sakelsek",
-   "participantType": "person",
-   "stats": {
-    "RANK": 67,
-    "PTS": 0.5,
-    "ELO": 2407,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.tadej-sakelsek",
-    "name": {
-     "full": "Tadej Sakelsek"
-    },
-    "nationalities": [
-     "SI"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "SV Gamlitz",
-    "performance": {
-     "rating": 2174,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 68,
+   "rank": 71,
    "participantId": "p.niklas-schmider",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 71,
     "PTS": 0.5,
     "ELO": 2398,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.niklas-schmider",
@@ -2048,17 +2135,17 @@
    "extra": {
     "team": "Schachklub Schwaz",
     "performance": {
-     "rating": 2210,
-     "isUncertain": true
+     "rating": 2180,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 69,
+   "rank": 72,
    "participantId": "p.jens-hirneise",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 72,
     "PTS": 0.5,
     "ELO": 2350,
     "GP": 3
@@ -2083,14 +2170,14 @@
    }
   },
   {
-   "rank": 70,
+   "rank": 73,
    "participantId": "p.matic-nareks",
    "participantType": "person",
    "stats": {
-    "RANK": 70,
+    "RANK": 73,
     "PTS": 0.5,
     "ELO": 2326,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.matic-nareks",
@@ -2106,20 +2193,20 @@
    "extra": {
     "team": "SV Gamlitz",
     "performance": {
-     "rating": 2543,
+     "rating": 2320,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 71,
+   "rank": 74,
    "participantId": "p.sandor-videki",
    "participantType": "person",
    "stats": {
-    "RANK": 71,
+    "RANK": 74,
     "PTS": 0.5,
     "ELO": 2322,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.sandor-videki",
@@ -2135,17 +2222,17 @@
    "extra": {
     "team": "Data Technology Pressbaum / Eichgraben",
     "performance": {
-     "rating": 2213,
-     "isUncertain": true
+     "rating": 2163,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 72,
+   "rank": 75,
    "participantId": "p.thomas-hoefelsauer",
    "participantType": "person",
    "stats": {
-    "RANK": 72,
+    "RANK": 75,
     "PTS": 0.5,
     "ELO": 2284,
     "GP": 1
@@ -2170,11 +2257,11 @@
    }
   },
   {
-   "rank": 73,
+   "rank": 76,
    "participantId": "p.stefan-salvenmoser",
    "participantType": "person",
    "stats": {
-    "RANK": 73,
+    "RANK": 76,
     "PTS": 0.5,
     "ELO": 2283,
     "GP": 3
@@ -2199,11 +2286,11 @@
    }
   },
   {
-   "rank": 74,
+   "rank": 77,
    "participantId": "p.ludwig-deglmann",
    "participantType": "person",
    "stats": {
-    "RANK": 74,
+    "RANK": 77,
     "PTS": 0.5,
     "ELO": 2197,
     "GP": 3
@@ -2228,11 +2315,11 @@
    }
   },
   {
-   "rank": 75,
+   "rank": 78,
    "participantId": "p.georg-fuchs",
    "participantType": "person",
    "stats": {
-    "RANK": 75,
+    "RANK": 78,
     "PTS": 0.5,
     "ELO": 2144,
     "GP": 2
@@ -2257,40 +2344,11 @@
    }
   },
   {
-   "rank": 76,
-   "participantId": "p.gerald-hechl",
-   "participantType": "person",
-   "stats": {
-    "RANK": 76,
-    "PTS": 0.5,
-    "ELO": 2141,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.gerald-hechl",
-    "name": {
-     "full": "Gerald Hechl"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Data Technology Pressbaum / Eichgraben",
-    "performance": {
-     "rating": 2206,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 77,
+   "rank": 79,
    "participantId": "p.herbert-benda",
    "participantType": "person",
    "stats": {
-    "RANK": 77,
+    "RANK": 79,
     "PTS": 0.5,
     "ELO": 2135,
     "GP": 2
@@ -2315,11 +2373,11 @@
    }
   },
   {
-   "rank": 78,
+   "rank": 80,
    "participantId": "p.werner-wandl",
    "participantType": "person",
    "stats": {
-    "RANK": 78,
+    "RANK": 80,
     "PTS": 0.5,
     "ELO": 1923,
     "GP": 1
@@ -2343,11 +2401,40 @@
    }
   },
   {
-   "rank": 79,
+   "rank": 81,
+   "participantId": "p.florian-schwabeneder",
+   "participantType": "person",
+   "stats": {
+    "RANK": 81,
+    "PTS": 0.0,
+    "ELO": 2421,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.florian-schwabeneder",
+    "name": {
+     "full": "Florian Schwabeneder"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SV Sparkasse Grieskirchen",
+    "performance": {
+     "rating": 1700,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 82,
    "participantId": "p.arthur-kruckenhauser",
    "participantType": "person",
    "stats": {
-    "RANK": 79,
+    "RANK": 82,
     "PTS": 0.0,
     "ELO": 2353,
     "GP": 1
@@ -2372,14 +2459,14 @@
    }
   },
   {
-   "rank": 80,
+   "rank": 83,
    "participantId": "p.hannes-ganaus",
    "participantType": "person",
    "stats": {
-    "RANK": 80,
+    "RANK": 83,
     "PTS": 0.0,
     "ELO": 2237,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.hannes-ganaus",
@@ -2395,17 +2482,17 @@
    "extra": {
     "team": "Data Technology Pressbaum / Eichgraben",
     "performance": {
-     "rating": 1597,
+     "rating": 1601,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 81,
+   "rank": 84,
    "participantId": "p.florian-schmidt",
    "participantType": "person",
    "stats": {
-    "RANK": 81,
+    "RANK": 84,
     "PTS": 0.0,
     "ELO": 1991,
     "GP": 1
@@ -2429,11 +2516,11 @@
    }
   },
   {
-   "rank": 82,
+   "rank": 85,
    "participantId": "p.marcus-hudec",
    "participantType": "person",
    "stats": {
-    "RANK": 82,
+    "RANK": 85,
     "PTS": 0.0,
     "ELO": 1927,
     "GP": 2
@@ -2454,6 +2541,29 @@
      "rating": 1498,
      "isUncertain": true
     }
+   }
+  },
+  {
+   "rank": 86,
+   "participantId": "p.daniel-yosuke-groessing",
+   "participantType": "person",
+   "stats": {
+    "RANK": 86,
+    "ELO": 2151,
+    "GP": 0
+   },
+   "person": {
+    "id": "p.daniel-yosuke-groessing",
+    "name": {
+     "full": "Daniel-Yosuke Groessing"
+    },
+    "nationalities": [
+     "AT"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "1. SK Ottakring"
    }
   }
  ]

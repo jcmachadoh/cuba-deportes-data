@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:TemMv6c8",
- "updatedAt": "2026-11-28T08:09:49Z",
+ "updatedAt": "2026-11-28T17:17:20Z",
  "sources": [
   "lichess"
  ],
@@ -54,22 +54,7 @@
    {
     "name": "Semifinals | Game 2",
     "startsAt": 1795846500000,
-    "finished": null
-   },
-   {
-    "name": "Semifinals | Tiebreak 1",
-    "startsAt": null,
-    "finished": null
-   },
-   {
-    "name": "Semifinals | Tiebreak 2",
-    "startsAt": null,
-    "finished": null
-   },
-   {
-    "name": "Semifinals | Armageddon",
-    "startsAt": null,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Finals | Game 1",
@@ -117,7 +102,7 @@
     "RANK": 1,
     "PTS": 5.0,
     "ELO": 2179,
-    "GP": 7
+    "GP": 8
    },
    "person": {
     "id": "p.xue-bai",
@@ -132,7 +117,7 @@
    "extra": {
     "team": "Zhejiang Shaoxing Yuecheng",
     "performance": {
-     "rating": 2264,
+     "rating": 2246,
      "isUncertain": false
     }
    }
@@ -145,7 +130,7 @@
     "RANK": 2,
     "PTS": 4.5,
     "ELO": 2490,
-    "GP": 7
+    "GP": 8
    },
    "person": {
     "id": "p.yunguo-wan",
@@ -161,17 +146,47 @@
    "extra": {
     "team": "Zhejiang Shaoxing Yuecheng",
     "performance": {
-     "rating": 2650,
+     "rating": 2575,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 3,
-   "participantId": "p.yangyi-yu.1994",
+   "participantId": "p.volodar-murzin.2006",
    "participantType": "person",
    "stats": {
     "RANK": 3,
+    "PTS": 3.5,
+    "ELO": 2663,
+    "GP": 8
+   },
+   "person": {
+    "id": "p.volodar-murzin.2006",
+    "name": {
+     "full": "Volodar Murzin"
+    },
+    "birthDate": "2006",
+    "nationalities": [
+     "XX"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Zhejiang Shaoxing Yuecheng",
+    "performance": {
+     "rating": 2548,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.yangyi-yu.1994",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
     "PTS": 3.0,
     "ELO": 2705,
     "GP": 4
@@ -197,41 +212,71 @@
    }
   },
   {
-   "rank": 4,
-   "participantId": "p.volodar-murzin.2006",
+   "rank": 5,
+   "participantId": "p.tingjie-lei.1997",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 5,
     "PTS": 3.0,
-    "ELO": 2663,
-    "GP": 7
+    "ELO": 2552,
+    "GP": 4
    },
    "person": {
-    "id": "p.volodar-murzin.2006",
+    "id": "p.tingjie-lei.1997",
     "name": {
-     "full": "Volodar Murzin"
+     "full": "Tingjie Lei"
     },
-    "birthDate": "2006",
+    "birthDate": "1997",
     "nationalities": [
-     "XX"
+     "CN"
     ],
     "isCuban": false,
     "title": "GM"
    },
    "extra": {
-    "team": "Zhejiang Shaoxing Yuecheng",
+    "team": "Chongqing Sports Lottery",
     "performance": {
-     "rating": 2509,
+     "rating": 2677,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "participantId": "p.zhongyi-tan.1991",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 3.0,
+    "ELO": 2536,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.zhongyi-tan.1991",
+    "name": {
+     "full": "Zhongyi Tan"
+    },
+    "birthDate": "1991",
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Chongqing Sports Lottery",
+    "performance": {
+     "rating": 2532,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
    "participantId": "p.shixu-b-wang",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
+    "RANK": 7,
     "PTS": 3.0,
     "ELO": 2470,
     "GP": 4
@@ -256,11 +301,11 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 8,
    "participantId": "p.yanbin-wang",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
+    "RANK": 8,
     "PTS": 3.0,
     "ELO": 2412,
     "GP": 4
@@ -285,11 +330,11 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 9,
    "participantId": "p.yixin-ding.1991",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
+    "RANK": 9,
     "PTS": 3.0,
     "ELO": 2398,
     "GP": 7
@@ -315,11 +360,11 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 10,
    "participantId": "p.tianyu-jiang.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
+    "RANK": 10,
     "PTS": 3.0,
     "ELO": 2300,
     "GP": 4
@@ -344,11 +389,11 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 11,
    "participantId": "p.yu-a-wang",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
+    "RANK": 11,
     "PTS": 3.0,
     "ELO": 2158,
     "GP": 4
@@ -373,41 +418,11 @@
    }
   },
   {
-   "rank": 10,
-   "participantId": "p.tingjie-lei.1997",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "PTS": 2.5,
-    "ELO": 2552,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.tingjie-lei.1997",
-    "name": {
-     "full": "Tingjie Lei"
-    },
-    "birthDate": "1997",
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Chongqing Sports Lottery",
-    "performance": {
-     "rating": 2720,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 11,
+   "rank": 12,
    "participantId": "p.qingnan-liu",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 12,
     "PTS": 2.5,
     "ELO": 2529,
     "GP": 4
@@ -432,11 +447,11 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "participantId": "p.deshun-xiu",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 13,
     "PTS": 2.5,
     "ELO": 2509,
     "GP": 3
@@ -461,11 +476,41 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 14,
+   "participantId": "p.xiangzhi-bu.1985",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 2.0,
+    "ELO": 2651,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.xiangzhi-bu.1985",
+    "name": {
+     "full": "Xiangzhi Bu"
+    },
+    "birthDate": "1985",
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Chongqing Sports Lottery",
+    "performance": {
+     "rating": 2624,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 15,
    "participantId": "p.yue-wang",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 15,
     "PTS": 2.0,
     "ELO": 2619,
     "GP": 4
@@ -490,11 +535,11 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 16,
    "participantId": "p.tong-qd-xiao.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 16,
     "PTS": 2.0,
     "ELO": 2598,
     "GP": 4
@@ -520,11 +565,11 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 17,
    "participantId": "p.arkadij-naiditsch",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 17,
     "PTS": 2.0,
     "ELO": 2572,
     "GP": 4
@@ -549,41 +594,41 @@
    }
   },
   {
-   "rank": 16,
-   "participantId": "p.zhongyi-tan.1991",
+   "rank": 18,
+   "participantId": "p.polina-shuvalova.2001",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 18,
     "PTS": 2.0,
-    "ELO": 2536,
-    "GP": 3
+    "ELO": 2514,
+    "GP": 2
    },
    "person": {
-    "id": "p.zhongyi-tan.1991",
+    "id": "p.polina-shuvalova.2001",
     "name": {
-     "full": "Zhongyi Tan"
+     "full": "Polina Shuvalova"
     },
-    "birthDate": "1991",
+    "birthDate": "2001",
     "nationalities": [
-     "CN"
+     "XX"
     ],
     "isCuban": false,
-    "title": "GM"
+    "title": "IM"
    },
    "extra": {
-    "team": "Chongqing Sports Lottery",
+    "team": "Hangzhou Bank",
     "performance": {
-     "rating": 2465,
+     "rating": 3088,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 17,
+   "rank": 19,
    "participantId": "p.xiongjian-peng",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 19,
     "PTS": 2.0,
     "ELO": 2501,
     "GP": 4
@@ -608,11 +653,11 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 20,
    "participantId": "p.changren-dai",
    "participantType": "person",
    "stats": {
-    "RANK": 18,
+    "RANK": 20,
     "PTS": 2.0,
     "ELO": 2500,
     "GP": 4
@@ -637,11 +682,11 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 21,
    "participantId": "p.lela-javakhishvili.1984",
    "participantType": "person",
    "stats": {
-    "RANK": 19,
+    "RANK": 21,
     "PTS": 2.0,
     "ELO": 2394,
     "GP": 4
@@ -667,11 +712,11 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 22,
    "participantId": "p.yiyi-xiao.1996",
    "participantType": "person",
    "stats": {
-    "RANK": 20,
+    "RANK": 22,
     "PTS": 2.0,
     "ELO": 2376,
     "GP": 4
@@ -697,11 +742,40 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 23,
+   "participantId": "p.tianqi-yan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 23,
+    "PTS": 2.0,
+    "ELO": 2336,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.tianqi-yan",
+    "name": {
+     "full": "Tianqi Yan"
+    },
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "WIM"
+   },
+   "extra": {
+    "team": "Hangzhou Bank",
+    "performance": {
+     "rating": 2970,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 24,
    "participantId": "p.qinxuanyi-wang.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 21,
+    "RANK": 24,
     "PTS": 2.0,
     "ELO": 2274,
     "GP": 2
@@ -727,21 +801,21 @@
    }
   },
   {
-   "rank": 22,
-   "participantId": "p.xiangzhi-bu.1985",
+   "rank": 25,
+   "participantId": "p.liren-ding.1992",
    "participantType": "person",
    "stats": {
-    "RANK": 22,
+    "RANK": 25,
     "PTS": 1.5,
-    "ELO": 2651,
-    "GP": 3
+    "ELO": 2723,
+    "GP": 2
    },
    "person": {
-    "id": "p.xiangzhi-bu.1985",
+    "id": "p.liren-ding.1992",
     "name": {
-     "full": "Xiangzhi Bu"
+     "full": "Liren Ding"
     },
-    "birthDate": "1985",
+    "birthDate": "1992",
     "nationalities": [
      "CN"
     ],
@@ -749,19 +823,49 @@
     "title": "GM"
    },
    "extra": {
-    "team": "Chongqing Sports Lottery",
+    "team": "Hangzhou Bank",
     "performance": {
-     "rating": 2592,
+     "rating": 2856,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 23,
+   "rank": 26,
+   "participantId": "p.m-amin-tabatabaei.2001",
+   "participantType": "person",
+   "stats": {
+    "RANK": 26,
+    "PTS": 1.5,
+    "ELO": 2720,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.m-amin-tabatabaei.2001",
+    "name": {
+     "full": "M. Amin Tabatabaei"
+    },
+    "birthDate": "2001",
+    "nationalities": [
+     "IR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Shenzhen Pengcheng",
+    "performance": {
+     "rating": 2844,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 27,
    "participantId": "p.chao-b-li",
    "participantType": "person",
    "stats": {
-    "RANK": 23,
+    "RANK": 27,
     "PTS": 1.5,
     "ELO": 2615,
     "GP": 3
@@ -786,11 +890,11 @@
    }
   },
   {
-   "rank": 24,
+   "rank": 28,
    "participantId": "p.renjie-huang",
    "participantType": "person",
    "stats": {
-    "RANK": 24,
+    "RANK": 28,
     "PTS": 1.5,
     "ELO": 2508,
     "GP": 3
@@ -814,11 +918,41 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 29,
+   "participantId": "p.haochen-jiang.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 29,
+    "PTS": 1.5,
+    "ELO": 2501,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.haochen-jiang.2011",
+    "name": {
+     "full": "Haochen Jiang"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Shenzhen Pengcheng",
+    "performance": {
+     "rating": 2678,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 30,
    "participantId": "p.tao-pang",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 30,
     "PTS": 1.5,
     "ELO": 2464,
     "GP": 4
@@ -843,11 +977,11 @@
    }
   },
   {
-   "rank": 26,
+   "rank": 31,
    "participantId": "p.kaifan-xie",
    "participantType": "person",
    "stats": {
-    "RANK": 26,
+    "RANK": 31,
     "PTS": 1.5,
     "ELO": 2452,
     "GP": 2
@@ -872,11 +1006,11 @@
    }
   },
   {
-   "rank": 27,
+   "rank": 32,
    "participantId": "p.di-zhang",
    "participantType": "person",
    "stats": {
-    "RANK": 27,
+    "RANK": 32,
     "PTS": 1.5,
     "ELO": 2447,
     "GP": 2
@@ -900,11 +1034,39 @@
    }
   },
   {
-   "rank": 28,
+   "rank": 33,
+   "participantId": "p.yuan-chen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 33,
+    "PTS": 1.5,
+    "ELO": 2357,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.yuan-chen",
+    "name": {
+     "full": "Yuan Chen"
+    },
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "Zhejiang Shaoxing Yuecheng",
+    "performance": {
+     "rating": 2553,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 34,
    "participantId": "p.muziyan-gao.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
+    "RANK": 34,
     "PTS": 1.5,
     "ELO": 2252,
     "GP": 2
@@ -930,71 +1092,11 @@
    }
   },
   {
-   "rank": 29,
-   "participantId": "p.liren-ding.1992",
-   "participantType": "person",
-   "stats": {
-    "RANK": 29,
-    "PTS": 1.0,
-    "ELO": 2723,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.liren-ding.1992",
-    "name": {
-     "full": "Liren Ding"
-    },
-    "birthDate": "1992",
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Hangzhou Bank",
-    "performance": {
-     "rating": 3463,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 30,
-   "participantId": "p.m-amin-tabatabaei.2001",
-   "participantType": "person",
-   "stats": {
-    "RANK": 30,
-    "PTS": 1.0,
-    "ELO": 2720,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.m-amin-tabatabaei.2001",
-    "name": {
-     "full": "M. Amin Tabatabaei"
-    },
-    "birthDate": "2001",
-    "nationalities": [
-     "IR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Shenzhen Pengcheng",
-    "performance": {
-     "rating": 3451,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 31,
+   "rank": 35,
    "participantId": "p.shanglei-lu.1995",
    "participantType": "person",
    "stats": {
-    "RANK": 31,
+    "RANK": 35,
     "PTS": 1.0,
     "ELO": 2637,
     "GP": 2
@@ -1020,71 +1122,99 @@
    }
   },
   {
-   "rank": 32,
-   "participantId": "p.polina-shuvalova.2001",
+   "rank": 36,
+   "participantId": "p.jinshi-bai",
    "participantType": "person",
    "stats": {
-    "RANK": 32,
+    "RANK": 36,
     "PTS": 1.0,
-    "ELO": 2514,
+    "ELO": 2600,
     "GP": 1
    },
    "person": {
-    "id": "p.polina-shuvalova.2001",
+    "id": "p.jinshi-bai",
     "name": {
-     "full": "Polina Shuvalova"
+     "full": "Jinshi Bai"
     },
-    "birthDate": "2001",
-    "nationalities": [
-     "XX"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Hangzhou Bank",
-    "performance": {
-     "rating": 3198,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 33,
-   "participantId": "p.haochen-jiang.2011",
-   "participantType": "person",
-   "stats": {
-    "RANK": 33,
-    "PTS": 1.0,
-    "ELO": 2501,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.haochen-jiang.2011",
-    "name": {
-     "full": "Haochen Jiang"
-    },
-    "birthDate": "2011",
     "nationalities": [
      "CN"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "GM"
    },
    "extra": {
-    "team": "Shenzhen Pengcheng",
+    "team": "Hangzhou Bank",
     "performance": {
-     "rating": 3285,
+     "rating": 3290,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 34,
+   "rank": 37,
+   "participantId": "p.xiangrui-kong.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 37,
+    "PTS": 1.0,
+    "ELO": 2553,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.xiangrui-kong.2009",
+    "name": {
+     "full": "Xiangrui Kong"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Hangzhou Bank",
+    "performance": {
+     "rating": 2357,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 38,
+   "participantId": "p.yan-liu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 38,
+    "PTS": 1.0,
+    "ELO": 2485,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.yan-liu",
+    "name": {
+     "full": "Yan Liu"
+    },
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Chongqing Sports Lottery",
+    "performance": {
+     "rating": 2260,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 39,
    "participantId": "p.yihan-meng",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
+    "RANK": 39,
     "PTS": 1.0,
     "ELO": 2473,
     "GP": 2
@@ -1109,11 +1239,11 @@
    }
   },
   {
-   "rank": 35,
+   "rank": 40,
    "participantId": "p.qi-b-chen",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
+    "RANK": 40,
     "PTS": 1.0,
     "ELO": 2437,
     "GP": 2
@@ -1138,11 +1268,11 @@
    }
   },
   {
-   "rank": 36,
+   "rank": 41,
    "participantId": "p.bella-khotenashvili.1988",
    "participantType": "person",
    "stats": {
-    "RANK": 36,
+    "RANK": 41,
     "PTS": 1.0,
     "ELO": 2437,
     "GP": 2
@@ -1168,11 +1298,11 @@
    }
   },
   {
-   "rank": 37,
+   "rank": 42,
    "participantId": "p.hongfu-dong",
    "participantType": "person",
    "stats": {
-    "RANK": 37,
+    "RANK": 42,
     "PTS": 1.0,
     "ELO": 2434,
     "GP": 2
@@ -1196,11 +1326,11 @@
    }
   },
   {
-   "rank": 38,
+   "rank": 43,
    "participantId": "p.junwei-xu",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 43,
     "PTS": 1.0,
     "ELO": 2398,
     "GP": 1
@@ -1224,11 +1354,11 @@
    }
   },
   {
-   "rank": 39,
+   "rank": 44,
    "participantId": "p.xinyang-nie",
    "participantType": "person",
    "stats": {
-    "RANK": 39,
+    "RANK": 44,
     "PTS": 1.0,
     "ELO": 2367,
     "GP": 1
@@ -1253,39 +1383,11 @@
    }
   },
   {
-   "rank": 40,
-   "participantId": "p.yuan-chen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 40,
-    "PTS": 1.0,
-    "ELO": 2357,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.yuan-chen",
-    "name": {
-     "full": "Yuan Chen"
-    },
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "Zhejiang Shaoxing Yuecheng",
-    "performance": {
-     "rating": 2553,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 41,
+   "rank": 45,
    "participantId": "p.jennifer-yu.2002",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 45,
     "PTS": 1.0,
     "ELO": 2343,
     "GP": 4
@@ -1311,43 +1413,14 @@
    }
   },
   {
-   "rank": 42,
-   "participantId": "p.tianqi-yan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 42,
-    "PTS": 1.0,
-    "ELO": 2336,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.tianqi-yan",
-    "name": {
-     "full": "Tianqi Yan"
-    },
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "WIM"
-   },
-   "extra": {
-    "team": "Hangzhou Bank",
-    "performance": {
-     "rating": 2979,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 43,
+   "rank": 46,
    "participantId": "p.mo-zhai",
    "participantType": "person",
    "stats": {
-    "RANK": 43,
+    "RANK": 46,
     "PTS": 1.0,
     "ELO": 2335,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.mo-zhai",
@@ -1363,17 +1436,17 @@
    "extra": {
     "team": "Shenzhen Pengcheng",
     "performance": {
-     "rating": 3336,
+     "rating": 2536,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 44,
+   "rank": 47,
    "participantId": "p.shiqun-ni",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 47,
     "PTS": 1.0,
     "ELO": 2309,
     "GP": 2
@@ -1398,11 +1471,11 @@
    }
   },
   {
-   "rank": 45,
+   "rank": 48,
    "participantId": "p.xiao-zhang",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
+    "RANK": 48,
     "PTS": 1.0,
     "ELO": 2212,
     "GP": 2
@@ -1427,11 +1500,11 @@
    }
   },
   {
-   "rank": 46,
+   "rank": 49,
    "participantId": "p.yijing-yang",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 49,
     "PTS": 1.0,
     "ELO": 2164,
     "GP": 4
@@ -1456,11 +1529,41 @@
    }
   },
   {
-   "rank": 47,
+   "rank": 50,
+   "participantId": "p.yifan-hou.1994",
+   "participantType": "person",
+   "stats": {
+    "RANK": 50,
+    "PTS": 0.5,
+    "ELO": 2596,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.yifan-hou.1994",
+    "name": {
+     "full": "Yifan Hou"
+    },
+    "birthDate": "1994",
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Shenzhen Pengcheng",
+    "performance": {
+     "rating": 2552,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 51,
    "participantId": "p.evgeniy-najer",
    "participantType": "person",
    "stats": {
-    "RANK": 47,
+    "RANK": 51,
     "PTS": 0.5,
     "ELO": 2584,
     "GP": 2
@@ -1485,70 +1588,11 @@
    }
   },
   {
-   "rank": 48,
-   "participantId": "p.xiangrui-kong.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 48,
-    "PTS": 0.5,
-    "ELO": 2553,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.xiangrui-kong.2009",
-    "name": {
-     "full": "Xiangrui Kong"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Hangzhou Bank",
-    "performance": {
-     "rating": 2357,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 49,
-   "participantId": "p.yan-liu",
-   "participantType": "person",
-   "stats": {
-    "RANK": 49,
-    "PTS": 0.5,
-    "ELO": 2485,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.yan-liu",
-    "name": {
-     "full": "Yan Liu"
-    },
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Chongqing Sports Lottery",
-    "performance": {
-     "rating": 2164,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 50,
+   "rank": 52,
    "participantId": "p.yuxin-song.2005",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 52,
     "PTS": 0.5,
     "ELO": 2465,
     "GP": 1
@@ -1574,11 +1618,11 @@
    }
   },
   {
-   "rank": 51,
+   "rank": 53,
    "participantId": "p.yi-xu",
    "participantType": "person",
    "stats": {
-    "RANK": 51,
+    "RANK": 53,
     "PTS": 0.5,
     "ELO": 2456,
     "GP": 2
@@ -1603,11 +1647,11 @@
    }
   },
   {
-   "rank": 52,
+   "rank": 54,
    "participantId": "p.xue-zhao.1985",
    "participantType": "person",
    "stats": {
-    "RANK": 52,
+    "RANK": 54,
     "PTS": 0.5,
     "ELO": 2439,
     "GP": 4
@@ -1633,11 +1677,11 @@
    }
   },
   {
-   "rank": 53,
+   "rank": 55,
    "participantId": "p.yiping-lou",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 55,
     "PTS": 0.5,
     "ELO": 2437,
     "GP": 1
@@ -1662,11 +1706,11 @@
    }
   },
   {
-   "rank": 54,
+   "rank": 56,
    "participantId": "p.sunle-gong",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 56,
     "PTS": 0.5,
     "ELO": 2426,
     "GP": 1
@@ -1691,11 +1735,11 @@
    }
   },
   {
-   "rank": 55,
+   "rank": 57,
    "participantId": "p.guohao-li",
    "participantType": "person",
    "stats": {
-    "RANK": 55,
+    "RANK": 57,
     "PTS": 0.5,
     "ELO": 2318,
     "GP": 2
@@ -1720,11 +1764,11 @@
    }
   },
   {
-   "rank": 56,
+   "rank": 58,
    "participantId": "p.liu-jiang",
    "participantType": "person",
    "stats": {
-    "RANK": 56,
+    "RANK": 58,
     "PTS": 0.5,
     "ELO": 2238,
     "GP": 1
@@ -1748,11 +1792,11 @@
    }
   },
   {
-   "rank": 57,
+   "rank": 59,
    "participantId": "p.tianhao-xue.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 57,
+    "RANK": 59,
     "PTS": 0.5,
     "ELO": 2170,
     "GP": 2
@@ -1778,11 +1822,11 @@
    }
   },
   {
-   "rank": 58,
+   "rank": 60,
    "participantId": "p.shumeng-zhou",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 60,
     "PTS": 0.5,
     "ELO": 2144,
     "GP": 4
@@ -1806,11 +1850,11 @@
    }
   },
   {
-   "rank": 59,
+   "rank": 61,
    "participantId": "p.lvheng-chen",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 61,
     "PTS": 0.5,
     "ELO": 2125,
     "GP": 2
@@ -1834,11 +1878,11 @@
    }
   },
   {
-   "rank": 60,
+   "rank": 62,
    "participantId": "p.qun-ma",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 62,
     "PTS": 0.0,
     "ELO": 2596,
     "GP": 1
@@ -1863,11 +1907,11 @@
    }
   },
   {
-   "rank": 61,
+   "rank": 63,
    "participantId": "p.chongsheng-zeng",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 63,
     "PTS": 0.0,
     "ELO": 2561,
     "GP": 2
@@ -1892,11 +1936,11 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 64,
    "participantId": "p.zilong-yang",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 64,
     "PTS": 0.0,
     "ELO": 2407,
     "GP": 1
@@ -1921,11 +1965,11 @@
    }
   },
   {
-   "rank": 63,
+   "rank": 65,
    "participantId": "p.qingfeng-cao",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 65,
     "PTS": 0.0,
     "ELO": 2396,
     "GP": 1
@@ -1950,11 +1994,11 @@
    }
   },
   {
-   "rank": 64,
+   "rank": 66,
    "participantId": "p.mingren-hong",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 66,
     "PTS": 0.0,
     "ELO": 2355,
     "GP": 1
@@ -1979,11 +2023,11 @@
    }
   },
   {
-   "rank": 65,
+   "rank": 67,
    "participantId": "p.hongsen-chen",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 67,
     "PTS": 0.0,
     "ELO": 2314,
     "GP": 1
@@ -2008,11 +2052,11 @@
    }
   },
   {
-   "rank": 66,
+   "rank": 68,
    "participantId": "p.chao-sun",
    "participantType": "person",
    "stats": {
-    "RANK": 66,
+    "RANK": 68,
     "PTS": 0.0,
     "ELO": 2272,
     "GP": 2
@@ -2037,11 +2081,39 @@
    }
   },
   {
-   "rank": 67,
+   "rank": 69,
+   "participantId": "p.xing-hong",
+   "participantType": "person",
+   "stats": {
+    "RANK": 69,
+    "PTS": 0.0,
+    "ELO": 2161,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.xing-hong",
+    "name": {
+     "full": "Xing Hong"
+    },
+    "nationalities": [
+     "CN"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "Zhejiang Shaoxing Yuecheng",
+    "performance": {
+     "rating": 1536,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 70,
    "participantId": "p.zile-zhu",
    "participantType": "person",
    "stats": {
-    "RANK": 67,
+    "RANK": 70,
     "PTS": 0.0,
     "ELO": 1926,
     "GP": 2
@@ -2065,11 +2137,11 @@
    }
   },
   {
-   "rank": 68,
+   "rank": 71,
    "participantId": "p.jihan-sun",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 71,
     "PTS": 0.0,
     "ELO": 1884,
     "GP": 2
@@ -2090,78 +2162,6 @@
      "rating": 1358,
      "isUncertain": true
     }
-   }
-  },
-  {
-   "rank": 69,
-   "participantId": "p.jinshi-bai",
-   "participantType": "person",
-   "stats": {
-    "RANK": 69,
-    "ELO": 2600,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.jinshi-bai",
-    "name": {
-     "full": "Jinshi Bai"
-    },
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Hangzhou Bank"
-   }
-  },
-  {
-   "rank": 70,
-   "participantId": "p.yifan-hou.1994",
-   "participantType": "person",
-   "stats": {
-    "RANK": 70,
-    "ELO": 2596,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.yifan-hou.1994",
-    "name": {
-     "full": "Yifan Hou"
-    },
-    "birthDate": "1994",
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Shenzhen Pengcheng"
-   }
-  },
-  {
-   "rank": 71,
-   "participantId": "p.xing-hong",
-   "participantType": "person",
-   "stats": {
-    "RANK": 71,
-    "ELO": 2161,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.xing-hong",
-    "name": {
-     "full": "Xing Hong"
-    },
-    "nationalities": [
-     "CN"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "Zhejiang Shaoxing Yuecheng"
    }
   }
  ]
