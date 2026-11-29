@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:XoBds6h9",
- "updatedAt": "2026-11-28T17:17:20Z",
+ "updatedAt": "2026-11-29T00:04:54Z",
  "sources": [
   "lichess"
  ],
@@ -24,57 +24,57 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=jGXKmtFq_hd5.webp&w=800&sig=b6f9c91812311b1d6c907cb4d2a383d22d82efef",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1791029700000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
+    "name": "Round 2",
     "startsAt": 1791098100000,
     "finished": true
    },
    {
-    "name": "Ronda 3",
+    "name": "Round 3",
     "startsAt": 1795871700000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 4",
+    "name": "Round 4",
     "startsAt": 1795940100000,
     "finished": null
    },
    {
-    "name": "Ronda 6",
+    "name": "Round 6",
     "startsAt": 1803129300000,
     "finished": null
    },
    {
-    "name": "Ronda 7",
+    "name": "Round 7",
     "startsAt": 1803197700000,
     "finished": null
    },
    {
-    "name": "Ronda 8",
+    "name": "Round 8",
     "startsAt": 1804943700000,
     "finished": null
    },
    {
-    "name": "Ronda 9",
+    "name": "Round 9",
     "startsAt": 1805012100000,
     "finished": null
    },
    {
-    "name": "Ronda 5",
+    "name": "Round 5",
     "startsAt": 1807881300000,
     "finished": null
    },
    {
-    "name": "Ronda 10",
+    "name": "Round 10",
     "startsAt": 1807964100000,
     "finished": null
    },
    {
-    "name": "Ronda 11",
+    "name": "Round 11",
     "startsAt": 1808032500000,
     "finished": null
    }
@@ -141,10 +141,39 @@
   },
   {
    "rank": 3,
-   "participantId": "p.julia-antolak",
+   "participantId": "p.hanna-marie-klek",
    "participantType": "person",
    "stats": {
     "RANK": 3,
+    "PTS": 2.5,
+    "ELO": 2289,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.hanna-marie-klek",
+    "name": {
+     "full": "Hanna Marie Klek"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "team": "Schachfreunde Deizisau",
+    "performance": {
+     "rating": 2421,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.julia-antolak",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
     "PTS": 2.5,
     "ELO": 2283,
     "GP": 3
@@ -169,11 +198,11 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "participantId": "p.rebecca-browning",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 5,
     "PTS": 2.5,
     "ELO": 1995,
     "GP": 3
@@ -197,11 +226,11 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 6,
    "participantId": "p.sibylle-heyme",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
+    "RANK": 6,
     "PTS": 2.5,
     "ELO": 1925,
     "GP": 3
@@ -225,11 +254,11 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 7,
    "participantId": "p.ulviyya-fataliyeva.1996",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
+    "RANK": 7,
     "PTS": 2.0,
     "ELO": 2395,
     "GP": 3
@@ -255,11 +284,40 @@
    }
   },
   {
-   "rank": 7,
+   "rank": 8,
+   "participantId": "p.tatjana-melamed",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 2.0,
+    "ELO": 2306,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.tatjana-melamed",
+    "name": {
+     "full": "Tatjana Melamed"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "team": "SC 1957 Bad Königshofen",
+    "performance": {
+     "rating": 2235,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 9,
    "participantId": "p.sarah-papp",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
+    "RANK": 9,
     "PTS": 2.0,
     "ELO": 2292,
     "GP": 3
@@ -284,11 +342,11 @@
    }
   },
   {
-   "rank": 8,
+   "rank": 10,
    "participantId": "p.kateryna-dolzhykova",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
+    "RANK": 10,
     "PTS": 2.0,
     "ELO": 2278,
     "GP": 3
@@ -313,11 +371,11 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 11,
    "participantId": "p.olga-babiy",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
+    "RANK": 11,
     "PTS": 2.0,
     "ELO": 2261,
     "GP": 2
@@ -342,11 +400,11 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 12,
    "participantId": "p.carmen-voicu-jagodzinsky",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
+    "RANK": 12,
     "PTS": 2.0,
     "ELO": 2224,
     "GP": 3
@@ -371,11 +429,11 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 13,
    "participantId": "p.antonia-ziegenfuss",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 13,
     "PTS": 2.0,
     "ELO": 2208,
     "GP": 3
@@ -400,11 +458,69 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 14,
+   "participantId": "p.svenja-butenandt",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 2.0,
+    "ELO": 2179,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.svenja-butenandt",
+    "name": {
+     "full": "Svenja Butenandt"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "FC Bayern München",
+    "performance": {
+     "rating": 2321,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 15,
+   "participantId": "p.alicia-kovalskyy",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 2.0,
+    "ELO": 2145,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.alicia-kovalskyy",
+    "name": {
+     "full": "Alicia Kovalskyy"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "SV Hemer 1932",
+    "performance": {
+     "rating": 2218,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 16,
    "participantId": "p.dora-peglau",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 16,
     "PTS": 2.0,
     "ELO": 2134,
     "GP": 2
@@ -429,11 +545,11 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 17,
    "participantId": "p.aleksandra-lach",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 17,
     "PTS": 2.0,
     "ELO": 2120,
     "GP": 3
@@ -458,11 +574,11 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 18,
    "participantId": "p.mara-jelica",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 18,
     "PTS": 2.0,
     "ELO": 2091,
     "GP": 3
@@ -487,14 +603,14 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 19,
    "participantId": "p.bergit-dr-barthel",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 19,
     "PTS": 2.0,
     "ELO": 1929,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.bergit-dr-barthel",
@@ -510,17 +626,17 @@
    "extra": {
     "team": "SK Freiburg-Zähringen 1887",
     "performance": {
-     "rating": 2877,
+     "rating": 2210,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 16,
+   "rank": 20,
    "participantId": "p.mai-narva.1999",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 20,
     "PTS": 1.5,
     "ELO": 2417,
     "GP": 2
@@ -546,11 +662,11 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 21,
    "participantId": "p.elisabeth-paehtz.1985",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 21,
     "PTS": 1.5,
     "ELO": 2404,
     "GP": 2
@@ -576,69 +692,11 @@
    }
   },
   {
-   "rank": 18,
-   "participantId": "p.tatjana-melamed",
-   "participantType": "person",
-   "stats": {
-    "RANK": 18,
-    "PTS": 1.5,
-    "ELO": 2306,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.tatjana-melamed",
-    "name": {
-     "full": "Tatjana Melamed"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "team": "SC 1957 Bad Königshofen",
-    "performance": {
-     "rating": 2340,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 19,
-   "participantId": "p.hanna-marie-klek",
-   "participantType": "person",
-   "stats": {
-    "RANK": 19,
-    "PTS": 1.5,
-    "ELO": 2289,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.hanna-marie-klek",
-    "name": {
-     "full": "Hanna Marie Klek"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "team": "Schachfreunde Deizisau",
-    "performance": {
-     "rating": 2279,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 20,
+   "rank": 22,
    "participantId": "p.miruna-daria-lehaci",
    "participantType": "person",
    "stats": {
-    "RANK": 20,
+    "RANK": 22,
     "PTS": 1.5,
     "ELO": 2265,
     "GP": 2
@@ -663,11 +721,11 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 23,
    "participantId": "p.josefine-safarli",
    "participantType": "person",
    "stats": {
-    "RANK": 21,
+    "RANK": 23,
     "PTS": 1.5,
     "ELO": 2261,
     "GP": 3
@@ -692,11 +750,11 @@
    }
   },
   {
-   "rank": 22,
+   "rank": 24,
    "participantId": "p.liwia-jarocka",
    "participantType": "person",
    "stats": {
-    "RANK": 22,
+    "RANK": 24,
     "PTS": 1.5,
     "ELO": 2248,
     "GP": 2
@@ -721,14 +779,14 @@
    }
   },
   {
-   "rank": 23,
+   "rank": 25,
    "participantId": "p.martyna-wikar",
    "participantType": "person",
    "stats": {
-    "RANK": 23,
+    "RANK": 25,
     "PTS": 1.5,
     "ELO": 2242,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.martyna-wikar",
@@ -744,17 +802,17 @@
    "extra": {
     "team": "Rodewischer Schachmiezen",
     "performance": {
-     "rating": 2281,
+     "rating": 2162,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 24,
+   "rank": 26,
    "participantId": "p.viktoria-radeva",
    "participantType": "person",
    "stats": {
-    "RANK": 24,
+    "RANK": 26,
     "PTS": 1.5,
     "ELO": 2229,
     "GP": 3
@@ -779,14 +837,14 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 27,
    "participantId": "p.julia-movsesian",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 27,
     "PTS": 1.5,
     "ELO": 2198,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.julia-movsesian",
@@ -802,17 +860,17 @@
    "extra": {
     "team": "Rodewischer Schachmiezen",
     "performance": {
-     "rating": 2325,
+     "rating": 2183,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 26,
+   "rank": 28,
    "participantId": "p.sonja-maria-bluhm",
    "participantType": "person",
    "stats": {
-    "RANK": 26,
+    "RANK": 28,
     "PTS": 1.5,
     "ELO": 2190,
     "GP": 2
@@ -837,40 +895,11 @@
    }
   },
   {
-   "rank": 27,
-   "participantId": "p.svenja-butenandt",
-   "participantType": "person",
-   "stats": {
-    "RANK": 27,
-    "PTS": 1.5,
-    "ELO": 2179,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.svenja-butenandt",
-    "name": {
-     "full": "Svenja Butenandt"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "FC Bayern München",
-    "performance": {
-     "rating": 2279,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 28,
+   "rank": 29,
    "participantId": "p.maria-schoene",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
+    "RANK": 29,
     "PTS": 1.5,
     "ELO": 2178,
     "GP": 2
@@ -895,11 +924,11 @@
    }
   },
   {
-   "rank": 29,
+   "rank": 30,
    "participantId": "p.stefanie-scognamiglio",
    "participantType": "person",
    "stats": {
-    "RANK": 29,
+    "RANK": 30,
     "PTS": 1.5,
     "ELO": 2093,
     "GP": 3
@@ -924,11 +953,11 @@
    }
   },
   {
-   "rank": 30,
+   "rank": 31,
    "participantId": "p.ulrike-roessler",
    "participantType": "person",
    "stats": {
-    "RANK": 30,
+    "RANK": 31,
     "PTS": 1.5,
     "ELO": 2022,
     "GP": 3
@@ -953,11 +982,11 @@
    }
   },
   {
-   "rank": 31,
+   "rank": 32,
    "participantId": "p.magdalena-moerwald",
    "participantType": "person",
    "stats": {
-    "RANK": 31,
+    "RANK": 32,
     "PTS": 1.5,
     "ELO": 1977,
     "GP": 2
@@ -981,14 +1010,14 @@
    }
   },
   {
-   "rank": 32,
+   "rank": 33,
    "participantId": "p.anita-dr-just",
    "participantType": "person",
    "stats": {
-    "RANK": 32,
+    "RANK": 33,
     "PTS": 1.5,
     "ELO": 1922,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.anita-dr-just",
@@ -1004,17 +1033,17 @@
    "extra": {
     "team": "SZ Seeblick Dippoldiswalde",
     "performance": {
-     "rating": 1918,
+     "rating": 1848,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 33,
+   "rank": 34,
    "participantId": "p.katharina-reinecke",
    "participantType": "person",
    "stats": {
-    "RANK": 33,
+    "RANK": 34,
     "PTS": 1.5,
     "ELO": 1911,
     "GP": 2
@@ -1039,11 +1068,11 @@
    }
   },
   {
-   "rank": 34,
+   "rank": 35,
    "participantId": "p.rosalie-werner",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
+    "RANK": 35,
     "PTS": 1.5,
     "ELO": 1903,
     "GP": 3
@@ -1068,11 +1097,11 @@
    }
   },
   {
-   "rank": 35,
+   "rank": 36,
    "participantId": "p.marianne-spiel",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
+    "RANK": 36,
     "PTS": 1.5,
     "ELO": 1862,
     "GP": 3
@@ -1097,11 +1126,11 @@
    }
   },
   {
-   "rank": 36,
+   "rank": 37,
    "participantId": "p.monika-socko",
    "participantType": "person",
    "stats": {
-    "RANK": 36,
+    "RANK": 37,
     "PTS": 1.0,
     "ELO": 2340,
     "GP": 2
@@ -1126,11 +1155,11 @@
    }
   },
   {
-   "rank": 37,
+   "rank": 38,
    "participantId": "p.jana-schneider",
    "participantType": "person",
    "stats": {
-    "RANK": 37,
+    "RANK": 38,
     "PTS": 1.0,
     "ELO": 2334,
     "GP": 1
@@ -1155,11 +1184,11 @@
    }
   },
   {
-   "rank": 38,
+   "rank": 39,
    "participantId": "p.anastasia-savina",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 39,
     "PTS": 1.0,
     "ELO": 2325,
     "GP": 2
@@ -1184,11 +1213,40 @@
    }
   },
   {
-   "rank": 39,
+   "rank": 40,
+   "participantId": "p.zoya-schleining",
+   "participantType": "person",
+   "stats": {
+    "RANK": 40,
+    "PTS": 1.0,
+    "ELO": 2310,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.zoya-schleining",
+    "name": {
+     "full": "Zoya Schleining"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Schachfreunde Deizisau",
+    "performance": {
+     "rating": 3025,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 41,
    "participantId": "p.alicja-sliwicka",
    "participantType": "person",
    "stats": {
-    "RANK": 39,
+    "RANK": 41,
     "PTS": 1.0,
     "ELO": 2302,
     "GP": 2
@@ -1213,11 +1271,11 @@
    }
   },
   {
-   "rank": 40,
+   "rank": 42,
    "participantId": "p.anna-maja-kazarian",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 42,
     "PTS": 1.0,
     "ELO": 2295,
     "GP": 2
@@ -1242,11 +1300,40 @@
    }
   },
   {
-   "rank": 41,
+   "rank": 43,
+   "participantId": "p.lara-schulze",
+   "participantType": "person",
+   "stats": {
+    "RANK": 43,
+    "PTS": 1.0,
+    "ELO": 2284,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.lara-schulze",
+    "name": {
+     "full": "Lara Schulze"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Schachfreunde Deizisau",
+    "performance": {
+     "rating": 3004,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 44,
    "participantId": "p.inna-agrest",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 44,
     "PTS": 1.0,
     "ELO": 2235,
     "GP": 2
@@ -1271,11 +1358,11 @@
    }
   },
   {
-   "rank": 42,
+   "rank": 45,
    "participantId": "p.anna-zozulia",
    "participantType": "person",
    "stats": {
-    "RANK": 42,
+    "RANK": 45,
     "PTS": 1.0,
     "ELO": 2225,
     "GP": 3
@@ -1300,11 +1387,11 @@
    }
   },
   {
-   "rank": 43,
+   "rank": 46,
    "participantId": "p.evgeniya-doluhanova",
    "participantType": "person",
    "stats": {
-    "RANK": 43,
+    "RANK": 46,
     "PTS": 1.0,
     "ELO": 2214,
     "GP": 1
@@ -1329,11 +1416,11 @@
    }
   },
   {
-   "rank": 44,
+   "rank": 47,
    "participantId": "p.judith-fuchs",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 47,
     "PTS": 1.0,
     "ELO": 2197,
     "GP": 1
@@ -1358,11 +1445,11 @@
    }
   },
   {
-   "rank": 45,
+   "rank": 48,
    "participantId": "p.marharyta-khrapko",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
+    "RANK": 48,
     "PTS": 1.0,
     "ELO": 2187,
     "GP": 2
@@ -1387,40 +1474,40 @@
    }
   },
   {
-   "rank": 46,
-   "participantId": "p.alicia-kovalskyy",
+   "rank": 49,
+   "participantId": "p.alessia-mihaela-ciolacu",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 49,
     "PTS": 1.0,
-    "ELO": 2145,
-    "GP": 2
+    "ELO": 2139,
+    "GP": 1
    },
    "person": {
-    "id": "p.alicia-kovalskyy",
+    "id": "p.alessia-mihaela-ciolacu",
     "name": {
-     "full": "Alicia Kovalskyy"
+     "full": "Alessia-Mihaela Ciolacu"
     },
     "nationalities": [
-     "DE"
+     "RO"
     ],
     "isCuban": false,
-    "title": "WFM"
+    "title": "WIM"
    },
    "extra": {
     "team": "SV Hemer 1932",
     "performance": {
-     "rating": 2203,
+     "rating": 2831,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 47,
+   "rank": 50,
    "participantId": "p.anna-lhotska",
    "participantType": "person",
    "stats": {
-    "RANK": 47,
+    "RANK": 50,
     "PTS": 1.0,
     "ELO": 2138,
     "GP": 1
@@ -1445,11 +1532,11 @@
    }
   },
   {
-   "rank": 48,
+   "rank": 51,
    "participantId": "p.lepu-coco-zhou",
    "participantType": "person",
    "stats": {
-    "RANK": 48,
+    "RANK": 51,
     "PTS": 1.0,
     "ELO": 2117,
     "GP": 2
@@ -1474,11 +1561,11 @@
    }
   },
   {
-   "rank": 49,
+   "rank": 52,
    "participantId": "p.brigitte-burchardt",
    "participantType": "person",
    "stats": {
-    "RANK": 49,
+    "RANK": 52,
     "PTS": 1.0,
     "ELO": 2104,
     "GP": 3
@@ -1503,11 +1590,40 @@
    }
   },
   {
-   "rank": 50,
+   "rank": 53,
+   "participantId": "p.eva-kulovana",
+   "participantType": "person",
+   "stats": {
+    "RANK": 53,
+    "PTS": 1.0,
+    "ELO": 2104,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.eva-kulovana",
+    "name": {
+     "full": "Eva Kulovana"
+    },
+    "nationalities": [
+     "CZ"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "team": "SV Hemer 1932",
+    "performance": {
+     "rating": 2015,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 54,
    "participantId": "p.carina-brandt",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 54,
     "PTS": 1.0,
     "ELO": 2101,
     "GP": 1
@@ -1532,11 +1648,40 @@
    }
   },
   {
-   "rank": 51,
+   "rank": 55,
+   "participantId": "p.katarzyna-adamowicz",
+   "participantType": "person",
+   "stats": {
+    "RANK": 55,
+    "PTS": 1.0,
+    "ELO": 2095,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.katarzyna-adamowicz",
+    "name": {
+     "full": "Katarzyna Adamowicz"
+    },
+    "nationalities": [
+     "PL"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "TuRa Harksheide",
+    "performance": {
+     "rating": 2722,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 56,
    "participantId": "p.tamila-trunz",
    "participantType": "person",
    "stats": {
-    "RANK": 51,
+    "RANK": 56,
     "PTS": 1.0,
     "ELO": 2059,
     "GP": 2
@@ -1562,11 +1707,11 @@
    }
   },
   {
-   "rank": 52,
+   "rank": 57,
    "participantId": "p.ornella-falke",
    "participantType": "person",
    "stats": {
-    "RANK": 52,
+    "RANK": 57,
     "PTS": 1.0,
     "ELO": 2038,
     "GP": 2
@@ -1591,11 +1736,11 @@
    }
   },
   {
-   "rank": 53,
+   "rank": 58,
    "participantId": "p.antje-goehler",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 58,
     "PTS": 1.0,
     "ELO": 2030,
     "GP": 3
@@ -1620,11 +1765,11 @@
    }
   },
   {
-   "rank": 54,
+   "rank": 59,
    "participantId": "p.constanze-jahn",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 59,
     "PTS": 1.0,
     "ELO": 2020,
     "GP": 3
@@ -1649,11 +1794,11 @@
    }
   },
   {
-   "rank": 55,
+   "rank": 60,
    "participantId": "p.michelle-trunz",
    "participantType": "person",
    "stats": {
-    "RANK": 55,
+    "RANK": 60,
     "PTS": 1.0,
     "ELO": 2011,
     "GP": 2
@@ -1678,11 +1823,40 @@
    }
   },
   {
-   "rank": 56,
+   "rank": 61,
+   "participantId": "p.lisa-sickmann",
+   "participantType": "person",
+   "stats": {
+    "RANK": 61,
+    "PTS": 1.0,
+    "ELO": 2003,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.lisa-sickmann",
+    "name": {
+     "full": "Lisa Sickmann"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "Hamburger SK",
+    "performance": {
+     "rating": 2806,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 62,
    "participantId": "p.sylvia-wolf",
    "participantType": "person",
    "stats": {
-    "RANK": 56,
+    "RANK": 62,
     "PTS": 1.0,
     "ELO": 2001,
     "GP": 2
@@ -1707,11 +1881,11 @@
    }
   },
   {
-   "rank": 57,
+   "rank": 63,
    "participantId": "p.riyanna-mueller",
    "participantType": "person",
    "stats": {
-    "RANK": 57,
+    "RANK": 63,
     "PTS": 1.0,
     "ELO": 2000,
     "GP": 3
@@ -1736,11 +1910,41 @@
    }
   },
   {
-   "rank": 58,
+   "rank": 64,
+   "participantId": "p.yuliia-osmak.1998",
+   "participantType": "person",
+   "stats": {
+    "RANK": 64,
+    "PTS": 0.5,
+    "ELO": 2418,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.yuliia-osmak.1998",
+    "name": {
+     "full": "Yuliia Osmak"
+    },
+    "birthDate": "1998",
+    "nationalities": [
+     "UA"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "SC 1957 Bad Königshofen",
+    "performance": {
+     "rating": 2154,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 65,
    "participantId": "p.aleksandra-maltsevskaya.2002",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 65,
     "PTS": 0.5,
     "ELO": 2382,
     "GP": 2
@@ -1766,11 +1970,11 @@
    }
   },
   {
-   "rank": 59,
+   "rank": 66,
    "participantId": "p.inna-gaponenko",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 66,
     "PTS": 0.5,
     "ELO": 2314,
     "GP": 1
@@ -1795,14 +1999,14 @@
    }
   },
   {
-   "rank": 60,
+   "rank": 67,
    "participantId": "p.fiona-sieber",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 67,
     "PTS": 0.5,
     "ELO": 2273,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.fiona-sieber",
@@ -1818,17 +2022,17 @@
    "extra": {
     "team": "Rodewischer Schachmiezen",
     "performance": {
-     "rating": 1936,
+     "rating": 1915,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 61,
+   "rank": 68,
    "participantId": "p.zuzana-hagarova",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 68,
     "PTS": 0.5,
     "ELO": 2271,
     "GP": 2
@@ -1853,11 +2057,40 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 69,
+   "participantId": "p.elena-luminita-cosma",
+   "participantType": "person",
+   "stats": {
+    "RANK": 69,
+    "PTS": 0.5,
+    "ELO": 2250,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.elena-luminita-cosma",
+    "name": {
+     "full": "Elena-Luminita Cosma"
+    },
+    "nationalities": [
+     "RO"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "team": "SV Hemer 1932",
+    "performance": {
+     "rating": 2080,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 70,
    "participantId": "p.katarzyna-dwilewicz",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 70,
     "PTS": 0.5,
     "ELO": 2174,
     "GP": 2
@@ -1882,11 +2115,11 @@
    }
   },
   {
-   "rank": 63,
+   "rank": 71,
    "participantId": "p.lucie-rybackova",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 71,
     "PTS": 0.5,
     "ELO": 2163,
     "GP": 1
@@ -1911,11 +2144,11 @@
    }
   },
   {
-   "rank": 64,
+   "rank": 72,
    "participantId": "p.luisa-bashylina",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 72,
     "PTS": 0.5,
     "ELO": 2161,
     "GP": 3
@@ -1940,11 +2173,40 @@
    }
   },
   {
-   "rank": 65,
+   "rank": 73,
+   "participantId": "p.sarah-hund",
+   "participantType": "person",
+   "stats": {
+    "RANK": 73,
+    "PTS": 0.5,
+    "ELO": 2119,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.sarah-hund",
+    "name": {
+     "full": "Sarah Hund"
+    },
+    "nationalities": [
+     "CH"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "SK Freiburg-Zähringen 1887",
+    "performance": {
+     "rating": 2018,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 74,
    "participantId": "p.hannah-kuckling",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 74,
     "PTS": 0.5,
     "ELO": 2096,
     "GP": 3
@@ -1969,11 +2231,11 @@
    }
   },
   {
-   "rank": 66,
+   "rank": 75,
    "participantId": "p.barbara-hund",
    "participantType": "person",
    "stats": {
-    "RANK": 66,
+    "RANK": 75,
     "PTS": 0.5,
     "ELO": 2075,
     "GP": 3
@@ -1998,11 +2260,11 @@
    }
   },
   {
-   "rank": 67,
+   "rank": 76,
    "participantId": "p.charis-peglau",
    "participantType": "person",
    "stats": {
-    "RANK": 67,
+    "RANK": 76,
     "PTS": 0.5,
     "ELO": 2068,
     "GP": 2
@@ -2027,11 +2289,69 @@
    }
   },
   {
-   "rank": 68,
+   "rank": 77,
+   "participantId": "p.marianna-grineva",
+   "participantType": "person",
+   "stats": {
+    "RANK": 77,
+    "PTS": 0.5,
+    "ELO": 2052,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.marianna-grineva",
+    "name": {
+     "full": "Marianna Grineva"
+    },
+    "nationalities": [
+     "UA"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "SC 1957 Bad Königshofen",
+    "performance": {
+     "rating": 1825,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 78,
+   "participantId": "p.algi-acarbay",
+   "participantType": "person",
+   "stats": {
+    "RANK": 78,
+    "PTS": 0.5,
+    "ELO": 2037,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.algi-acarbay",
+    "name": {
+     "full": "Algi Acarbay"
+    },
+    "nationalities": [
+     "TR"
+    ],
+    "isCuban": false,
+    "title": "WCM"
+   },
+   "extra": {
+    "team": "FC Bayern München",
+    "performance": {
+     "rating": 2308,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 79,
    "participantId": "p.helene-dr-giss",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 79,
     "PTS": 0.5,
     "ELO": 2029,
     "GP": 2
@@ -2055,11 +2375,11 @@
    }
   },
   {
-   "rank": 69,
+   "rank": 80,
    "participantId": "p.emily-rosmait",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 80,
     "PTS": 0.5,
     "ELO": 1947,
     "GP": 2
@@ -2083,14 +2403,14 @@
    }
   },
   {
-   "rank": 70,
+   "rank": 81,
    "participantId": "p.jenni-wellenreich",
    "participantType": "person",
    "stats": {
-    "RANK": 70,
+    "RANK": 81,
     "PTS": 0.5,
     "ELO": 1856,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.jenni-wellenreich",
@@ -2105,17 +2425,45 @@
    "extra": {
     "team": "SK Freiburg-Zähringen 1887",
     "performance": {
-     "rating": 1947,
+     "rating": 1757,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 71,
+   "rank": 82,
+   "participantId": "p.isabella-artemenko",
+   "participantType": "person",
+   "stats": {
+    "RANK": 82,
+    "PTS": 0.5,
+    "ELO": 1825,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.isabella-artemenko",
+    "name": {
+     "full": "Isabella Artemenko"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "FC Bayern München",
+    "performance": {
+     "rating": 2052,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 83,
    "participantId": "p.gissel-karine-angarita-alvarez",
    "participantType": "person",
    "stats": {
-    "RANK": 71,
+    "RANK": 83,
     "PTS": 0.5,
     "ELO": 1770,
     "GP": 1
@@ -2139,11 +2487,11 @@
    }
   },
   {
-   "rank": 72,
+   "rank": 84,
    "participantId": "p.olivia-lukas",
    "participantType": "person",
    "stats": {
-    "RANK": 72,
+    "RANK": 84,
     "PTS": 0.5,
     "ELO": 1737,
     "GP": 2
@@ -2167,11 +2515,11 @@
    }
   },
   {
-   "rank": 73,
+   "rank": 85,
    "participantId": "p.nataliya-buksa.1996",
    "participantType": "person",
    "stats": {
-    "RANK": 73,
+    "RANK": 85,
     "PTS": 0.0,
     "ELO": 2367,
     "GP": 1
@@ -2197,11 +2545,11 @@
    }
   },
   {
-   "rank": 74,
+   "rank": 86,
    "participantId": "p.vesna-misanovic",
    "participantType": "person",
    "stats": {
-    "RANK": 74,
+    "RANK": 86,
     "PTS": 0.0,
     "ELO": 2228,
     "GP": 1
@@ -2226,11 +2574,11 @@
    }
   },
   {
-   "rank": 75,
+   "rank": 87,
    "participantId": "p.tereza-rodshtein",
    "participantType": "person",
    "stats": {
-    "RANK": 75,
+    "RANK": 87,
     "PTS": 0.0,
     "ELO": 2132,
     "GP": 1
@@ -2255,69 +2603,11 @@
    }
   },
   {
-   "rank": 76,
-   "participantId": "p.sarah-hund",
-   "participantType": "person",
-   "stats": {
-    "RANK": 76,
-    "PTS": 0.0,
-    "ELO": 2119,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.sarah-hund",
-    "name": {
-     "full": "Sarah Hund"
-    },
-    "nationalities": [
-     "CH"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "SK Freiburg-Zähringen 1887",
-    "performance": {
-     "rating": 1511,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 77,
-   "participantId": "p.eva-kulovana",
-   "participantType": "person",
-   "stats": {
-    "RANK": 77,
-    "PTS": 0.0,
-    "ELO": 2104,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.eva-kulovana",
-    "name": {
-     "full": "Eva Kulovana"
-    },
-    "nationalities": [
-     "CZ"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "team": "SV Hemer 1932",
-    "performance": {
-     "rating": 1429,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 78,
+   "rank": 88,
    "participantId": "p.silvia-dr-paddock",
    "participantType": "person",
    "stats": {
-    "RANK": 78,
+    "RANK": 88,
     "PTS": 0.0,
     "ELO": 2096,
     "GP": 2
@@ -2342,11 +2632,11 @@
    }
   },
   {
-   "rank": 79,
+   "rank": 89,
    "participantId": "p.maria-gosciniak",
    "participantType": "person",
    "stats": {
-    "RANK": 79,
+    "RANK": 89,
     "PTS": 0.0,
     "ELO": 2086,
     "GP": 1
@@ -2371,14 +2661,42 @@
    }
   },
   {
-   "rank": 80,
+   "rank": 90,
+   "participantId": "p.silvia-spiegelberg",
+   "participantType": "person",
+   "stats": {
+    "RANK": 90,
+    "PTS": 0.0,
+    "ELO": 2031,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.silvia-spiegelberg",
+    "name": {
+     "full": "Silvia Spiegelberg"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "SK Freiburg-Zähringen 1887",
+    "performance": {
+     "rating": 1339,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 91,
    "participantId": "p.annett-wagner-michel",
    "participantType": "person",
    "stats": {
-    "RANK": 80,
+    "RANK": 91,
     "PTS": 0.0,
     "ELO": 2031,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.annett-wagner-michel",
@@ -2394,17 +2712,17 @@
    "extra": {
     "team": "SC Rotation Pankow",
     "performance": {
-     "rating": 1144,
+     "rating": 1163,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 81,
+   "rank": 92,
    "participantId": "p.katerina-braeutigam",
    "participantType": "person",
    "stats": {
-    "RANK": 81,
+    "RANK": 92,
     "PTS": 0.0,
     "ELO": 2018,
     "GP": 2
@@ -2429,11 +2747,11 @@
    }
   },
   {
-   "rank": 82,
+   "rank": 93,
    "participantId": "p.nikola-mayrhuber",
    "participantType": "person",
    "stats": {
-    "RANK": 82,
+    "RANK": 93,
     "PTS": 0.0,
     "ELO": 2013,
     "GP": 1
@@ -2458,11 +2776,11 @@
    }
   },
   {
-   "rank": 83,
+   "rank": 94,
    "participantId": "p.inken-koehler",
    "participantType": "person",
    "stats": {
-    "RANK": 83,
+    "RANK": 94,
     "PTS": 0.0,
     "ELO": 2002,
     "GP": 1
@@ -2486,11 +2804,11 @@
    }
   },
   {
-   "rank": 84,
+   "rank": 95,
    "participantId": "p.lisa-marie-moeller",
    "participantType": "person",
    "stats": {
-    "RANK": 84,
+    "RANK": 95,
     "PTS": 0.0,
     "ELO": 1952,
     "GP": 2
@@ -2514,11 +2832,11 @@
    }
   },
   {
-   "rank": 85,
+   "rank": 96,
    "participantId": "p.felicitas-ophelia-carlstedt",
    "participantType": "person",
    "stats": {
-    "RANK": 85,
+    "RANK": 96,
     "PTS": 0.0,
     "ELO": 1895,
     "GP": 2
@@ -2542,11 +2860,11 @@
    }
   },
   {
-   "rank": 86,
+   "rank": 97,
    "participantId": "p.heike-sandner",
    "participantType": "person",
    "stats": {
-    "RANK": 86,
+    "RANK": 97,
     "PTS": 0.0,
     "ELO": 1809,
     "GP": 1
@@ -2570,11 +2888,11 @@
    }
   },
   {
-   "rank": 87,
+   "rank": 98,
    "participantId": "p.kashika-paliwal",
    "participantType": "person",
    "stats": {
-    "RANK": 87,
+    "RANK": 98,
     "PTS": 0.0,
     "ELO": 1714,
     "GP": 2
@@ -2598,11 +2916,11 @@
    }
   },
   {
-   "rank": 88,
+   "rank": 99,
    "participantId": "p.adelheid-peglau",
    "participantType": "person",
    "stats": {
-    "RANK": 88,
+    "RANK": 99,
     "PTS": 0.0,
     "ELO": 1593,
     "GP": 1
@@ -2626,11 +2944,11 @@
    }
   },
   {
-   "rank": 89,
+   "rank": 100,
    "participantId": "p.lorena-peglau",
    "participantType": "person",
    "stats": {
-    "RANK": 89,
+    "RANK": 100,
     "PTS": 0.0,
     "ELO": 1554,
     "GP": 1
@@ -2654,36 +2972,11 @@
    }
   },
   {
-   "rank": 90,
-   "participantId": "p.yuliia-osmak.1998",
-   "participantType": "person",
-   "stats": {
-    "RANK": 90,
-    "ELO": 2418,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.yuliia-osmak.1998",
-    "name": {
-     "full": "Yuliia Osmak"
-    },
-    "birthDate": "1998",
-    "nationalities": [
-     "UA"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "SC 1957 Bad Königshofen"
-   }
-  },
-  {
-   "rank": 91,
+   "rank": 101,
    "participantId": "p.ketino-kachiani-gersinska",
    "participantType": "person",
    "stats": {
-    "RANK": 91,
+    "RANK": 101,
     "ELO": 2322,
     "GP": 0
    },
@@ -2703,11 +2996,11 @@
    }
   },
   {
-   "rank": 92,
+   "rank": 102,
    "participantId": "p.machteld-van-foreest.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 92,
+    "RANK": 102,
     "ELO": 2317,
     "GP": 0
    },
@@ -2728,202 +3021,11 @@
    }
   },
   {
-   "rank": 93,
-   "participantId": "p.zoya-schleining",
-   "participantType": "person",
-   "stats": {
-    "RANK": 93,
-    "ELO": 2310,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.zoya-schleining",
-    "name": {
-     "full": "Zoya Schleining"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Schachfreunde Deizisau"
-   }
-  },
-  {
-   "rank": 94,
-   "participantId": "p.lara-schulze",
-   "participantType": "person",
-   "stats": {
-    "RANK": 94,
-    "ELO": 2284,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.lara-schulze",
-    "name": {
-     "full": "Lara Schulze"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Schachfreunde Deizisau"
-   }
-  },
-  {
-   "rank": 95,
-   "participantId": "p.elena-luminita-cosma",
-   "participantType": "person",
-   "stats": {
-    "RANK": 95,
-    "ELO": 2250,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.elena-luminita-cosma",
-    "name": {
-     "full": "Elena-Luminita Cosma"
-    },
-    "nationalities": [
-     "RO"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "team": "SV Hemer 1932"
-   }
-  },
-  {
-   "rank": 96,
-   "participantId": "p.alessia-mihaela-ciolacu",
-   "participantType": "person",
-   "stats": {
-    "RANK": 96,
-    "ELO": 2139,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.alessia-mihaela-ciolacu",
-    "name": {
-     "full": "Alessia-Mihaela Ciolacu"
-    },
-    "nationalities": [
-     "RO"
-    ],
-    "isCuban": false,
-    "title": "WIM"
-   },
-   "extra": {
-    "team": "SV Hemer 1932"
-   }
-  },
-  {
-   "rank": 97,
-   "participantId": "p.katarzyna-adamowicz",
-   "participantType": "person",
-   "stats": {
-    "RANK": 97,
-    "ELO": 2095,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.katarzyna-adamowicz",
-    "name": {
-     "full": "Katarzyna Adamowicz"
-    },
-    "nationalities": [
-     "PL"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "TuRa Harksheide"
-   }
-  },
-  {
-   "rank": 98,
-   "participantId": "p.marianna-grineva",
-   "participantType": "person",
-   "stats": {
-    "RANK": 98,
-    "ELO": 2052,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.marianna-grineva",
-    "name": {
-     "full": "Marianna Grineva"
-    },
-    "nationalities": [
-     "UA"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "SC 1957 Bad Königshofen"
-   }
-  },
-  {
-   "rank": 99,
-   "participantId": "p.algi-acarbay",
-   "participantType": "person",
-   "stats": {
-    "RANK": 99,
-    "ELO": 2037,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.algi-acarbay",
-    "name": {
-     "full": "Algi Acarbay"
-    },
-    "nationalities": [
-     "TR"
-    ],
-    "isCuban": false,
-    "title": "WCM"
-   },
-   "extra": {
-    "team": "FC Bayern München"
-   }
-  },
-  {
-   "rank": 100,
-   "participantId": "p.silvia-spiegelberg",
-   "participantType": "person",
-   "stats": {
-    "RANK": 100,
-    "ELO": 2031,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.silvia-spiegelberg",
-    "name": {
-     "full": "Silvia Spiegelberg"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "SK Freiburg-Zähringen 1887"
-   }
-  },
-  {
-   "rank": 101,
+   "rank": 103,
    "participantId": "p.jade-schmidt",
    "participantType": "person",
    "stats": {
-    "RANK": 101,
+    "RANK": 103,
     "ELO": 2015,
     "GP": 0
    },
@@ -2943,35 +3045,11 @@
    }
   },
   {
-   "rank": 102,
-   "participantId": "p.lisa-sickmann",
-   "participantType": "person",
-   "stats": {
-    "RANK": 102,
-    "ELO": 2003,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.lisa-sickmann",
-    "name": {
-     "full": "Lisa Sickmann"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "Hamburger SK"
-   }
-  },
-  {
-   "rank": 103,
+   "rank": 104,
    "participantId": "p.iris-mai",
    "participantType": "person",
    "stats": {
-    "RANK": 103,
+    "RANK": 104,
     "ELO": 1976,
     "GP": 0
    },
@@ -2988,29 +3066,6 @@
    },
    "extra": {
     "team": "SC Rotation Pankow"
-   }
-  },
-  {
-   "rank": 104,
-   "participantId": "p.isabella-artemenko",
-   "participantType": "person",
-   "stats": {
-    "RANK": 104,
-    "ELO": 1825,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.isabella-artemenko",
-    "name": {
-     "full": "Isabella Artemenko"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "FC Bayern München"
    }
   }
  ]

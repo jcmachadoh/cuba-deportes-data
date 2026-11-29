@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.ita-1:2026-27",
- "updatedAt": "2026-11-28T16:53:22Z",
+ "updatedAt": "2026-11-28T23:40:46Z",
  "sources": [
   "espn"
  ],
@@ -18,12 +18,33 @@
      "participantType": "team",
      "rank": 1,
      "stats": {
-      "GP": 12,
-      "W": 10,
+      "GP": 13,
+      "W": 11,
       "D": 2,
       "L": 0,
-      "GF": 28,
-      "GA": 9,
+      "GF": 30,
+      "GA": 10,
+      "GD": 20,
+      "PTS": 35
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.internazionale",
+     "participantType": "team",
+     "rank": 2,
+     "stats": {
+      "GP": 13,
+      "W": 10,
+      "D": 2,
+      "L": 1,
+      "GF": 36,
+      "GA": 17,
       "GD": 19,
       "PTS": 32
      },
@@ -37,7 +58,7 @@
     {
      "participantId": "soccer.as-roma",
      "participantType": "team",
-     "rank": 2,
+     "rank": 3,
      "stats": {
       "GP": 12,
       "W": 9,
@@ -47,27 +68,6 @@
       "GA": 11,
       "GD": 25,
       "PTS": 30
-     },
-     "extra": {
-      "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.internazionale",
-     "participantType": "team",
-     "rank": 3,
-     "stats": {
-      "GP": 12,
-      "W": 9,
-      "D": 2,
-      "L": 1,
-      "GF": 32,
-      "GA": 17,
-      "GD": 15,
-      "PTS": 29
      },
      "extra": {
       "note": {
@@ -191,7 +191,7 @@
      }
     },
     {
-     "participantId": "soccer.genoa",
+     "participantId": "soccer.cagliari",
      "participantType": "team",
      "rank": 10,
      "stats": {
@@ -199,23 +199,23 @@
       "W": 5,
       "D": 1,
       "L": 6,
-      "GF": 13,
-      "GA": 16,
-      "GD": -3,
+      "GF": 10,
+      "GA": 17,
+      "GD": -7,
       "PTS": 16
      }
     },
     {
-     "participantId": "soccer.cagliari",
+     "participantId": "soccer.genoa",
      "participantType": "team",
      "rank": 11,
      "stats": {
-      "GP": 12,
+      "GP": 13,
       "W": 5,
       "D": 1,
-      "L": 6,
-      "GF": 10,
-      "GA": 17,
+      "L": 7,
+      "GF": 13,
+      "GA": 20,
       "GD": -7,
       "PTS": 16
      }
@@ -240,13 +240,13 @@
      "participantType": "team",
      "rank": 13,
      "stats": {
-      "GP": 12,
+      "GP": 13,
       "W": 4,
       "D": 2,
-      "L": 6,
-      "GF": 15,
-      "GA": 18,
-      "GD": -3,
+      "L": 7,
+      "GF": 16,
+      "GA": 20,
+      "GD": -4,
       "PTS": 14
      }
     },
