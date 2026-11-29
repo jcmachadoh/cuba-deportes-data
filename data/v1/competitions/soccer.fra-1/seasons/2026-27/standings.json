@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.fra-1:2026-27",
- "updatedAt": "2026-11-28T23:40:47Z",
+ "updatedAt": "2026-11-29T16:57:02Z",
  "sources": [
   "espn"
  ],
@@ -56,9 +56,30 @@
      }
     },
     {
-     "participantId": "soccer.brest",
+     "participantId": "soccer.marseille",
      "participantType": "team",
      "rank": 3,
+     "stats": {
+      "GP": 12,
+      "W": 7,
+      "D": 0,
+      "L": 5,
+      "GF": 26,
+      "GA": 17,
+      "GD": 9,
+      "PTS": 21
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.brest",
+     "participantType": "team",
+     "rank": 4,
      "stats": {
       "GP": 12,
       "W": 6,
@@ -71,15 +92,15 @@
      },
      "extra": {
       "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
+       "text": "Champions League qualifying",
+       "color": "#B5E7CE"
       }
      }
     },
     {
      "participantId": "soccer.lille",
      "participantType": "team",
-     "rank": 4,
+     "rank": 5,
      "stats": {
       "GP": 12,
       "W": 6,
@@ -92,15 +113,15 @@
      },
      "extra": {
       "note": {
-       "text": "Champions League qualifying",
-       "color": "#B5E7CE"
+       "text": "Europa League",
+       "color": "#B2BFD0"
       }
      }
     },
     {
      "participantId": "soccer.lyon",
      "participantType": "team",
-     "rank": 5,
+     "rank": 6,
      "stats": {
       "GP": 11,
       "W": 6,
@@ -121,7 +142,7 @@
     {
      "participantId": "soccer.nice",
      "participantType": "team",
-     "rank": 6,
+     "rank": 7,
      "stats": {
       "GP": 12,
       "W": 6,
@@ -131,27 +152,6 @@
       "GA": 16,
       "GD": 5,
       "PTS": 20
-     },
-     "extra": {
-      "note": {
-       "text": "Europa League",
-       "color": "#B2BFD0"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.marseille",
-     "participantType": "team",
-     "rank": 7,
-     "stats": {
-      "GP": 11,
-      "W": 6,
-      "D": 0,
-      "L": 5,
-      "GF": 24,
-      "GA": 17,
-      "GD": 7,
-      "PTS": 18
      },
      "extra": {
       "note": {
@@ -266,24 +266,9 @@
      }
     },
     {
-     "participantId": "soccer.aj-auxerre",
-     "participantType": "team",
-     "rank": 15,
-     "stats": {
-      "GP": 11,
-      "W": 3,
-      "D": 2,
-      "L": 6,
-      "GF": 14,
-      "GA": 25,
-      "GD": -11,
-      "PTS": 11
-     }
-    },
-    {
      "participantId": "soccer.troyes",
      "participantType": "team",
-     "rank": 16,
+     "rank": 15,
      "stats": {
       "GP": 12,
       "W": 3,
@@ -292,6 +277,21 @@
       "GF": 11,
       "GA": 22,
       "GD": -11,
+      "PTS": 11
+     }
+    },
+    {
+     "participantId": "soccer.aj-auxerre",
+     "participantType": "team",
+     "rank": 16,
+     "stats": {
+      "GP": 12,
+      "W": 3,
+      "D": 2,
+      "L": 7,
+      "GF": 14,
+      "GA": 27,
+      "GD": -13,
       "PTS": 11
      },
      "extra": {

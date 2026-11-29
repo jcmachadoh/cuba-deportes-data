@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.eng-1:2026-27",
- "updatedAt": "2026-11-28T23:40:44Z",
+ "updatedAt": "2026-11-29T16:56:59Z",
  "sources": [
   "espn"
  ],
@@ -39,13 +39,13 @@
      "participantType": "team",
      "rank": 2,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 7,
       "D": 1,
-      "L": 3,
+      "L": 4,
       "GF": 26,
-      "GA": 9,
-      "GD": 17,
+      "GA": 10,
+      "GD": 16,
       "PTS": 22
      },
      "extra": {
@@ -81,14 +81,14 @@
      "participantType": "team",
      "rank": 4,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 6,
-      "D": 3,
+      "D": 4,
       "L": 2,
-      "GF": 18,
-      "GA": 10,
+      "GF": 19,
+      "GA": 11,
       "GD": 8,
-      "PTS": 21
+      "PTS": 22
      },
      "extra": {
       "note": {
@@ -98,18 +98,18 @@
      }
     },
     {
-     "participantId": "soccer.brentford",
+     "participantId": "soccer.afc-bournemouth",
      "participantType": "team",
      "rank": 5,
      "stats": {
       "GP": 12,
-      "W": 5,
-      "D": 5,
-      "L": 2,
-      "GF": 24,
-      "GA": 11,
-      "GD": 13,
-      "PTS": 20
+      "W": 6,
+      "D": 3,
+      "L": 3,
+      "GF": 20,
+      "GA": 15,
+      "GD": 5,
+      "PTS": 21
      },
      "extra": {
       "note": {
@@ -119,9 +119,24 @@
      }
     },
     {
-     "participantId": "soccer.leeds-united",
+     "participantId": "soccer.brentford",
      "participantType": "team",
      "rank": 6,
+     "stats": {
+      "GP": 12,
+      "W": 5,
+      "D": 5,
+      "L": 2,
+      "GF": 24,
+      "GA": 11,
+      "GD": 13,
+      "PTS": 20
+     }
+    },
+    {
+     "participantId": "soccer.leeds-united",
+     "participantType": "team",
+     "rank": 7,
      "stats": {
       "GP": 12,
       "W": 5,
@@ -134,24 +149,54 @@
      }
     },
     {
-     "participantId": "soccer.afc-bournemouth",
+     "participantId": "soccer.tottenham-hotspur",
      "participantType": "team",
-     "rank": 7,
+     "rank": 8,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 5,
       "D": 3,
-      "L": 3,
-      "GF": 18,
-      "GA": 14,
-      "GD": 4,
+      "L": 4,
+      "GF": 14,
+      "GA": 11,
+      "GD": 3,
       "PTS": 18
+     }
+    },
+    {
+     "participantId": "soccer.hull-city",
+     "participantType": "team",
+     "rank": 9,
+     "stats": {
+      "GP": 12,
+      "W": 4,
+      "D": 5,
+      "L": 3,
+      "GF": 16,
+      "GA": 13,
+      "GD": 3,
+      "PTS": 17
+     }
+    },
+    {
+     "participantId": "soccer.everton",
+     "participantType": "team",
+     "rank": 10,
+     "stats": {
+      "GP": 12,
+      "W": 4,
+      "D": 5,
+      "L": 3,
+      "GF": 13,
+      "GA": 15,
+      "GD": -2,
+      "PTS": 17
      }
     },
     {
      "participantId": "soccer.chelsea",
      "participantType": "team",
-     "rank": 8,
+     "rank": 11,
      "stats": {
       "GP": 12,
       "W": 5,
@@ -164,39 +209,24 @@
      }
     },
     {
-     "participantId": "soccer.everton",
+     "participantId": "soccer.newcastle-united",
      "participantType": "team",
-     "rank": 9,
+     "rank": 12,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 4,
       "D": 4,
-      "L": 3,
-      "GF": 12,
-      "GA": 14,
+      "L": 4,
+      "GF": 16,
+      "GA": 18,
       "GD": -2,
       "PTS": 16
      }
     },
     {
-     "participantId": "soccer.tottenham-hotspur",
-     "participantType": "team",
-     "rank": 10,
-     "stats": {
-      "GP": 11,
-      "W": 4,
-      "D": 3,
-      "L": 4,
-      "GF": 12,
-      "GA": 11,
-      "GD": 1,
-      "PTS": 15
-     }
-    },
-    {
      "participantId": "soccer.aston-villa",
      "participantType": "team",
-     "rank": 11,
+     "rank": 13,
      "stats": {
       "GP": 12,
       "W": 3,
@@ -206,36 +236,6 @@
       "GA": 19,
       "GD": -3,
       "PTS": 15
-     }
-    },
-    {
-     "participantId": "soccer.hull-city",
-     "participantType": "team",
-     "rank": 12,
-     "stats": {
-      "GP": 11,
-      "W": 3,
-      "D": 5,
-      "L": 3,
-      "GF": 13,
-      "GA": 11,
-      "GD": 2,
-      "PTS": 14
-     }
-    },
-    {
-     "participantId": "soccer.newcastle-united",
-     "participantType": "team",
-     "rank": 13,
-     "stats": {
-      "GP": 11,
-      "W": 3,
-      "D": 4,
-      "L": 4,
-      "GF": 15,
-      "GA": 18,
-      "GD": -3,
-      "PTS": 13
      }
     },
     {
@@ -288,13 +288,13 @@
      "participantType": "team",
      "rank": 17,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 2,
       "D": 5,
-      "L": 4,
-      "GF": 11,
-      "GA": 13,
-      "GD": -2,
+      "L": 5,
+      "GF": 12,
+      "GA": 15,
+      "GD": -3,
       "PTS": 11
      }
     },
@@ -303,13 +303,13 @@
      "participantType": "team",
      "rank": 18,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 2,
       "D": 3,
-      "L": 6,
+      "L": 7,
       "GF": 8,
-      "GA": 17,
-      "GD": -9,
+      "GA": 19,
+      "GD": -11,
       "PTS": 9
      },
      "extra": {
@@ -345,13 +345,13 @@
      "participantType": "team",
      "rank": 20,
      "stats": {
-      "GP": 11,
+      "GP": 12,
       "W": 2,
       "D": 1,
-      "L": 8,
-      "GF": 12,
-      "GA": 27,
-      "GD": -15,
+      "L": 9,
+      "GF": 14,
+      "GA": 30,
+      "GD": -16,
       "PTS": 7
      },
      "extra": {
