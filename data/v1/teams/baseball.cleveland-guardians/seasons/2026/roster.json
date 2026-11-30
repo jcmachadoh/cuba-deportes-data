@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "roster",
  "id": "baseball.cleveland-guardians:2026",
- "updatedAt": "2026-11-27T18:27:09Z",
+ "updatedAt": "2026-11-30T21:40:30Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -17,6 +17,24 @@
     "es": "Lanzadores"
    },
    "players": [
+    {
+     "personId": "p.foster-griffin.1995",
+     "number": "22",
+     "position": "P",
+     "role": "player",
+     "status": "Active",
+     "person": {
+      "id": "p.foster-griffin.1995",
+      "name": {
+       "full": "Foster Griffin",
+       "first": "Foster",
+       "last": "Griffin"
+      },
+      "birthDate": "1995-07-27",
+      "isCuban": false,
+      "birthCountry": "US"
+     }
+    },
     {
      "personId": "p.craig-yoho.1999",
      "number": "23",
@@ -736,31 +754,6 @@
       "birthDate": "2005-05-19",
       "isCuban": false,
       "birthCountry": "VE"
-     }
-    }
-   ]
-  },
-  {
-   "code": "DH",
-   "name": {
-    "es": "Bateadores designados"
-   },
-   "players": [
-    {
-     "personId": "p.jose-tena.2001",
-     "position": "DH",
-     "role": "player",
-     "status": "Active",
-     "person": {
-      "id": "p.jose-tena.2001",
-      "name": {
-       "full": "José Tena",
-       "first": "José",
-       "last": "Tena"
-      },
-      "birthDate": "2001-03-20",
-      "isCuban": false,
-      "birthCountry": "DO"
      }
     }
    ]
