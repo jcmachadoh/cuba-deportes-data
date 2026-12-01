@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:YWNPDkS6",
- "updatedAt": "2026-11-30T22:03:30Z",
+ "updatedAt": "2026-12-01T16:27:24Z",
  "sources": [
   "lichess"
  ],
@@ -40,7 +40,7 @@
    {
     "name": "Round 4",
     "startsAt": 1796114700000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 5",
@@ -76,9 +76,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 2.5,
+    "PTS": 3.5,
     "ELO": 2657,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.frederik-svane.2004",
@@ -94,106 +94,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2896,
-     "isUncertain": true
+     "rating": 2940,
+     "isUncertain": false
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.aram-hakobyan.2001",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 2.0,
-    "ELO": 2644,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.aram-hakobyan.2001",
-    "name": {
-     "full": "Aram Hakobyan"
-    },
-    "birthDate": "2001",
-    "nationalities": [
-     "AM"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2754,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 3,
-   "participantId": "p.mukhammadzokhid-suyarov.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 2.0,
-    "ELO": 2549,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.mukhammadzokhid-suyarov.2009",
-    "name": {
-     "full": "Mukhammadzokhid Suyarov"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2699,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 4,
-   "participantId": "p.jakhongir-vakhidov",
-   "participantType": "person",
-   "stats": {
-    "RANK": 4,
-    "PTS": 2.0,
-    "ELO": 2533,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.jakhongir-vakhidov",
-    "name": {
-     "full": "Jakhongir Vakhidov"
-    },
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2667,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 5,
    "participantId": "p.chithambaram-vr-aravindh.1999",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
-    "PTS": 1.5,
+    "RANK": 2,
+    "PTS": 2.5,
     "ELO": 2673,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.chithambaram-vr-aravindh.1999",
@@ -209,8 +123,94 @@
    },
    "extra": {
     "performance": {
-     "rating": 2575,
-     "isUncertain": true
+     "rating": 2660,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.aram-hakobyan.2001",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 2.5,
+    "ELO": 2644,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.aram-hakobyan.2001",
+    "name": {
+     "full": "Aram Hakobyan"
+    },
+    "birthDate": "2001",
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2697,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.mukhammadzokhid-suyarov.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 2.5,
+    "ELO": 2549,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.mukhammadzokhid-suyarov.2009",
+    "name": {
+     "full": "Mukhammadzokhid Suyarov"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2682,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.jakhongir-vakhidov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 2.0,
+    "ELO": 2533,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.jakhongir-vakhidov",
+    "name": {
+     "full": "Jakhongir Vakhidov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2576,
+     "isUncertain": false
     }
    }
   },
@@ -220,9 +220,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 6,
-    "PTS": 1.5,
+    "PTS": 2.0,
     "ELO": 2517,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.khumoyun-begmuratov.2010",
@@ -238,8 +238,8 @@
    },
    "extra": {
     "performance": {
-     "rating": 2564,
-     "isUncertain": true
+     "rating": 2581,
+     "isUncertain": false
     }
    }
   },
@@ -249,9 +249,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2621,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.anton-korobov",
@@ -266,8 +266,8 @@
    },
    "extra": {
     "performance": {
-     "rating": 2482,
-     "isUncertain": true
+     "rating": 2505,
+     "isUncertain": false
     }
    }
   },
@@ -277,9 +277,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 8,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2616,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.etienne-bacrot",
@@ -294,48 +294,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2525,
-     "isUncertain": true
+     "rating": 2552,
+     "isUncertain": false
     }
    }
   },
   {
    "rank": 9,
-   "participantId": "p.abdimalik-abdisalimov",
+   "participantId": "p.alexander-donchenko",
    "participantType": "person",
    "stats": {
     "RANK": 9,
     "PTS": 1.0,
-    "ELO": 2562,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.abdimalik-abdisalimov",
-    "name": {
-     "full": "Abdimalik Abdisalimov"
-    },
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2484,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 10,
-   "participantId": "p.alexander-donchenko",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "PTS": 0.5,
     "ELO": 2611,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.alexander-donchenko",
@@ -350,8 +322,36 @@
    },
    "extra": {
     "performance": {
-     "rating": 2333,
-     "isUncertain": true
+     "rating": 2414,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.abdimalik-abdisalimov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 1.0,
+    "ELO": 2562,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.abdimalik-abdisalimov",
+    "name": {
+     "full": "Abdimalik Abdisalimov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2428,
+     "isUncertain": false
     }
    }
   }
