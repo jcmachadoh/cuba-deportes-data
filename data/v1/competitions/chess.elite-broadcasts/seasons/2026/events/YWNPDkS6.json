@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:YWNPDkS6",
- "updatedAt": "2026-12-01T16:27:24Z",
+ "updatedAt": "2026-12-02T13:55:27Z",
  "sources": [
   "lichess"
  ],
@@ -45,7 +45,7 @@
    {
     "name": "Round 5",
     "startsAt": 1796201100000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 6",
@@ -76,9 +76,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 3.5,
+    "PTS": 4.5,
     "ELO": 2657,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.frederik-svane.2004",
@@ -94,49 +94,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2940,
+     "rating": 2959,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.chithambaram-vr-aravindh.1999",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 2.5,
-    "ELO": 2673,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.chithambaram-vr-aravindh.1999",
-    "name": {
-     "full": "Chithambaram VR. Aravindh"
-    },
-    "birthDate": "1999",
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2660,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 3,
    "participantId": "p.aram-hakobyan.2001",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 2.5,
+    "RANK": 2,
+    "PTS": 3.5,
     "ELO": 2644,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.aram-hakobyan.2001",
@@ -152,77 +123,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2697,
+     "rating": 2753,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 4,
-   "participantId": "p.mukhammadzokhid-suyarov.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 4,
-    "PTS": 2.5,
-    "ELO": 2549,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.mukhammadzokhid-suyarov.2009",
-    "name": {
-     "full": "Mukhammadzokhid Suyarov"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2682,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 5,
-   "participantId": "p.jakhongir-vakhidov",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "PTS": 2.0,
-    "ELO": 2533,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.jakhongir-vakhidov",
-    "name": {
-     "full": "Jakhongir Vakhidov"
-    },
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2576,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 6,
+   "rank": 3,
    "participantId": "p.khumoyun-begmuratov.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
-    "PTS": 2.0,
+    "RANK": 3,
+    "PTS": 3.0,
     "ELO": 2517,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.khumoyun-begmuratov.2010",
@@ -238,7 +152,93 @@
    },
    "extra": {
     "performance": {
-     "rating": 2581,
+     "rating": 2672,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.chithambaram-vr-aravindh.1999",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 2.5,
+    "ELO": 2673,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.chithambaram-vr-aravindh.1999",
+    "name": {
+     "full": "Chithambaram VR. Aravindh"
+    },
+    "birthDate": "1999",
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2556,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.mukhammadzokhid-suyarov.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 2.5,
+    "ELO": 2549,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.mukhammadzokhid-suyarov.2009",
+    "name": {
+     "full": "Mukhammadzokhid Suyarov"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2601,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.jakhongir-vakhidov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 2.5,
+    "ELO": 2533,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.jakhongir-vakhidov",
+    "name": {
+     "full": "Jakhongir Vakhidov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2586,
      "isUncertain": false
     }
    }
@@ -249,15 +249,16 @@
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 1.5,
+    "PTS": 2.0,
     "ELO": 2621,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.anton-korobov",
     "name": {
      "full": "Anton Korobov"
     },
+    "birthDate": "1985",
     "nationalities": [
      "UA"
     ],
@@ -266,7 +267,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2505,
+     "rating": 2508,
      "isUncertain": false
     }
    }
@@ -279,7 +280,7 @@
     "RANK": 8,
     "PTS": 1.5,
     "ELO": 2616,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.etienne-bacrot",
@@ -294,7 +295,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2552,
+     "rating": 2489,
      "isUncertain": false
     }
    }
@@ -305,9 +306,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 9,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2611,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.alexander-donchenko",
@@ -322,7 +323,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2414,
+     "rating": 2445,
      "isUncertain": false
     }
    }
@@ -333,9 +334,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 10,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2562,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.abdimalik-abdisalimov",
@@ -350,7 +351,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2428,
+     "rating": 2469,
      "isUncertain": false
     }
    }

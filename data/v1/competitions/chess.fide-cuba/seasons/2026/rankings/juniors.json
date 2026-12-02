@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "ranking",
  "id": "chess.fide-cuba:2026:juniors",
- "updatedAt": "2026-11-30T00:14:28Z",
+ "updatedAt": "2026-12-02T13:54:36Z",
  "sources": [
   "fide"
  ],
@@ -10,22 +10,46 @@
  "season": "2026",
  "rankingId": "juniors",
  "name": "Ranking FIDE CUB · Juvenil (sub-20)",
- "asOf": "2026-11-29",
+ "asOf": "2026-12-01",
  "championId": null,
  "extra": {
   "federation": "CUB",
-  "totalPlayers": 2760,
-  "activePlayers": 569,
-  "fileDate": "2026-11-29",
+  "totalPlayers": 2764,
+  "activePlayers": 577,
+  "fileDate": "2026-12-01",
   "url": "https://ratings.fide.com/download/standard_rating_list_xml.zip"
  },
  "entries": [
   {
    "rank": 1,
-   "participantId": "p.adrian-jesus-almaguel-mendez.2009",
+   "participantId": "p.daniel-hidalgo-diaz.2008",
    "participantType": "person",
    "stats": {
     "RANK": 1,
+    "ELO": 2373
+   },
+   "person": {
+    "id": "p.daniel-hidalgo-diaz.2008",
+    "name": {
+     "full": "Daniel Hidalgo Diaz"
+    },
+    "birthDate": "2008",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true,
+    "title": "IM"
+   },
+   "extra": {
+    "games": 19
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.adrian-jesus-almaguel-mendez.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
     "ELO": 2367
    },
    "person": {
@@ -42,35 +66,35 @@
    }
   },
   {
-   "rank": 2,
-   "participantId": "p.daniel-hidalgo-diaz.2008",
+   "rank": 3,
+   "participantId": "p.brayan-torres-valiente.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
-    "ELO": 2367
+    "RANK": 3,
+    "ELO": 2340
    },
    "person": {
-    "id": "p.daniel-hidalgo-diaz.2008",
+    "id": "p.brayan-torres-valiente.2006",
     "name": {
-     "full": "Daniel Hidalgo Diaz"
+     "full": "Brayan Torres Valiente"
     },
-    "birthDate": "2008",
+    "birthDate": "2006",
     "nationalities": [
      "CU"
     ],
     "isCuban": true,
-    "title": "IM"
+    "title": "FM"
    },
    "extra": {
-    "games": 13
+    "games": 10
    }
   },
   {
-   "rank": 3,
+   "rank": 4,
    "participantId": "p.derek-alejand-gonzalez-hernandez.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
+    "RANK": 4,
     "ELO": 2338
    },
    "person": {
@@ -87,11 +111,11 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "participantId": "p.raymond-daniel-azahares-serrano.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 5,
     "ELO": 2330
    },
    "person": {
@@ -108,54 +132,12 @@
    }
   },
   {
-   "rank": 5,
-   "participantId": "p.felipe-herrera-benitez.2010",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "ELO": 2325
-   },
-   "person": {
-    "id": "p.felipe-herrera-benitez.2010",
-    "name": {
-     "full": "Felipe Herrera Benitez"
-    },
-    "birthDate": "2010",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true,
-    "title": "IM"
-   }
-  },
-  {
    "rank": 6,
-   "participantId": "p.brayan-torres-valiente.2006",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "ELO": 2310
-   },
-   "person": {
-    "id": "p.brayan-torres-valiente.2006",
-    "name": {
-     "full": "Brayan Torres Valiente"
-    },
-    "birthDate": "2006",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true,
-    "title": "FM"
-   }
-  },
-  {
-   "rank": 7,
    "participantId": "p.leduard-manuel-gonzalez-soler.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
-    "ELO": 2305
+    "RANK": 6,
+    "ELO": 2327
    },
    "person": {
     "id": "p.leduard-manuel-gonzalez-soler.2007",
@@ -168,6 +150,33 @@
     ],
     "isCuban": true,
     "title": "IM"
+   },
+   "extra": {
+    "games": 10
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.felipe-herrera-benitez.2010",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "ELO": 2310
+   },
+   "person": {
+    "id": "p.felipe-herrera-benitez.2010",
+    "name": {
+     "full": "Felipe Herrera Benitez"
+    },
+    "birthDate": "2010",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true,
+    "title": "IM"
+   },
+   "extra": {
+    "games": 10
    }
   },
   {
@@ -188,18 +197,55 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 10
    }
   },
   {
    "rank": 9,
-   "participantId": "p.ronniel-abraham-ramirez-cabreja.2007",
+   "participantId": "p.dariel-morales-lezcano.2006",
    "participantType": "person",
    "stats": {
     "RANK": 9,
-    "ELO": 2273
+    "ELO": 2266
+   },
+   "person": {
+    "id": "p.dariel-morales-lezcano.2006",
+    "name": {
+     "full": "Dariel Morales Lezcano"
+    },
+    "birthDate": "2006",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.david-alejan-calzadilla-gonzalez.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "ELO": 2258
+   },
+   "person": {
+    "id": "p.david-alejan-calzadilla-gonzalez.2009",
+    "name": {
+     "full": "David Alejan Calzadilla Gonzalez"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 11,
+   "participantId": "p.ronniel-abraham-ramirez-cabreja.2007",
+   "participantType": "person",
+   "stats": {
+    "RANK": 11,
+    "ELO": 2255
    },
    "person": {
     "id": "p.ronniel-abraham-ramirez-cabreja.2007",
@@ -215,49 +261,6 @@
    },
    "extra": {
     "games": 10
-   }
-  },
-  {
-   "rank": 10,
-   "participantId": "p.dariel-morales-lezcano.2006",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "ELO": 2266
-   },
-   "person": {
-    "id": "p.dariel-morales-lezcano.2006",
-    "name": {
-     "full": "Dariel Morales Lezcano"
-    },
-    "birthDate": "2006",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 10
-   }
-  },
-  {
-   "rank": 11,
-   "participantId": "p.david-alejan-calzadilla-gonzalez.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 11,
-    "ELO": 2258
-   },
-   "person": {
-    "id": "p.david-alejan-calzadilla-gonzalez.2009",
-    "name": {
-     "full": "David Alejan Calzadilla Gonzalez"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
    }
   },
   {
@@ -320,9 +323,6 @@
     ],
     "isCuban": true,
     "title": "FM"
-   },
-   "extra": {
-    "games": 10
    }
   },
   {
@@ -352,7 +352,7 @@
    "participantType": "person",
    "stats": {
     "RANK": 16,
-    "ELO": 2205
+    "ELO": 2208
    },
    "person": {
     "id": "p.yadel-alejandro-acosta-guerrero.2008",
@@ -364,6 +364,9 @@
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 9
    }
   },
   {
@@ -372,7 +375,7 @@
    "participantType": "person",
    "stats": {
     "RANK": 17,
-    "ELO": 2174
+    "ELO": 2156
    },
    "person": {
     "id": "p.jinela-de-cari-rodriguez-rivero.2009",
@@ -385,15 +388,38 @@
     ],
     "isCuban": true,
     "title": "WIM"
+   },
+   "extra": {
+    "games": 11
    }
   },
   {
    "rank": 18,
-   "participantId": "p.jose-angel-rodriguez-hernandez.2007",
+   "participantId": "p.diego-torres-ymas.2008",
    "participantType": "person",
    "stats": {
     "RANK": 18,
-    "ELO": 2157
+    "ELO": 2156
+   },
+   "person": {
+    "id": "p.diego-torres-ymas.2008",
+    "name": {
+     "full": "Diego Torres Ymas"
+    },
+    "birthDate": "2008",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 19,
+   "participantId": "p.jose-angel-rodriguez-hernandez.2007",
+   "participantType": "person",
+   "stats": {
+    "RANK": 19,
+    "ELO": 2151
    },
    "person": {
     "id": "p.jose-angel-rodriguez-hernandez.2007",
@@ -408,29 +434,6 @@
    },
    "extra": {
     "games": 4
-   }
-  },
-  {
-   "rank": 19,
-   "participantId": "p.diego-torres-ymas.2008",
-   "participantType": "person",
-   "stats": {
-    "RANK": 19,
-    "ELO": 2156
-   },
-   "person": {
-    "id": "p.diego-torres-ymas.2008",
-    "name": {
-     "full": "Diego Torres Ymas"
-    },
-    "birthDate": "2008",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
@@ -496,30 +499,10 @@
   },
   {
    "rank": 23,
-   "participantId": "p.cristian-de-jesus-tenst-fong.2012",
-   "participantType": "person",
-   "stats": {
-    "RANK": 23,
-    "ELO": 2118
-   },
-   "person": {
-    "id": "p.cristian-de-jesus-tenst-fong.2012",
-    "name": {
-     "full": "Cristian De Jesus Tenst Fong"
-    },
-    "birthDate": "2012",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 24,
    "participantId": "p.yurislandy-hernandez-elias.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 24,
+    "RANK": 23,
     "ELO": 2115
    },
    "person": {
@@ -535,11 +518,11 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 24,
    "participantId": "p.carlos-ernesto-piedra-toboso.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 24,
     "ELO": 2104
    },
    "person": {
@@ -555,12 +538,12 @@
    }
   },
   {
-   "rank": 26,
+   "rank": 25,
    "participantId": "p.haden-zuaznabal-duarte.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 26,
-    "ELO": 2103
+    "RANK": 25,
+    "ELO": 2097
    },
    "person": {
     "id": "p.haden-zuaznabal-duarte.2009",
@@ -576,6 +559,29 @@
    },
    "extra": {
     "games": 9
+   }
+  },
+  {
+   "rank": 26,
+   "participantId": "p.ronald-manuel-espinosa-castaneda.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 26,
+    "ELO": 2093
+   },
+   "person": {
+    "id": "p.ronald-manuel-espinosa-castaneda.2011",
+    "name": {
+     "full": "Ronald Manuel Espinosa Castaneda"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 18
    }
   },
   {
@@ -641,10 +647,34 @@
   },
   {
    "rank": 30,
-   "participantId": "p.alex-herrera-pedroso.2010",
+   "participantId": "p.erick-angelo-ravelo-lobaina.2012",
    "participantType": "person",
    "stats": {
     "RANK": 30,
+    "ELO": 2078
+   },
+   "person": {
+    "id": "p.erick-angelo-ravelo-lobaina.2012",
+    "name": {
+     "full": "Erick Angelo Ravelo Lobaina"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true,
+    "title": "CM"
+   },
+   "extra": {
+    "games": 9
+   }
+  },
+  {
+   "rank": 31,
+   "participantId": "p.alex-herrera-pedroso.2010",
+   "participantType": "person",
+   "stats": {
+    "RANK": 31,
     "ELO": 2075
    },
    "person": {
@@ -657,32 +687,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 11
-   }
-  },
-  {
-   "rank": 31,
-   "participantId": "p.diego-jimenez-leyva.2012",
-   "participantType": "person",
-   "stats": {
-    "RANK": 31,
-    "ELO": 2067
-   },
-   "person": {
-    "id": "p.diego-jimenez-leyva.2012",
-    "name": {
-     "full": "Diego Jimenez Leyva"
-    },
-    "birthDate": "2012",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 3
    }
   },
   {
@@ -703,17 +707,37 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
    "rank": 33,
-   "participantId": "p.bryan-leon-infante.2011",
+   "participantId": "p.diego-jimenez-leyva.2012",
    "participantType": "person",
    "stats": {
     "RANK": 33,
+    "ELO": 2060
+   },
+   "person": {
+    "id": "p.diego-jimenez-leyva.2012",
+    "name": {
+     "full": "Diego Jimenez Leyva"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 10
+   }
+  },
+  {
+   "rank": 34,
+   "participantId": "p.bryan-leon-infante.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 34,
     "ELO": 2059
    },
    "person": {
@@ -729,11 +753,11 @@
    }
   },
   {
-   "rank": 34,
+   "rank": 35,
    "participantId": "p.andy-rody-hernandez-santana.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
+    "RANK": 35,
     "ELO": 2055
    },
    "person": {
@@ -749,35 +773,34 @@
    }
   },
   {
-   "rank": 35,
-   "participantId": "p.erick-angelo-ravelo-lobaina.2012",
+   "rank": 36,
+   "participantId": "p.cristian-de-jesus-tenst-fong.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
-    "ELO": 2050
+    "RANK": 36,
+    "ELO": 2054
    },
    "person": {
-    "id": "p.erick-angelo-ravelo-lobaina.2012",
+    "id": "p.cristian-de-jesus-tenst-fong.2012",
     "name": {
-     "full": "Erick Angelo Ravelo Lobaina"
+     "full": "Cristian De Jesus Tenst Fong"
     },
     "birthDate": "2012",
     "nationalities": [
      "CU"
     ],
-    "isCuban": true,
-    "title": "CM"
+    "isCuban": true
    },
    "extra": {
     "games": 9
    }
   },
   {
-   "rank": 36,
+   "rank": 37,
    "participantId": "p.lauren-sofia-santana-ovalle.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 36,
+    "RANK": 37,
     "ELO": 2050
    },
    "person": {
@@ -793,11 +816,11 @@
    }
   },
   {
-   "rank": 37,
+   "rank": 38,
    "participantId": "p.wilber-dariel-ondar-hernandez.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 37,
+    "RANK": 38,
     "ELO": 2049
    },
    "person": {
@@ -810,17 +833,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
-   "rank": 38,
+   "rank": 39,
    "participantId": "p.alejandro-antonio-sanchez-gonzalez.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 39,
     "ELO": 2043
    },
    "person": {
@@ -836,11 +856,11 @@
    }
   },
   {
-   "rank": 39,
+   "rank": 40,
    "participantId": "p.addiel-adela-campos.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 39,
+    "RANK": 40,
     "ELO": 2042
    },
    "person": {
@@ -856,11 +876,11 @@
    }
   },
   {
-   "rank": 40,
+   "rank": 41,
    "participantId": "p.josue-marcelo-ricardo-perez.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 41,
     "ELO": 2040
    },
    "person": {
@@ -876,11 +896,11 @@
    }
   },
   {
-   "rank": 41,
+   "rank": 42,
    "participantId": "p.esley-diaz-bombino.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 42,
     "ELO": 2036
    },
    "person": {
@@ -896,31 +916,35 @@
    }
   },
   {
-   "rank": 42,
-   "participantId": "p.ronald-manuel-espinosa-castaneda.2011",
-   "participantType": "person",
-   "stats": {
-    "RANK": 42,
-    "ELO": 2035
-   },
-   "person": {
-    "id": "p.ronald-manuel-espinosa-castaneda.2011",
-    "name": {
-     "full": "Ronald Manuel Espinosa Castaneda"
-    },
-    "birthDate": "2011",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
    "rank": 43,
-   "participantId": "p.dorian-sadek-roman-baso.2009",
+   "participantId": "p.liennys-ferrer-naranjo.2010",
    "participantType": "person",
    "stats": {
     "RANK": 43,
+    "ELO": 2035
+   },
+   "person": {
+    "id": "p.liennys-ferrer-naranjo.2010",
+    "name": {
+     "full": "Liennys Ferrer Naranjo"
+    },
+    "birthDate": "2010",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true,
+    "title": "WFM"
+   },
+   "extra": {
+    "games": 9
+   }
+  },
+  {
+   "rank": 44,
+   "participantId": "p.dorian-sadek-roman-baso.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 44,
     "ELO": 2033
    },
    "person": {
@@ -936,11 +960,11 @@
    }
   },
   {
-   "rank": 44,
+   "rank": 45,
    "participantId": "p.mariam-eliz-cardenas-montano.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 45,
     "ELO": 2032
    },
    "person": {
@@ -956,11 +980,11 @@
    }
   },
   {
-   "rank": 45,
+   "rank": 46,
    "participantId": "p.carlos-daniel-villar-lopez.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
+    "RANK": 46,
     "ELO": 2031
    },
    "person": {
@@ -976,11 +1000,11 @@
    }
   },
   {
-   "rank": 46,
+   "rank": 47,
    "participantId": "p.lenier-hechavarria-puga.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 47,
     "ELO": 2027
    },
    "person": {
@@ -996,51 +1020,11 @@
    }
   },
   {
-   "rank": 47,
-   "participantId": "p.alberto-garcia-tabasco.2014",
-   "participantType": "person",
-   "stats": {
-    "RANK": 47,
-    "ELO": 2023
-   },
-   "person": {
-    "id": "p.alberto-garcia-tabasco.2014",
-    "name": {
-     "full": "Alberto Garcia Tabasco"
-    },
-    "birthDate": "2014",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
    "rank": 48,
-   "participantId": "p.liam-barbaro-macias-acosta.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 48,
-    "ELO": 2023
-   },
-   "person": {
-    "id": "p.liam-barbaro-macias-acosta.2009",
-    "name": {
-     "full": "Liam Barbaro Macias Acosta"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 49,
    "participantId": "p.randy-mac-farlane-patrick.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 49,
+    "RANK": 48,
     "ELO": 2021
    },
    "person": {
@@ -1056,11 +1040,11 @@
    }
   },
   {
-   "rank": 50,
+   "rank": 49,
    "participantId": "p.hanoy-fernandez-patino.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 49,
     "ELO": 2014
    },
    "person": {
@@ -1073,6 +1057,29 @@
      "CU"
     ],
     "isCuban": true
+   }
+  },
+  {
+   "rank": 50,
+   "participantId": "p.liam-barbaro-macias-acosta.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 50,
+    "ELO": 2014
+   },
+   "person": {
+    "id": "p.liam-barbaro-macias-acosta.2009",
+    "name": {
+     "full": "Liam Barbaro Macias Acosta"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 9
    }
   },
   {
@@ -1093,9 +1100,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
@@ -1120,30 +1124,10 @@
   },
   {
    "rank": 53,
-   "participantId": "p.leandro-alvarez-alburquerque.2012",
-   "participantType": "person",
-   "stats": {
-    "RANK": 53,
-    "ELO": 2002
-   },
-   "person": {
-    "id": "p.leandro-alvarez-alburquerque.2012",
-    "name": {
-     "full": "Leandro Alvarez Alburquerque"
-    },
-    "birthDate": "2012",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 54,
    "participantId": "p.cristofer-rafael-cuesta-cedeno.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 53,
     "ELO": 1999
    },
    "person": {
@@ -1159,35 +1143,11 @@
    }
   },
   {
-   "rank": 55,
-   "participantId": "p.liennys-ferrer-naranjo.2010",
-   "participantType": "person",
-   "stats": {
-    "RANK": 55,
-    "ELO": 1982
-   },
-   "person": {
-    "id": "p.liennys-ferrer-naranjo.2010",
-    "name": {
-     "full": "Liennys Ferrer Naranjo"
-    },
-    "birthDate": "2010",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true,
-    "title": "WFM"
-   },
-   "extra": {
-    "games": 11
-   }
-  },
-  {
-   "rank": 56,
+   "rank": 54,
    "participantId": "p.mauricio-e-rodriguez-velazquez.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 56,
+    "RANK": 54,
     "ELO": 1976
    },
    "person": {
@@ -1203,31 +1163,11 @@
    }
   },
   {
-   "rank": 57,
-   "participantId": "p.sheila-suarez-castillo.2007",
-   "participantType": "person",
-   "stats": {
-    "RANK": 57,
-    "ELO": 1974
-   },
-   "person": {
-    "id": "p.sheila-suarez-castillo.2007",
-    "name": {
-     "full": "Sheila Suarez Castillo"
-    },
-    "birthDate": "2007",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 58,
+   "rank": 55,
    "participantId": "p.anjaly-daniela-galan-palacio.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 55,
     "ELO": 1969
    },
    "person": {
@@ -1243,11 +1183,34 @@
    }
   },
   {
-   "rank": 59,
+   "rank": 56,
+   "participantId": "p.leandro-alvarez-alburquerque.2012",
+   "participantType": "person",
+   "stats": {
+    "RANK": 56,
+    "ELO": 1962
+   },
+   "person": {
+    "id": "p.leandro-alvarez-alburquerque.2012",
+    "name": {
+     "full": "Leandro Alvarez Alburquerque"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 9
+   }
+  },
+  {
+   "rank": 57,
    "participantId": "p.diego-fonseca-gonzalez.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 57,
     "ELO": 1962
    },
    "person": {
@@ -1263,11 +1226,11 @@
    }
   },
   {
-   "rank": 60,
+   "rank": 58,
    "participantId": "p.luis-jacques-cruz-perez.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 58,
     "ELO": 1961
    },
    "person": {
@@ -1283,11 +1246,11 @@
    }
   },
   {
-   "rank": 61,
+   "rank": 59,
    "participantId": "p.reymond-david-azahares-serrano.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 59,
     "ELO": 1957
    },
    "person": {
@@ -1303,11 +1266,11 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 60,
    "participantId": "p.adiam-de-jesus-solino-perez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 60,
     "ELO": 1957
    },
    "person": {
@@ -1323,11 +1286,34 @@
    }
   },
   {
-   "rank": 63,
+   "rank": 61,
+   "participantId": "p.alberto-garcia-tabasco.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 61,
+    "ELO": 1952
+   },
+   "person": {
+    "id": "p.alberto-garcia-tabasco.2014",
+    "name": {
+     "full": "Alberto Garcia Tabasco"
+    },
+    "birthDate": "2014",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 9
+   }
+  },
+  {
+   "rank": 62,
    "participantId": "p.reynaldo-oscar-fraga-orta.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 62,
     "ELO": 1951
    },
    "person": {
@@ -1343,11 +1329,11 @@
    }
   },
   {
-   "rank": 64,
+   "rank": 63,
    "participantId": "p.eli-abraham-pizarro-collazo.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 63,
     "ELO": 1949
    },
    "person": {
@@ -1360,17 +1346,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
-   "rank": 65,
+   "rank": 64,
    "participantId": "p.eduardo-michel-jimenez-puig.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 64,
     "ELO": 1947
    },
    "person": {
@@ -1386,11 +1369,11 @@
    }
   },
   {
-   "rank": 66,
+   "rank": 65,
    "participantId": "p.jordan-fred-torres-orama.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 66,
+    "RANK": 65,
     "ELO": 1943
    },
    "person": {
@@ -1406,11 +1389,11 @@
    }
   },
   {
-   "rank": 67,
+   "rank": 66,
    "participantId": "p.amy-ashley-cepero-lopez.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 67,
+    "RANK": 66,
     "ELO": 1939
    },
    "person": {
@@ -1427,11 +1410,11 @@
    }
   },
   {
-   "rank": 68,
+   "rank": 67,
    "participantId": "p.marcos-antonio-guach-rodriguez.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 67,
     "ELO": 1935
    },
    "person": {
@@ -1447,11 +1430,11 @@
    }
   },
   {
-   "rank": 69,
+   "rank": 68,
    "participantId": "p.adam-rodriguez-leon.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 68,
     "ELO": 1935
    },
    "person": {
@@ -1464,17 +1447,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 70,
+   "rank": 69,
    "participantId": "p.adonis-ortiz-aguilera.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 70,
+    "RANK": 69,
     "ELO": 1930
    },
    "person": {
@@ -1490,11 +1470,11 @@
    }
   },
   {
-   "rank": 71,
+   "rank": 70,
    "participantId": "p.fabio-olivera-ruiz.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 71,
+    "RANK": 70,
     "ELO": 1929
    },
    "person": {
@@ -1507,17 +1487,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
-   "rank": 72,
+   "rank": 71,
    "participantId": "p.diego-alejandro-munoz-pena.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 72,
+    "RANK": 71,
     "ELO": 1921
    },
    "person": {
@@ -1533,11 +1510,11 @@
    }
   },
   {
-   "rank": 73,
+   "rank": 72,
    "participantId": "p.alejandro-sanchez-rodriguez.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 73,
+    "RANK": 72,
     "ELO": 1919
    },
    "person": {
@@ -1550,9 +1527,29 @@
      "CU"
     ],
     "isCuban": true
+   }
+  },
+  {
+   "rank": 73,
+   "participantId": "p.jorge-enrique-vazquez-delgado.2013",
+   "participantType": "person",
+   "stats": {
+    "RANK": 73,
+    "ELO": 1912
+   },
+   "person": {
+    "id": "p.jorge-enrique-vazquez-delgado.2013",
+    "name": {
+     "full": "Jorge Enrique Vazquez Delgado"
+    },
+    "birthDate": "2013",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
    },
    "extra": {
-    "games": 7
+    "games": 5
    }
   },
   {
@@ -1573,9 +1570,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
@@ -1596,9 +1590,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 10
    }
   },
   {
@@ -1644,33 +1635,10 @@
   },
   {
    "rank": 78,
-   "participantId": "p.jorge-enrique-vazquez-delgado.2013",
-   "participantType": "person",
-   "stats": {
-    "RANK": 78,
-    "ELO": 1897
-   },
-   "person": {
-    "id": "p.jorge-enrique-vazquez-delgado.2013",
-    "name": {
-     "full": "Jorge Enrique Vazquez Delgado"
-    },
-    "birthDate": "2013",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 5
-   }
-  },
-  {
-   "rank": 79,
    "participantId": "p.christian-daniel-gonzalez-fajardo.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 79,
+    "RANK": 78,
     "ELO": 1894
    },
    "person": {
@@ -1683,17 +1651,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 9
    }
   },
   {
-   "rank": 80,
+   "rank": 79,
    "participantId": "p.daziel-pernas-cejas.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 80,
+    "RANK": 79,
     "ELO": 1894
    },
    "person": {
@@ -1709,11 +1674,11 @@
    }
   },
   {
-   "rank": 81,
+   "rank": 80,
    "participantId": "p.karen-torres-silvera.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 81,
+    "RANK": 80,
     "ELO": 1893
    },
    "person": {
@@ -1729,11 +1694,11 @@
    }
   },
   {
-   "rank": 82,
+   "rank": 81,
    "participantId": "p.diego-miguel-vega-reyes.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 82,
+    "RANK": 81,
     "ELO": 1888
    },
    "person": {
@@ -1749,11 +1714,11 @@
    }
   },
   {
-   "rank": 83,
+   "rank": 82,
    "participantId": "p.isabela-luis-alvarez.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 83,
+    "RANK": 82,
     "ELO": 1886
    },
    "person": {
@@ -1766,40 +1731,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 6
    }
   },
   {
-   "rank": 84,
-   "participantId": "p.harold-david-rios-canete.2013",
-   "participantType": "person",
-   "stats": {
-    "RANK": 84,
-    "ELO": 1882
-   },
-   "person": {
-    "id": "p.harold-david-rios-canete.2013",
-    "name": {
-     "full": "Harold David Rios Canete"
-    },
-    "birthDate": "2013",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 8
-   }
-  },
-  {
-   "rank": 85,
+   "rank": 83,
    "participantId": "p.brayan-tapanes-barroso.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 85,
+    "RANK": 83,
     "ELO": 1882
    },
    "person": {
@@ -1815,11 +1754,11 @@
    }
   },
   {
-   "rank": 86,
+   "rank": 84,
    "participantId": "p.cristian-fernandez-correa.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 86,
+    "RANK": 84,
     "ELO": 1880
    },
    "person": {
@@ -1835,11 +1774,11 @@
    }
   },
   {
-   "rank": 87,
+   "rank": 85,
    "participantId": "p.samira-castro-marrero.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 87,
+    "RANK": 85,
     "ELO": 1879
    },
    "person": {
@@ -1853,17 +1792,14 @@
     ],
     "isCuban": true,
     "title": "WFM"
-   },
-   "extra": {
-    "games": 10
    }
   },
   {
-   "rank": 88,
+   "rank": 86,
    "participantId": "p.marcos-antonio-martinez-borrego.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 88,
+    "RANK": 86,
     "ELO": 1879
    },
    "person": {
@@ -1879,11 +1815,11 @@
    }
   },
   {
-   "rank": 89,
+   "rank": 87,
    "participantId": "p.victor-manuel-hernandez-portillo.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 89,
+    "RANK": 87,
     "ELO": 1875
    },
    "person": {
@@ -1899,11 +1835,11 @@
    }
   },
   {
-   "rank": 90,
+   "rank": 88,
    "participantId": "p.dairenis-guerrero-almaguer.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 90,
+    "RANK": 88,
     "ELO": 1874
    },
    "person": {
@@ -1919,11 +1855,11 @@
    }
   },
   {
-   "rank": 91,
+   "rank": 89,
    "participantId": "p.adaina-leonard-izahin.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 91,
+    "RANK": 89,
     "ELO": 1869
    },
    "person": {
@@ -1939,11 +1875,11 @@
    }
   },
   {
-   "rank": 92,
+   "rank": 90,
    "participantId": "p.yoander-cruz-mulet.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 92,
+    "RANK": 90,
     "ELO": 1868
    },
    "person": {
@@ -1959,11 +1895,11 @@
    }
   },
   {
-   "rank": 93,
+   "rank": 91,
    "participantId": "p.hector-manu-figueroa-del-rosario.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 93,
+    "RANK": 91,
     "ELO": 1845
    },
    "person": {
@@ -1979,11 +1915,34 @@
    }
   },
   {
-   "rank": 94,
+   "rank": 92,
+   "participantId": "p.kevin-david-tano-gonzalez.2012",
+   "participantType": "person",
+   "stats": {
+    "RANK": 92,
+    "ELO": 1844
+   },
+   "person": {
+    "id": "p.kevin-david-tano-gonzalez.2012",
+    "name": {
+     "full": "Kevin David Tano Gonzalez"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 2
+   }
+  },
+  {
+   "rank": 93,
    "participantId": "p.ronald-jorge-romeo.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 94,
+    "RANK": 93,
     "ELO": 1838
    },
    "person": {
@@ -1999,11 +1958,11 @@
    }
   },
   {
-   "rank": 95,
+   "rank": 94,
    "participantId": "p.leandro-perez-saladrigas.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 95,
+    "RANK": 94,
     "ELO": 1836
    },
    "person": {
@@ -2016,37 +1975,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 96,
-   "participantId": "p.fidel-ern-santiesteban-campuzano.2006",
-   "participantType": "person",
-   "stats": {
-    "RANK": 96,
-    "ELO": 1836
-   },
-   "person": {
-    "id": "p.fidel-ern-santiesteban-campuzano.2006",
-    "name": {
-     "full": "Fidel Ern Santiesteban Campuzano"
-    },
-    "birthDate": "2006",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 97,
+   "rank": 95,
    "participantId": "p.dachelis-maria-caballero-fernandez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 97,
+    "RANK": 95,
     "ELO": 1835
    },
    "person": {
@@ -2059,40 +1995,60 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 98,
-   "participantId": "p.kevin-david-tano-gonzalez.2012",
+   "rank": 96,
+   "participantId": "p.harold-david-rios-canete.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 98,
-    "ELO": 1830
+    "RANK": 96,
+    "ELO": 1834
    },
    "person": {
-    "id": "p.kevin-david-tano-gonzalez.2012",
+    "id": "p.harold-david-rios-canete.2013",
     "name": {
-     "full": "Kevin David Tano Gonzalez"
+     "full": "Harold David Rios Canete"
     },
-    "birthDate": "2012",
+    "birthDate": "2013",
     "nationalities": [
      "CU"
     ],
     "isCuban": true
    },
    "extra": {
-    "games": 5
+    "games": 6
    }
   },
   {
-   "rank": 99,
+   "rank": 97,
+   "participantId": "p.fidel-ern-santiesteban-campuzano.2006",
+   "participantType": "person",
+   "stats": {
+    "RANK": 97,
+    "ELO": 1828
+   },
+   "person": {
+    "id": "p.fidel-ern-santiesteban-campuzano.2006",
+    "name": {
+     "full": "Fidel Ern Santiesteban Campuzano"
+    },
+    "birthDate": "2006",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
+   }
+  },
+  {
+   "rank": 98,
    "participantId": "p.dennis-diaz-ricardo.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 99,
+    "RANK": 98,
     "ELO": 1818
    },
    "person": {
@@ -2108,11 +2064,11 @@
    }
   },
   {
-   "rank": 100,
+   "rank": 99,
    "participantId": "p.naile-pupo-guerra.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 100,
+    "RANK": 99,
     "ELO": 1817
    },
    "person": {
@@ -2128,31 +2084,11 @@
    }
   },
   {
-   "rank": 101,
-   "participantId": "p.rosa-alis-nieves-maza.2011",
-   "participantType": "person",
-   "stats": {
-    "RANK": 101,
-    "ELO": 1811
-   },
-   "person": {
-    "id": "p.rosa-alis-nieves-maza.2011",
-    "name": {
-     "full": "Rosa Alis Nieves Maza"
-    },
-    "birthDate": "2011",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 102,
+   "rank": 100,
    "participantId": "p.claudia-aguilera-enciso.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 102,
+    "RANK": 100,
     "ELO": 1808
    },
    "person": {
@@ -2168,31 +2104,34 @@
    }
   },
   {
-   "rank": 103,
-   "participantId": "p.marcel-fuentes-alonso.2011",
+   "rank": 101,
+   "participantId": "p.darel-bermudez-alfonso.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 103,
-    "ELO": 1802
+    "RANK": 101,
+    "ELO": 1808
    },
    "person": {
-    "id": "p.marcel-fuentes-alonso.2011",
+    "id": "p.darel-bermudez-alfonso.2013",
     "name": {
-     "full": "Marcel Fuentes Alonso"
+     "full": "Darel Bermudez Alfonso"
     },
-    "birthDate": "2011",
+    "birthDate": "2013",
     "nationalities": [
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 1
    }
   },
   {
-   "rank": 104,
+   "rank": 102,
    "participantId": "p.marcos-darel-abreu-vento.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 104,
+    "RANK": 102,
     "ELO": 1801
    },
    "person": {
@@ -2208,11 +2147,11 @@
    }
   },
   {
-   "rank": 105,
+   "rank": 103,
    "participantId": "p.nestor-alpizar-gonzalez.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 105,
+    "RANK": 103,
     "ELO": 1800
    },
    "person": {
@@ -2228,31 +2167,11 @@
    }
   },
   {
-   "rank": 106,
-   "participantId": "p.darel-bermudez-alfonso.2013",
-   "participantType": "person",
-   "stats": {
-    "RANK": 106,
-    "ELO": 1800
-   },
-   "person": {
-    "id": "p.darel-bermudez-alfonso.2013",
-    "name": {
-     "full": "Darel Bermudez Alfonso"
-    },
-    "birthDate": "2013",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 107,
+   "rank": 104,
    "participantId": "p.ruben-dario-cordoves-leon.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 107,
+    "RANK": 104,
     "ELO": 1800
    },
    "person": {
@@ -2268,11 +2187,11 @@
    }
   },
   {
-   "rank": 108,
+   "rank": 105,
    "participantId": "p.cynthia-dubra-ulacia.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 108,
+    "RANK": 105,
     "ELO": 1787
    },
    "person": {
@@ -2288,11 +2207,11 @@
    }
   },
   {
-   "rank": 109,
+   "rank": 106,
    "participantId": "p.lehiran-arencibia-miranda.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 109,
+    "RANK": 106,
     "ELO": 1784
    },
    "person": {
@@ -2308,11 +2227,11 @@
    }
   },
   {
-   "rank": 110,
+   "rank": 107,
    "participantId": "p.helder-avila-calderin.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 110,
+    "RANK": 107,
     "ELO": 1784
    },
    "person": {
@@ -2328,11 +2247,11 @@
    }
   },
   {
-   "rank": 111,
+   "rank": 108,
    "participantId": "p.raikol-rodriguez-lastres.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 111,
+    "RANK": 108,
     "ELO": 1783
    },
    "person": {
@@ -2345,17 +2264,60 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 7
    }
   },
   {
-   "rank": 112,
+   "rank": 109,
+   "participantId": "p.marcel-fuentes-alonso.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 109,
+    "ELO": 1782
+   },
+   "person": {
+    "id": "p.marcel-fuentes-alonso.2011",
+    "name": {
+     "full": "Marcel Fuentes Alonso"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 1
+   }
+  },
+  {
+   "rank": 110,
+   "participantId": "p.rosa-alis-nieves-maza.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 110,
+    "ELO": 1782
+   },
+   "person": {
+    "id": "p.rosa-alis-nieves-maza.2011",
+    "name": {
+     "full": "Rosa Alis Nieves Maza"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 8
+   }
+  },
+  {
+   "rank": 111,
    "participantId": "p.adriel-rodriguez-garcia.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 112,
+    "RANK": 111,
     "ELO": 1779
    },
    "person": {
@@ -2368,17 +2330,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 113,
+   "rank": 112,
    "participantId": "p.daniel-enriquez-aguado.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 113,
+    "RANK": 112,
     "ELO": 1774
    },
    "person": {
@@ -2394,11 +2353,11 @@
    }
   },
   {
-   "rank": 114,
+   "rank": 113,
    "participantId": "p.abel-naranjo-cruz.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 114,
+    "RANK": 113,
     "ELO": 1774
    },
    "person": {
@@ -2414,11 +2373,11 @@
    }
   },
   {
-   "rank": 115,
+   "rank": 114,
    "participantId": "p.sadiel-ernesto-perez-garcia.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 115,
+    "RANK": 114,
     "ELO": 1774
    },
    "person": {
@@ -2434,31 +2393,11 @@
    }
   },
   {
-   "rank": 116,
-   "participantId": "p.rubi-nahomis-hector-delgado.2009",
-   "participantType": "person",
-   "stats": {
-    "RANK": 116,
-    "ELO": 1770
-   },
-   "person": {
-    "id": "p.rubi-nahomis-hector-delgado.2009",
-    "name": {
-     "full": "Rubi Nahomis Hector Delgado"
-    },
-    "birthDate": "2009",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 117,
+   "rank": 115,
    "participantId": "p.jeobel-martinez-tartabull.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 117,
+    "RANK": 115,
     "ELO": 1770
    },
    "person": {
@@ -2474,11 +2413,11 @@
    }
   },
   {
-   "rank": 118,
+   "rank": 116,
    "participantId": "p.thalia-rajadel-rebollido.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 118,
+    "RANK": 116,
     "ELO": 1766
    },
    "person": {
@@ -2494,11 +2433,11 @@
    }
   },
   {
-   "rank": 119,
+   "rank": 117,
    "participantId": "p.brayan-daniel-morales-leyva.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 119,
+    "RANK": 117,
     "ELO": 1765
    },
    "person": {
@@ -2514,11 +2453,11 @@
    }
   },
   {
-   "rank": 120,
+   "rank": 118,
    "participantId": "p.lian-lopez-diaz.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 120,
+    "RANK": 118,
     "ELO": 1761
    },
    "person": {
@@ -2534,11 +2473,34 @@
    }
   },
   {
-   "rank": 121,
+   "rank": 119,
+   "participantId": "p.diago-alejandro-garlobo-sanchez.2015",
+   "participantType": "person",
+   "stats": {
+    "RANK": 119,
+    "ELO": 1760
+   },
+   "person": {
+    "id": "p.diago-alejandro-garlobo-sanchez.2015",
+    "name": {
+     "full": "Diago Alejandro Garlobo Sanchez"
+    },
+    "birthDate": "2015",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 8
+   }
+  },
+  {
+   "rank": 120,
    "participantId": "p.breison-minael-gonzalez-cueto.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 121,
+    "RANK": 120,
     "ELO": 1756
    },
    "person": {
@@ -2554,11 +2516,11 @@
    }
   },
   {
-   "rank": 122,
+   "rank": 121,
    "participantId": "p.bryan-perez-rodriguez.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 122,
+    "RANK": 121,
     "ELO": 1755
    },
    "person": {
@@ -2574,11 +2536,11 @@
    }
   },
   {
-   "rank": 123,
+   "rank": 122,
    "participantId": "p.maikol-garcia-gonzalez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 123,
+    "RANK": 122,
     "ELO": 1751
    },
    "person": {
@@ -2594,11 +2556,11 @@
    }
   },
   {
-   "rank": 124,
+   "rank": 123,
    "participantId": "p.luis-daniel-curiel-verdecia.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 124,
+    "RANK": 123,
     "ELO": 1743
    },
    "person": {
@@ -2611,6 +2573,29 @@
      "CU"
     ],
     "isCuban": true
+   }
+  },
+  {
+   "rank": 124,
+   "participantId": "p.rubi-nahomis-hector-delgado.2009",
+   "participantType": "person",
+   "stats": {
+    "RANK": 124,
+    "ELO": 1739
+   },
+   "person": {
+    "id": "p.rubi-nahomis-hector-delgado.2009",
+    "name": {
+     "full": "Rubi Nahomis Hector Delgado"
+    },
+    "birthDate": "2009",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 8
    }
   },
   {
@@ -2691,9 +2676,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
@@ -2718,30 +2700,10 @@
   },
   {
    "rank": 130,
-   "participantId": "p.lorena-millan-fuentesilla.2011",
-   "participantType": "person",
-   "stats": {
-    "RANK": 130,
-    "ELO": 1705
-   },
-   "person": {
-    "id": "p.lorena-millan-fuentesilla.2011",
-    "name": {
-     "full": "Lorena Millan Fuentesilla"
-    },
-    "birthDate": "2011",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 131,
    "participantId": "p.amanda-barrios-perez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 131,
+    "RANK": 130,
     "ELO": 1704
    },
    "person": {
@@ -2757,11 +2719,11 @@
    }
   },
   {
-   "rank": 132,
+   "rank": 131,
    "participantId": "p.derek-palau-tapia.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 132,
+    "RANK": 131,
     "ELO": 1704
    },
    "person": {
@@ -2774,6 +2736,29 @@
      "CU"
     ],
     "isCuban": true
+   }
+  },
+  {
+   "rank": 132,
+   "participantId": "p.lorena-millan-fuentesilla.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 132,
+    "ELO": 1702
+   },
+   "person": {
+    "id": "p.lorena-millan-fuentesilla.2011",
+    "name": {
+     "full": "Lorena Millan Fuentesilla"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
    }
   },
   {
@@ -2794,9 +2779,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
@@ -2841,30 +2823,10 @@
   },
   {
    "rank": 136,
-   "participantId": "p.diago-alejandro-garlobo-sanchez.2015",
-   "participantType": "person",
-   "stats": {
-    "RANK": 136,
-    "ELO": 1694
-   },
-   "person": {
-    "id": "p.diago-alejandro-garlobo-sanchez.2015",
-    "name": {
-     "full": "Diago Alejandro Garlobo Sanchez"
-    },
-    "birthDate": "2015",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 137,
    "participantId": "p.adriel-lazo-de-la-vega-aja.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 137,
+    "RANK": 136,
     "ELO": 1690
    },
    "person": {
@@ -2880,11 +2842,11 @@
    }
   },
   {
-   "rank": 138,
+   "rank": 137,
    "participantId": "p.abraham-stanley-martinez-forgas.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 138,
+    "RANK": 137,
     "ELO": 1690
    },
    "person": {
@@ -2900,11 +2862,11 @@
    }
   },
   {
-   "rank": 139,
+   "rank": 138,
    "participantId": "p.natalia-vilarino-perez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 139,
+    "RANK": 138,
     "ELO": 1688
    },
    "person": {
@@ -2920,11 +2882,11 @@
    }
   },
   {
-   "rank": 140,
+   "rank": 139,
    "participantId": "p.jonathan-perez-ocana.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 140,
+    "RANK": 139,
     "ELO": 1683
    },
    "person": {
@@ -2940,11 +2902,11 @@
    }
   },
   {
-   "rank": 141,
+   "rank": 140,
    "participantId": "p.daniela-days-barreras-morejon.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 141,
+    "RANK": 140,
     "ELO": 1681
    },
    "person": {
@@ -2960,11 +2922,11 @@
    }
   },
   {
-   "rank": 142,
+   "rank": 141,
    "participantId": "p.georbel-moreno-de-zayas.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 142,
+    "RANK": 141,
     "ELO": 1680
    },
    "person": {
@@ -2977,17 +2939,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 143,
+   "rank": 142,
    "participantId": "p.abraham-perez-cueto.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 143,
+    "RANK": 142,
     "ELO": 1679
    },
    "person": {
@@ -3003,11 +2962,11 @@
    }
   },
   {
-   "rank": 144,
+   "rank": 143,
    "participantId": "p.chaday-nunez-alonso.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 144,
+    "RANK": 143,
     "ELO": 1677
    },
    "person": {
@@ -3023,11 +2982,11 @@
    }
   },
   {
-   "rank": 145,
+   "rank": 144,
    "participantId": "p.lianet-fernand-aguilera-martinez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 145,
+    "RANK": 144,
     "ELO": 1675
    },
    "person": {
@@ -3043,11 +3002,11 @@
    }
   },
   {
-   "rank": 146,
+   "rank": 145,
    "participantId": "p.leonardo-david-santana-aguiar.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 146,
+    "RANK": 145,
     "ELO": 1674
    },
    "person": {
@@ -3060,17 +3019,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 7
    }
   },
   {
-   "rank": 147,
+   "rank": 146,
    "participantId": "p.juan-oliver-selles-mosquera.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 147,
+    "RANK": 146,
     "ELO": 1674
    },
    "person": {
@@ -3086,11 +3042,11 @@
    }
   },
   {
-   "rank": 148,
+   "rank": 147,
    "participantId": "p.andres-alejandro-ravelo-la-rosa.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 148,
+    "RANK": 147,
     "ELO": 1669
    },
    "person": {
@@ -3106,11 +3062,11 @@
    }
   },
   {
-   "rank": 149,
+   "rank": 148,
    "participantId": "p.ebhelyn-yairis-batista-perez.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 149,
+    "RANK": 148,
     "ELO": 1665
    },
    "person": {
@@ -3126,11 +3082,11 @@
    }
   },
   {
-   "rank": 150,
+   "rank": 149,
    "participantId": "p.liz-angelica-correa-jimenez.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 150,
+    "RANK": 149,
     "ELO": 1665
    },
    "person": {
@@ -3146,11 +3102,11 @@
    }
   },
   {
-   "rank": 151,
+   "rank": 150,
    "participantId": "p.david-manuel-ricardo-perez.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 151,
+    "RANK": 150,
     "ELO": 1664
    },
    "person": {
@@ -3166,11 +3122,11 @@
    }
   },
   {
-   "rank": 152,
+   "rank": 151,
    "participantId": "p.ashly-maria-armengol-venegas.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 152,
+    "RANK": 151,
     "ELO": 1662
    },
    "person": {
@@ -3187,11 +3143,11 @@
    }
   },
   {
-   "rank": 153,
+   "rank": 152,
    "participantId": "p.andres-abel-alba-abstengo.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 153,
+    "RANK": 152,
     "ELO": 1661
    },
    "person": {
@@ -3204,6 +3160,29 @@
      "CU"
     ],
     "isCuban": true
+   }
+  },
+  {
+   "rank": 153,
+   "participantId": "p.raul-ernesto-nunez-gonzalez.2012",
+   "participantType": "person",
+   "stats": {
+    "RANK": 153,
+    "ELO": 1658
+   },
+   "person": {
+    "id": "p.raul-ernesto-nunez-gonzalez.2012",
+    "name": {
+     "full": "Raul Ernesto Nunez Gonzalez"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
    }
   },
   {
@@ -3372,7 +3351,7 @@
    "participantType": "person",
    "stats": {
     "RANK": 162,
-    "ELO": 1636
+    "ELO": 1638
    },
    "person": {
     "id": "p.driana-paola-vela-guerra.2016",
@@ -3384,6 +3363,9 @@
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 6
    }
   },
   {
@@ -3444,9 +3426,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 6
    }
   },
   {
@@ -3467,9 +3446,6 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
@@ -3634,10 +3610,33 @@
   },
   {
    "rank": 175,
-   "participantId": "p.mateo-pantoja-arzola.2014",
+   "participantId": "p.hector-fernandez-rodriguez.2007",
    "participantType": "person",
    "stats": {
     "RANK": 175,
+    "ELO": 1614
+   },
+   "person": {
+    "id": "p.hector-fernandez-rodriguez.2007",
+    "name": {
+     "full": "Hector Fernandez Rodriguez"
+    },
+    "birthDate": "2007",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 7
+   }
+  },
+  {
+   "rank": 176,
+   "participantId": "p.mateo-pantoja-arzola.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 176,
     "ELO": 1613
    },
    "person": {
@@ -3653,11 +3652,11 @@
    }
   },
   {
-   "rank": 176,
+   "rank": 177,
    "participantId": "p.liang-david-gonzalez-llerena.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 176,
+    "RANK": 177,
     "ELO": 1612
    },
    "person": {
@@ -3673,11 +3672,11 @@
    }
   },
   {
-   "rank": 177,
+   "rank": 178,
    "participantId": "p.sofia-aguila-pedre.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 177,
+    "RANK": 178,
     "ELO": 1609
    },
    "person": {
@@ -3693,11 +3692,11 @@
    }
   },
   {
-   "rank": 178,
+   "rank": 179,
    "participantId": "p.thiago-llanes-madruga.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 178,
+    "RANK": 179,
     "ELO": 1607
    },
    "person": {
@@ -3713,31 +3712,34 @@
    }
   },
   {
-   "rank": 179,
-   "participantId": "p.raul-ernesto-nunez-gonzalez.2012",
+   "rank": 180,
+   "participantId": "p.perla-maria-pozo-ruiz.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 179,
-    "ELO": 1606
+    "RANK": 180,
+    "ELO": 1600
    },
    "person": {
-    "id": "p.raul-ernesto-nunez-gonzalez.2012",
+    "id": "p.perla-maria-pozo-ruiz.2010",
     "name": {
-     "full": "Raul Ernesto Nunez Gonzalez"
+     "full": "Perla Maria Pozo Ruiz"
     },
-    "birthDate": "2012",
+    "birthDate": "2010",
     "nationalities": [
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 6
    }
   },
   {
-   "rank": 180,
+   "rank": 181,
    "participantId": "p.lianny-maria-castillo-molina.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 180,
+    "RANK": 181,
     "ELO": 1599
    },
    "person": {
@@ -3753,11 +3755,34 @@
    }
   },
   {
-   "rank": 181,
+   "rank": 182,
+   "participantId": "p.rosa-alexandra-luna-hierrezuelo.2013",
+   "participantType": "person",
+   "stats": {
+    "RANK": 182,
+    "ELO": 1598
+   },
+   "person": {
+    "id": "p.rosa-alexandra-luna-hierrezuelo.2013",
+    "name": {
+     "full": "Rosa Alexandra Luna Hierrezuelo"
+    },
+    "birthDate": "2013",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 8
+   }
+  },
+  {
+   "rank": 183,
    "participantId": "p.rafael-sanchez-avila.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 181,
+    "RANK": 183,
     "ELO": 1596
    },
    "person": {
@@ -3773,11 +3798,11 @@
    }
   },
   {
-   "rank": 182,
+   "rank": 184,
    "participantId": "p.alejandra-del-risco-aldana.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 182,
+    "RANK": 184,
     "ELO": 1595
    },
    "person": {
@@ -3790,17 +3815,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 183,
+   "rank": 185,
    "participantId": "p.mauro-alejandro-ferreiro-plutin.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 183,
+    "RANK": 185,
     "ELO": 1592
    },
    "person": {
@@ -3816,11 +3838,11 @@
    }
   },
   {
-   "rank": 184,
+   "rank": 186,
    "participantId": "p.endry-lopez-armas.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 184,
+    "RANK": 186,
     "ELO": 1589
    },
    "person": {
@@ -3836,11 +3858,11 @@
    }
   },
   {
-   "rank": 185,
+   "rank": 187,
    "participantId": "p.david-emanuel-pupo-casals.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 185,
+    "RANK": 187,
     "ELO": 1585
    },
    "person": {
@@ -3856,11 +3878,11 @@
    }
   },
   {
-   "rank": 186,
+   "rank": 188,
    "participantId": "p.maria-karla-baez-ravelo.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 186,
+    "RANK": 188,
     "ELO": 1583
    },
    "person": {
@@ -3876,11 +3898,11 @@
    }
   },
   {
-   "rank": 187,
+   "rank": 189,
    "participantId": "p.john-richard-williams-junco.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 187,
+    "RANK": 189,
     "ELO": 1583
    },
    "person": {
@@ -3896,31 +3918,11 @@
    }
   },
   {
-   "rank": 188,
-   "participantId": "p.sandro-vaillant-texidor.2014",
-   "participantType": "person",
-   "stats": {
-    "RANK": 188,
-    "ELO": 1579
-   },
-   "person": {
-    "id": "p.sandro-vaillant-texidor.2014",
-    "name": {
-     "full": "Sandro Vaillant Texidor"
-    },
-    "birthDate": "2014",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 189,
+   "rank": 190,
    "participantId": "p.leonardo-yosvel-santana-bueno.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 189,
+    "RANK": 190,
     "ELO": 1578
    },
    "person": {
@@ -3936,11 +3938,11 @@
    }
   },
   {
-   "rank": 190,
+   "rank": 191,
    "participantId": "p.jose-armando-garcia-jerez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 190,
+    "RANK": 191,
     "ELO": 1574
    },
    "person": {
@@ -3956,11 +3958,11 @@
    }
   },
   {
-   "rank": 191,
+   "rank": 192,
    "participantId": "p.cristian-alejand-estenoz-cabrera.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 191,
+    "RANK": 192,
     "ELO": 1573
    },
    "person": {
@@ -3976,11 +3978,11 @@
    }
   },
   {
-   "rank": 192,
+   "rank": 193,
    "participantId": "p.victor-manuel-perez-turino.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 192,
+    "RANK": 193,
     "ELO": 1572
    },
    "person": {
@@ -3996,11 +3998,11 @@
    }
   },
   {
-   "rank": 193,
+   "rank": 194,
    "participantId": "p.dominic-jesus-hernandez-moreno.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 193,
+    "RANK": 194,
     "ELO": 1571
    },
    "person": {
@@ -4016,11 +4018,11 @@
    }
   },
   {
-   "rank": 194,
+   "rank": 195,
    "participantId": "p.yoan-carlos-companioni-gonzalez.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 194,
+    "RANK": 195,
     "ELO": 1565
    },
    "person": {
@@ -4036,11 +4038,11 @@
    }
   },
   {
-   "rank": 195,
+   "rank": 196,
    "participantId": "p.mya-valdes-diaz.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 195,
+    "RANK": 196,
     "ELO": 1565
    },
    "person": {
@@ -4056,11 +4058,11 @@
    }
   },
   {
-   "rank": 196,
+   "rank": 197,
    "participantId": "p.karlos-manuel-cabrales-delgado.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 196,
+    "RANK": 197,
     "ELO": 1564
    },
    "person": {
@@ -4069,26 +4071,6 @@
      "full": "Karlos Manuel Cabrales Delgado"
     },
     "birthDate": "2012",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 197,
-   "participantId": "p.ana-li-correoso-almarales.2011",
-   "participantType": "person",
-   "stats": {
-    "RANK": 197,
-    "ELO": 1564
-   },
-   "person": {
-    "id": "p.ana-li-correoso-almarales.2011",
-    "name": {
-     "full": "Ana Li Correoso Almarales"
-    },
-    "birthDate": "2011",
     "nationalities": [
      "CU"
     ],
@@ -4137,10 +4119,56 @@
   },
   {
    "rank": 200,
-   "participantId": "p.chris-alejandr-batista-rodriguez.2014",
+   "participantId": "p.fredy-del-pozo-rodriguez.2011",
    "participantType": "person",
    "stats": {
     "RANK": 200,
+    "ELO": 1559
+   },
+   "person": {
+    "id": "p.fredy-del-pozo-rodriguez.2011",
+    "name": {
+     "full": "Fredy Del Pozo Rodriguez"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 7
+   }
+  },
+  {
+   "rank": 201,
+   "participantId": "p.sandro-vaillant-texidor.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 201,
+    "ELO": 1557
+   },
+   "person": {
+    "id": "p.sandro-vaillant-texidor.2014",
+    "name": {
+     "full": "Sandro Vaillant Texidor"
+    },
+    "birthDate": "2014",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
+   }
+  },
+  {
+   "rank": 202,
+   "participantId": "p.chris-alejandr-batista-rodriguez.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 202,
     "ELO": 1553
    },
    "person": {
@@ -4156,12 +4184,72 @@
    }
   },
   {
-   "rank": 201,
+   "rank": 203,
+   "participantId": "p.yailen-payrol-aguila.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 203,
+    "ELO": 1549
+   },
+   "person": {
+    "id": "p.yailen-payrol-aguila.2014",
+    "name": {
+     "full": "Yailen Payrol Aguila"
+    },
+    "birthDate": "2014",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 204,
+   "participantId": "p.marcos-daniel-rodriguez-perez.2012",
+   "participantType": "person",
+   "stats": {
+    "RANK": 204,
+    "ELO": 1549
+   },
+   "person": {
+    "id": "p.marcos-daniel-rodriguez-perez.2012",
+    "name": {
+     "full": "Marcos Daniel Rodriguez Perez"
+    },
+    "birthDate": "2012",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 205,
+   "participantId": "p.anthony-stephan-rodriguez-desdin.2015",
+   "participantType": "person",
+   "stats": {
+    "RANK": 205,
+    "ELO": 1545
+   },
+   "person": {
+    "id": "p.anthony-stephan-rodriguez-desdin.2015",
+    "name": {
+     "full": "Anthony Stephan Rodriguez Desdin"
+    },
+    "birthDate": "2015",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 206,
    "participantId": "p.ryan-molina-toledo.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 201,
-    "ELO": 1553
+    "RANK": 206,
+    "ELO": 1544
    },
    "person": {
     "id": "p.ryan-molina-toledo.2016",
@@ -4179,71 +4267,11 @@
    }
   },
   {
-   "rank": 202,
-   "participantId": "p.yailen-payrol-aguila.2014",
-   "participantType": "person",
-   "stats": {
-    "RANK": 202,
-    "ELO": 1549
-   },
-   "person": {
-    "id": "p.yailen-payrol-aguila.2014",
-    "name": {
-     "full": "Yailen Payrol Aguila"
-    },
-    "birthDate": "2014",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 203,
-   "participantId": "p.marcos-daniel-rodriguez-perez.2012",
-   "participantType": "person",
-   "stats": {
-    "RANK": 203,
-    "ELO": 1549
-   },
-   "person": {
-    "id": "p.marcos-daniel-rodriguez-perez.2012",
-    "name": {
-     "full": "Marcos Daniel Rodriguez Perez"
-    },
-    "birthDate": "2012",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 204,
-   "participantId": "p.anthony-stephan-rodriguez-desdin.2015",
-   "participantType": "person",
-   "stats": {
-    "RANK": 204,
-    "ELO": 1545
-   },
-   "person": {
-    "id": "p.anthony-stephan-rodriguez-desdin.2015",
-    "name": {
-     "full": "Anthony Stephan Rodriguez Desdin"
-    },
-    "birthDate": "2015",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   }
-  },
-  {
-   "rank": 205,
+   "rank": 207,
    "participantId": "p.saled-avila-garcia.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 205,
+    "RANK": 207,
     "ELO": 1543
    },
    "person": {
@@ -4259,11 +4287,11 @@
    }
   },
   {
-   "rank": 206,
+   "rank": 208,
    "participantId": "p.danilo-rodriguez-perez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 206,
+    "RANK": 208,
     "ELO": 1542
    },
    "person": {
@@ -4279,11 +4307,11 @@
    }
   },
   {
-   "rank": 207,
+   "rank": 209,
    "participantId": "p.christopher-perez-rodriguez.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 207,
+    "RANK": 209,
     "ELO": 1536
    },
    "person": {
@@ -4299,11 +4327,11 @@
    }
   },
   {
-   "rank": 208,
+   "rank": 210,
    "participantId": "p.ana-lia-calero-martinez.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 208,
+    "RANK": 210,
     "ELO": 1535
    },
    "person": {
@@ -4319,11 +4347,11 @@
    }
   },
   {
-   "rank": 209,
+   "rank": 211,
    "participantId": "p.frank-marcos-villa-jorge.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 209,
+    "RANK": 211,
     "ELO": 1535
    },
    "person": {
@@ -4339,11 +4367,11 @@
    }
   },
   {
-   "rank": 210,
+   "rank": 212,
    "participantId": "p.camila-de-la-caridad-veitia-catala.2017",
    "participantType": "person",
    "stats": {
-    "RANK": 210,
+    "RANK": 212,
     "ELO": 1531
    },
    "person": {
@@ -4359,11 +4387,11 @@
    }
   },
   {
-   "rank": 211,
+   "rank": 213,
    "participantId": "p.hector-luis-perez-figueroa.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 211,
+    "RANK": 213,
     "ELO": 1528
    },
    "person": {
@@ -4379,11 +4407,11 @@
    }
   },
   {
-   "rank": 212,
+   "rank": 214,
    "participantId": "p.aaron-yauset-roman-garcia.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 212,
+    "RANK": 214,
     "ELO": 1527
    },
    "person": {
@@ -4399,11 +4427,11 @@
    }
   },
   {
-   "rank": 213,
+   "rank": 215,
    "participantId": "p.mia-elizabel-sedano-rodriguez.2017",
    "participantType": "person",
    "stats": {
-    "RANK": 213,
+    "RANK": 215,
     "ELO": 1527
    },
    "person": {
@@ -4419,11 +4447,11 @@
    }
   },
   {
-   "rank": 214,
+   "rank": 216,
    "participantId": "p.naiyades-zamora-miranda.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 214,
+    "RANK": 216,
     "ELO": 1525
    },
    "person": {
@@ -4439,11 +4467,11 @@
    }
   },
   {
-   "rank": 215,
+   "rank": 217,
    "participantId": "p.daniel-david-gomez-herrera.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 215,
+    "RANK": 217,
     "ELO": 1523
    },
    "person": {
@@ -4459,11 +4487,11 @@
    }
   },
   {
-   "rank": 216,
+   "rank": 218,
    "participantId": "p.oslaidi-bell-vigueuax.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 216,
+    "RANK": 218,
     "ELO": 1522
    },
    "person": {
@@ -4479,11 +4507,11 @@
    }
   },
   {
-   "rank": 217,
+   "rank": 219,
    "participantId": "p.evelin-maria-rodriguez-ramirez.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 217,
+    "RANK": 219,
     "ELO": 1522
    },
    "person": {
@@ -4496,17 +4524,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 218,
+   "rank": 220,
    "participantId": "p.daniel-enrique-rodriguez-matos.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 218,
+    "RANK": 220,
     "ELO": 1521
    },
    "person": {
@@ -4522,11 +4547,11 @@
    }
   },
   {
-   "rank": 219,
+   "rank": 221,
    "participantId": "p.cristian-jese-navarro-garcia.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 219,
+    "RANK": 221,
     "ELO": 1518
    },
    "person": {
@@ -4542,11 +4567,34 @@
    }
   },
   {
-   "rank": 220,
+   "rank": 222,
+   "participantId": "p.ana-li-correoso-almarales.2011",
+   "participantType": "person",
+   "stats": {
+    "RANK": 222,
+    "ELO": 1517
+   },
+   "person": {
+    "id": "p.ana-li-correoso-almarales.2011",
+    "name": {
+     "full": "Ana Li Correoso Almarales"
+    },
+    "birthDate": "2011",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
+   }
+  },
+  {
+   "rank": 223,
    "participantId": "p.marlon-lauzurique-blanco.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 220,
+    "RANK": 223,
     "ELO": 1516
    },
    "person": {
@@ -4562,11 +4610,11 @@
    }
   },
   {
-   "rank": 221,
+   "rank": 224,
    "participantId": "p.laura-thalia-grimont-ojeda.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 221,
+    "RANK": 224,
     "ELO": 1513
    },
    "person": {
@@ -4582,11 +4630,11 @@
    }
   },
   {
-   "rank": 222,
+   "rank": 225,
    "participantId": "p.antonio-jesus-romero-fernandez.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 222,
+    "RANK": 225,
     "ELO": 1513
    },
    "person": {
@@ -4599,17 +4647,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 5
    }
   },
   {
-   "rank": 223,
+   "rank": 226,
    "participantId": "p.thiago-martinez-torres.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 223,
+    "RANK": 226,
     "ELO": 1512
    },
    "person": {
@@ -4625,11 +4670,11 @@
    }
   },
   {
-   "rank": 224,
+   "rank": 227,
    "participantId": "p.abraham-artur-hechavarria-tamayo.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 224,
+    "RANK": 227,
     "ELO": 1511
    },
    "person": {
@@ -4645,11 +4690,11 @@
    }
   },
   {
-   "rank": 225,
+   "rank": 228,
    "participantId": "p.fernanda-fernandez-vila.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 225,
+    "RANK": 228,
     "ELO": 1510
    },
    "person": {
@@ -4665,34 +4710,11 @@
    }
   },
   {
-   "rank": 226,
-   "participantId": "p.alejandro-liste-rondon.2014",
-   "participantType": "person",
-   "stats": {
-    "RANK": 226,
-    "ELO": 1510
-   },
-   "person": {
-    "id": "p.alejandro-liste-rondon.2014",
-    "name": {
-     "full": "Alejandro Liste Rondon"
-    },
-    "birthDate": "2014",
-    "nationalities": [
-     "CU"
-    ],
-    "isCuban": true
-   },
-   "extra": {
-    "games": 2
-   }
-  },
-  {
-   "rank": 227,
+   "rank": 229,
    "participantId": "p.maria-karla-catala-delgado.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 227,
+    "RANK": 229,
     "ELO": 1509
    },
    "person": {
@@ -4708,11 +4730,11 @@
    }
   },
   {
-   "rank": 228,
+   "rank": 230,
    "participantId": "p.nataly-davila-rodriguez.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 228,
+    "RANK": 230,
     "ELO": 1506
    },
    "person": {
@@ -4725,17 +4747,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 229,
+   "rank": 231,
    "participantId": "p.wendy-estefany-ramirez-olivera.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 229,
+    "RANK": 231,
     "ELO": 1502
    },
    "person": {
@@ -4751,11 +4770,11 @@
    }
   },
   {
-   "rank": 230,
+   "rank": 232,
    "participantId": "p.leslie-marian-fajardo-serrano.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 230,
+    "RANK": 232,
     "ELO": 1499
    },
    "person": {
@@ -4771,11 +4790,11 @@
    }
   },
   {
-   "rank": 231,
+   "rank": 233,
    "participantId": "p.laura-isabela-horsford-perez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 231,
+    "RANK": 233,
     "ELO": 1498
    },
    "person": {
@@ -4791,11 +4810,11 @@
    }
   },
   {
-   "rank": 232,
+   "rank": 234,
    "participantId": "p.samuel-gonzalez-gomez.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 232,
+    "RANK": 234,
     "ELO": 1496
    },
    "person": {
@@ -4811,31 +4830,34 @@
    }
   },
   {
-   "rank": 233,
-   "participantId": "p.xiomara-alfaro-brito.2014",
+   "rank": 235,
+   "participantId": "p.alejandro-liste-rondon.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 233,
-    "ELO": 1491
+    "RANK": 235,
+    "ELO": 1493
    },
    "person": {
-    "id": "p.xiomara-alfaro-brito.2014",
+    "id": "p.alejandro-liste-rondon.2014",
     "name": {
-     "full": "Xiomara Alfaro Brito"
+     "full": "Alejandro Liste Rondon"
     },
     "birthDate": "2014",
     "nationalities": [
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 1
    }
   },
   {
-   "rank": 234,
+   "rank": 236,
    "participantId": "p.danilo-eduardo-rodriguez-matos.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 234,
+    "RANK": 236,
     "ELO": 1485
    },
    "person": {
@@ -4851,11 +4873,11 @@
    }
   },
   {
-   "rank": 235,
+   "rank": 237,
    "participantId": "p.carlos-alons-basulto-de-la-torre.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 235,
+    "RANK": 237,
     "ELO": 1484
    },
    "person": {
@@ -4871,11 +4893,11 @@
    }
   },
   {
-   "rank": 236,
+   "rank": 238,
    "participantId": "p.enier-david-figueroa-del-rosario.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 236,
+    "RANK": 238,
     "ELO": 1483
    },
    "person": {
@@ -4891,11 +4913,11 @@
    }
   },
   {
-   "rank": 237,
+   "rank": 239,
    "participantId": "p.liz-amanda-rodriguez-gonzalez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 237,
+    "RANK": 239,
     "ELO": 1483
    },
    "person": {
@@ -4911,11 +4933,11 @@
    }
   },
   {
-   "rank": 238,
+   "rank": 240,
    "participantId": "p.marcelo-gomez-herrera.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 238,
+    "RANK": 240,
     "ELO": 1480
    },
    "person": {
@@ -4931,11 +4953,11 @@
    }
   },
   {
-   "rank": 239,
+   "rank": 241,
    "participantId": "p.amelia-barbara-hernandez-rodriguez.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 239,
+    "RANK": 241,
     "ELO": 1474
    },
    "person": {
@@ -4951,11 +4973,11 @@
    }
   },
   {
-   "rank": 240,
+   "rank": 242,
    "participantId": "p.roxany-lopez-gutierre.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 240,
+    "RANK": 242,
     "ELO": 1474
    },
    "person": {
@@ -4971,11 +4993,11 @@
    }
   },
   {
-   "rank": 241,
+   "rank": 243,
    "participantId": "p.luis-eduardo-becerra-reyes.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 241,
+    "RANK": 243,
     "ELO": 1473
    },
    "person": {
@@ -4991,11 +5013,11 @@
    }
   },
   {
-   "rank": 242,
+   "rank": 244,
    "participantId": "p.stefan-jose-delgado-diaz.2017",
    "participantType": "person",
    "stats": {
-    "RANK": 242,
+    "RANK": 244,
     "ELO": 1463
    },
    "person": {
@@ -5011,11 +5033,11 @@
    }
   },
   {
-   "rank": 243,
+   "rank": 245,
    "participantId": "p.mariam-marichal-espinosa.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 243,
+    "RANK": 245,
     "ELO": 1455
    },
    "person": {
@@ -5031,11 +5053,11 @@
    }
   },
   {
-   "rank": 244,
+   "rank": 246,
    "participantId": "p.paola-martinez-silva.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 244,
+    "RANK": 246,
     "ELO": 1455
    },
    "person": {
@@ -5051,11 +5073,11 @@
    }
   },
   {
-   "rank": 245,
+   "rank": 247,
    "participantId": "p.sean-fernandez-mesa.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 245,
+    "RANK": 247,
     "ELO": 1453
    },
    "person": {
@@ -5071,11 +5093,11 @@
    }
   },
   {
-   "rank": 246,
+   "rank": 248,
    "participantId": "p.brian-lazaro-de-juan-matienzo.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 246,
+    "RANK": 248,
     "ELO": 1452
    },
    "person": {
@@ -5091,11 +5113,11 @@
    }
   },
   {
-   "rank": 247,
+   "rank": 249,
    "participantId": "p.fabian-piloto-morales.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 247,
+    "RANK": 249,
     "ELO": 1449
    },
    "person": {
@@ -5108,17 +5130,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 248,
+   "rank": 250,
    "participantId": "p.thiago-tejas-fuentes.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 248,
+    "RANK": 250,
     "ELO": 1449
    },
    "person": {
@@ -5131,17 +5150,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 8
    }
   },
   {
-   "rank": 249,
+   "rank": 251,
    "participantId": "p.thais-guardado-otero.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 249,
+    "RANK": 251,
     "ELO": 1446
    },
    "person": {
@@ -5154,17 +5170,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 1
    }
   },
   {
-   "rank": 250,
+   "rank": 252,
    "participantId": "p.elina-medina-alvarez.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 250,
+    "RANK": 252,
     "ELO": 1442
    },
    "person": {
@@ -5180,11 +5193,11 @@
    }
   },
   {
-   "rank": 251,
+   "rank": 253,
    "participantId": "p.samuel-perez-alvarez.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 251,
+    "RANK": 253,
     "ELO": 1441
    },
    "person": {
@@ -5197,17 +5210,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 5
    }
   },
   {
-   "rank": 252,
+   "rank": 254,
    "participantId": "p.adrialys-rodriguez-garcia.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 252,
+    "RANK": 254,
     "ELO": 1440
    },
    "person": {
@@ -5223,11 +5233,11 @@
    }
   },
   {
-   "rank": 253,
+   "rank": 255,
    "participantId": "p.xavier-zadig-hernandez-abreu.2016",
    "participantType": "person",
    "stats": {
-    "RANK": 253,
+    "RANK": 255,
     "ELO": 1436
    },
    "person": {
@@ -5243,11 +5253,34 @@
    }
   },
   {
-   "rank": 254,
+   "rank": 256,
+   "participantId": "p.xiomara-alfaro-brito.2014",
+   "participantType": "person",
+   "stats": {
+    "RANK": 256,
+    "ELO": 1435
+   },
+   "person": {
+    "id": "p.xiomara-alfaro-brito.2014",
+    "name": {
+     "full": "Xiomara Alfaro Brito"
+    },
+    "birthDate": "2014",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   },
+   "extra": {
+    "games": 6
+   }
+  },
+  {
+   "rank": 257,
    "participantId": "p.linett-felisa-fundora-baez.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 254,
+    "RANK": 257,
     "ELO": 1430
    },
    "person": {
@@ -5263,11 +5296,11 @@
    }
   },
   {
-   "rank": 255,
+   "rank": 258,
    "participantId": "p.isabella-soto-martin.2014",
    "participantType": "person",
    "stats": {
-    "RANK": 255,
+    "RANK": 258,
     "ELO": 1430
    },
    "person": {
@@ -5280,17 +5313,14 @@
      "CU"
     ],
     "isCuban": true
-   },
-   "extra": {
-    "games": 2
    }
   },
   {
-   "rank": 256,
+   "rank": 259,
    "participantId": "p.erika-stephan-lopez-valdes.2012",
    "participantType": "person",
    "stats": {
-    "RANK": 256,
+    "RANK": 259,
     "ELO": 1429
    },
    "person": {
@@ -5306,11 +5336,11 @@
    }
   },
   {
-   "rank": 257,
+   "rank": 260,
    "participantId": "p.miguel-gabriel-diaz-zamora.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 257,
+    "RANK": 260,
     "ELO": 1427
    },
    "person": {
@@ -5326,11 +5356,11 @@
    }
   },
   {
-   "rank": 258,
+   "rank": 261,
    "participantId": "p.ashley-nicole-arias-diaz.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 258,
+    "RANK": 261,
     "ELO": 1417
    },
    "person": {
@@ -5346,11 +5376,11 @@
    }
   },
   {
-   "rank": 259,
+   "rank": 262,
    "participantId": "p.alisbel-de-la-c-hilarion-cardoso.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 259,
+    "RANK": 262,
     "ELO": 1417
    },
    "person": {
@@ -5366,11 +5396,11 @@
    }
   },
   {
-   "rank": 260,
+   "rank": 263,
    "participantId": "p.diego-alejandro-menendez-fajardo.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 260,
+    "RANK": 263,
     "ELO": 1413
    },
    "person": {
@@ -5386,12 +5416,32 @@
    }
   },
   {
-   "rank": 261,
+   "rank": 264,
+   "participantId": "p.karolin-mendoza-garcia.2015",
+   "participantType": "person",
+   "stats": {
+    "RANK": 264,
+    "ELO": 1406
+   },
+   "person": {
+    "id": "p.karolin-mendoza-garcia.2015",
+    "name": {
+     "full": "Karolin Mendoza Garcia"
+    },
+    "birthDate": "2015",
+    "nationalities": [
+     "CU"
+    ],
+    "isCuban": true
+   }
+  },
+  {
+   "rank": 265,
    "participantId": "p.vanessa-rodriguez-rodriguez.2015",
    "participantType": "person",
    "stats": {
-    "RANK": 261,
-    "ELO": 1410
+    "RANK": 265,
+    "ELO": 1404
    },
    "person": {
     "id": "p.vanessa-rodriguez-rodriguez.2015",
@@ -5405,27 +5455,30 @@
     "isCuban": true
    },
    "extra": {
-    "games": 4
+    "games": 2
    }
   },
   {
-   "rank": 262,
-   "participantId": "p.karolin-mendoza-garcia.2015",
+   "rank": 266,
+   "participantId": "p.samuel-orelvis-cobas-rodriguez.2017",
    "participantType": "person",
    "stats": {
-    "RANK": 262,
-    "ELO": 1406
+    "RANK": 266,
+    "ELO": 1402
    },
    "person": {
-    "id": "p.karolin-mendoza-garcia.2015",
+    "id": "p.samuel-orelvis-cobas-rodriguez.2017",
     "name": {
-     "full": "Karolin Mendoza Garcia"
+     "full": "Samuel Orelvis Cobas Rodriguez"
     },
-    "birthDate": "2015",
+    "birthDate": "2017",
     "nationalities": [
      "CU"
     ],
     "isCuban": true
+   },
+   "extra": {
+    "games": 11
    }
   }
  ]
