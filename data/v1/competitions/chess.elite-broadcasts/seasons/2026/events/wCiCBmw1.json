@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:wCiCBmw1",
- "updatedAt": "2026-11-30T00:15:08Z",
+ "updatedAt": "2026-12-02T06:32:21Z",
  "sources": [
   "lichess"
  ],
@@ -51,7 +51,7 @@
    {
     "name": "Round 6",
     "startsAt": 1796140800000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 7",
@@ -73,42 +73,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.levon-aronian.1982",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "PTS": 4.0,
-    "ELO": 2719,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.levon-aronian.1982",
-    "name": {
-     "full": "Levon Aronian"
-    },
-    "birthDate": "1982",
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2841,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 2,
    "participantId": "p.nodirbek-abdusattorov.2004",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
-    "PTS": 3.5,
+    "RANK": 1,
+    "PTS": 4.5,
     "ELO": 2772,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.nodirbek-abdusattorov.2004",
@@ -124,20 +95,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2772,
+     "rating": 2832,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 3,
+   "rank": 2,
    "participantId": "p.ihor-samunenkov.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 3.5,
+    "RANK": 2,
+    "PTS": 4.5,
     "ELO": 2610,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.ihor-samunenkov.2009",
@@ -147,6 +118,35 @@
     "birthDate": "2009",
     "nationalities": [
      "UA"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2800,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.levon-aronian.1982",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 4.0,
+    "ELO": 2719,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.levon-aronian.1982",
+    "name": {
+     "full": "Levon Aronian"
+    },
+    "birthDate": "1982",
+    "nationalities": [
+     "US"
     ],
     "isCuban": false,
     "title": "GM"
@@ -164,9 +164,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 4,
-    "PTS": 2.5,
+    "PTS": 3.5,
     "ELO": 2720,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.nihal-sarin.2004",
@@ -182,7 +182,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2655,
+     "rating": 2693,
      "isUncertain": false
     }
    }
@@ -193,9 +193,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 2.5,
+    "PTS": 3.0,
     "ELO": 2635,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.andy-woodward.2010",
@@ -211,49 +211,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2614,
+     "rating": 2617,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 6,
-   "participantId": "p.gawain-c-b-maroroa-jones.1987",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 2.0,
-    "ELO": 2630,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.gawain-c-b-maroroa-jones.1987",
-    "name": {
-     "full": "Gawain C B Maroroa Jones"
-    },
-    "birthDate": "1987",
-    "nationalities": [
-     "GB"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2616,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 7,
    "participantId": "p.luke-j-mcshane",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
-    "PTS": 2.0,
+    "RANK": 6,
+    "PTS": 2.5,
     "ELO": 2606,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.luke-j-mcshane",
@@ -268,20 +239,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2572,
+     "rating": 2578,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 8,
+   "rank": 7,
    "participantId": "p.michael-adams",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
-    "PTS": 2.0,
+    "RANK": 7,
+    "PTS": 2.5,
     "ELO": 2597,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.michael-adams",
@@ -296,20 +267,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2601,
+     "rating": 2605,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 9,
+   "rank": 8,
    "participantId": "p.vasyl-ivanchuk.1969",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
-    "PTS": 1.5,
+    "RANK": 8,
+    "PTS": 2.0,
     "ELO": 2635,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.vasyl-ivanchuk.1969",
@@ -325,7 +296,36 @@
    },
    "extra": {
     "performance": {
-     "rating": 2541,
+     "rating": 2556,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.gawain-c-b-maroroa-jones.1987",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 2.0,
+    "ELO": 2630,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.gawain-c-b-maroroa-jones.1987",
+    "name": {
+     "full": "Gawain C B Maroroa Jones"
+    },
+    "birthDate": "1987",
+    "nationalities": [
+     "GB"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2551,
      "isUncertain": false
     }
    }
@@ -338,7 +338,7 @@
     "RANK": 10,
     "PTS": 1.5,
     "ELO": 2537,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.shreyas-royal.2009",
@@ -354,7 +354,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2519,
+     "rating": 2482,
      "isUncertain": false
     }
    }
