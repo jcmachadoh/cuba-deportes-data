@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:UBCejtKQ",
- "updatedAt": "2026-12-02T06:32:21Z",
+ "updatedAt": "2026-12-03T10:46:06Z",
  "sources": [
   "lichess"
  ],
@@ -31,7 +31,7 @@
    {
     "name": "Ottavi Round 2",
     "startsAt": 1796220000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Ottavi Spareggi",
@@ -88,97 +88,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.lorenzo-lodici",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "PTS": 1.0,
-    "ELO": 2549,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.lorenzo-lodici",
-    "name": {
-     "full": "Lorenzo Lodici"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 3024,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 2,
-   "participantId": "p.edoardo-di-benedetto",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 1.0,
-    "ELO": 2482,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.edoardo-di-benedetto",
-    "name": {
-     "full": "Edoardo Di Benedetto"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 3107,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 3,
-   "participantId": "p.carlos-horacio-garcia-palermo",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 1.0,
-    "ELO": 2404,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.carlos-horacio-garcia-palermo",
-    "name": {
-     "full": "Carlos Horacio Garcia Palermo"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 3253,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.luca-jr-moroni",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 0.5,
+    "RANK": 1,
+    "PTS": 1.5,
     "ELO": 2556,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.luca-jr-moroni",
@@ -193,20 +109,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2244,
+     "rating": 2437,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 5,
+   "rank": 2,
+   "participantId": "p.lorenzo-lodici",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 1.5,
+    "ELO": 2549,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.lorenzo-lodici",
+    "name": {
+     "full": "Lorenzo Lodici"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2417,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
    "participantId": "p.sabino-brunello",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
-    "PTS": 0.5,
+    "RANK": 3,
+    "PTS": 1.5,
     "ELO": 2525,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.sabino-brunello",
@@ -221,20 +165,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2282,
+     "rating": 2475,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "participantId": "p.edoardo-di-benedetto",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 1.5,
+    "ELO": 2482,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.edoardo-di-benedetto",
+    "name": {
+     "full": "Edoardo Di Benedetto"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2500,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 5,
    "participantId": "p.alberto-barp",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
-    "PTS": 0.5,
+    "RANK": 5,
+    "PTS": 1.5,
     "ELO": 2459,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.alberto-barp",
@@ -249,20 +221,76 @@
    },
    "extra": {
     "performance": {
-     "rating": 2412,
+     "rating": 2605,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.valerio-carnicelli",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 1.5,
+    "ELO": 2431,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.valerio-carnicelli",
+    "name": {
+     "full": "Valerio Carnicelli"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2624,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 7,
-   "participantId": "p.michele-godena",
+   "participantId": "p.gabriele-lumachi",
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 0.5,
+    "PTS": 1.0,
+    "ELO": 2453,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.gabriele-lumachi",
+    "name": {
+     "full": "Gabriele Lumachi"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2404,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.michele-godena",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 1.0,
     "ELO": 2435,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.michele-godena",
@@ -283,70 +311,14 @@
    }
   },
   {
-   "rank": 8,
-   "participantId": "p.valerio-carnicelli",
-   "participantType": "person",
-   "stats": {
-    "RANK": 8,
-    "PTS": 0.5,
-    "ELO": 2431,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.valerio-carnicelli",
-    "name": {
-     "full": "Valerio Carnicelli"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2431,
-     "isUncertain": true
-    }
-   }
-  },
-  {
    "rank": 9,
-   "participantId": "p.artem-gilevych",
-   "participantType": "person",
-   "stats": {
-    "RANK": 9,
-    "PTS": 0.5,
-    "ELO": 2431,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.artem-gilevych",
-    "name": {
-     "full": "Artem Gilevych"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2431,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 10,
    "participantId": "p.andrea-favaloro",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
-    "PTS": 0.5,
+    "RANK": 9,
+    "PTS": 1.0,
     "ELO": 2417,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.andrea-favaloro",
@@ -367,14 +339,70 @@
    }
   },
   {
+   "rank": 10,
+   "participantId": "p.carlos-horacio-garcia-palermo",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 1.0,
+    "ELO": 2404,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.carlos-horacio-garcia-palermo",
+    "name": {
+     "full": "Carlos Horacio Garcia Palermo"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2453,
+     "isUncertain": true
+    }
+   }
+  },
+  {
    "rank": 11,
-   "participantId": "p.francesco-bettalli",
+   "participantId": "p.artem-gilevych",
    "participantType": "person",
    "stats": {
     "RANK": 11,
     "PTS": 0.5,
+    "ELO": 2431,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.artem-gilevych",
+    "name": {
+     "full": "Artem Gilevych"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2238,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 12,
+   "participantId": "p.francesco-bettalli",
+   "participantType": "person",
+   "stats": {
+    "RANK": 12,
+    "PTS": 0.5,
     "ELO": 2412,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.francesco-bettalli",
@@ -389,104 +417,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2459,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 12,
-   "participantId": "p.claudio-paduano",
-   "participantType": "person",
-   "stats": {
-    "RANK": 12,
-    "PTS": 0.5,
-    "ELO": 2282,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.claudio-paduano",
-    "name": {
-     "full": "Claudio Paduano"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2525,
+     "rating": 2266,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 13,
-   "participantId": "p.niccolo-casadio",
+   "participantId": "p.mattia-pegno",
    "participantType": "person",
    "stats": {
     "RANK": 13,
     "PTS": 0.5,
-    "ELO": 2244,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.niccolo-casadio",
-    "name": {
-     "full": "Niccolo` Casadio"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2556,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 14,
-   "participantId": "p.gabriele-lumachi",
-   "participantType": "person",
-   "stats": {
-    "RANK": 14,
-    "PTS": 0.0,
-    "ELO": 2453,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.gabriele-lumachi",
-    "name": {
-     "full": "Gabriele Lumachi"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 1604,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 15,
-   "participantId": "p.mattia-pegno",
-   "participantType": "person",
-   "stats": {
-    "RANK": 15,
-    "PTS": 0.0,
     "ELO": 2307,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.mattia-pegno",
@@ -501,7 +445,63 @@
    },
    "extra": {
     "performance": {
-     "rating": 1682,
+     "rating": 2289,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 14,
+   "participantId": "p.claudio-paduano",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 0.5,
+    "ELO": 2282,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.claudio-paduano",
+    "name": {
+     "full": "Claudio Paduano"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2332,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 15,
+   "participantId": "p.niccolo-casadio",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 0.5,
+    "ELO": 2244,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.niccolo-casadio",
+    "name": {
+     "full": "Niccolo` Casadio"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2363,
      "isUncertain": true
     }
    }
@@ -512,9 +512,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 16,
-    "PTS": 0.0,
+    "PTS": 0.5,
     "ELO": 2224,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.davide-pulvirenti",
@@ -528,7 +528,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1749,
+     "rating": 2356,
      "isUncertain": true
     }
    }

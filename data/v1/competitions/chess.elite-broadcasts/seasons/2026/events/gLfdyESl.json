@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:gLfdyESl",
- "updatedAt": "2026-12-02T06:32:21Z",
+ "updatedAt": "2026-12-03T10:46:06Z",
  "sources": [
   "lichess"
  ],
@@ -25,7 +25,7 @@
    {
     "name": "Quarterfinals",
     "startsAt": 1796229000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Semifinals",
@@ -42,34 +42,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.praggnanandhaa-r.2005",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "ELO": 2751,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.praggnanandhaa-r.2005",
-    "name": {
-     "full": "Praggnanandhaa R"
-    },
-    "birthDate": "2005",
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 2,
    "participantId": "p.parham-maghsoodloo.2000",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
+    "RANK": 1,
+    "PTS": 2.0,
     "ELO": 2705,
-    "GP": 0
+    "GP": 3
    },
    "person": {
     "id": "p.parham-maghsoodloo.2000",
@@ -85,35 +64,14 @@
    }
   },
   {
-   "rank": 3,
-   "participantId": "p.vladimir-fedoseev.1995",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "ELO": 2691,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.vladimir-fedoseev.1995",
-    "name": {
-     "full": "Vladimir Fedoseev"
-    },
-    "birthDate": "1995",
-    "nationalities": [
-     "SI"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "participantId": "p.samuel-sevian.2000",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 2,
+    "PTS": 2.0,
     "ELO": 2684,
-    "GP": 0
+    "GP": 2
    },
    "person": {
     "id": "p.samuel-sevian.2000",
@@ -129,13 +87,59 @@
    }
   },
   {
+   "rank": 3,
+   "participantId": "p.benjamin-bok",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 2.0,
+    "ELO": 2560,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.benjamin-bok",
+    "name": {
+     "full": "Benjamin Bok"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.praggnanandhaa-r.2005",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 1.0,
+    "ELO": 2751,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.praggnanandhaa-r.2005",
+    "name": {
+     "full": "Praggnanandhaa R"
+    },
+    "birthDate": "2005",
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  },
+  {
    "rank": 5,
    "participantId": "p.alexander-grischuk.1983",
    "participantType": "person",
    "stats": {
     "RANK": 5,
+    "PTS": 1.0,
     "ELO": 2628,
-    "GP": 0
+    "GP": 3
    },
    "person": {
     "id": "p.alexander-grischuk.1983",
@@ -152,20 +156,44 @@
   },
   {
    "rank": 6,
-   "participantId": "p.benjamin-bok",
+   "participantId": "p.vladimir-fedoseev.1995",
    "participantType": "person",
    "stats": {
     "RANK": 6,
-    "ELO": 2560,
+    "PTS": 0.0,
+    "ELO": 2691,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.vladimir-fedoseev.1995",
+    "name": {
+     "full": "Vladimir Fedoseev"
+    },
+    "birthDate": "1995",
+    "nationalities": [
+     "SI"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.ian-nepomniachtchi.1990",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "ELO": 2725,
     "GP": 0
    },
    "person": {
-    "id": "p.benjamin-bok",
+    "id": "p.ian-nepomniachtchi.1990",
     "name": {
-     "full": "Benjamin Bok"
+     "full": "Ian Nepomniachtchi"
     },
+    "birthDate": "1990",
     "nationalities": [
-     "NL"
+     "RU"
     ],
     "isCuban": false,
     "title": "GM"
