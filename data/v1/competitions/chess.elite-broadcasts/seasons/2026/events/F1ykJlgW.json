@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:F1ykJlgW",
- "updatedAt": "2026-12-03T10:46:06Z",
+ "updatedAt": "2026-12-03T16:57:52Z",
  "sources": [
   "lichess"
  ],
@@ -24,57 +24,57 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=ee17By8NY7s1.webp&w=800&sig=e2ed615487fe7096460cce5e9c1a372e9e24c2d3",
   "rounds": [
    {
-    "name": "Round 1",
+    "name": "Ronda 1",
     "startsAt": 1796234400000,
     "finished": true
    },
    {
-    "name": "Round 2",
+    "name": "Ronda 2",
     "startsAt": 1796301000000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 3",
+    "name": "Ronda 3",
     "startsAt": 1796328000000,
     "finished": null
    },
    {
-    "name": "Round 4",
+    "name": "Ronda 4",
     "startsAt": 1796407200000,
     "finished": null
    },
    {
-    "name": "Round 5",
+    "name": "Ronda 5",
     "startsAt": 1796473800000,
     "finished": null
    },
    {
-    "name": "Round 6",
+    "name": "Ronda 6",
     "startsAt": 1796580000000,
     "finished": null
    },
    {
-    "name": "Round 7",
+    "name": "Ronda 7",
     "startsAt": 1796646600000,
     "finished": null
    },
    {
-    "name": "Round 8",
+    "name": "Ronda 8",
     "startsAt": 1796752800000,
     "finished": null
    },
    {
-    "name": "Round 9",
+    "name": "Ronda 9",
     "startsAt": 1796839200000,
     "finished": null
    },
    {
-    "name": "Round 10",
+    "name": "Ronda 10",
     "startsAt": 1796925600000,
     "finished": null
    },
    {
-    "name": "Round 11",
+    "name": "Ronda 11",
     "startsAt": 1796992200000,
     "finished": null
    }
@@ -83,41 +83,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.diego-flores",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "PTS": 1.0,
-    "ELO": 2568,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.diego-flores",
-    "name": {
-     "full": "Diego Flores"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 3159,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 2,
    "participantId": "p.faustino-oro.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
-    "PTS": 1.0,
+    "RANK": 1,
+    "PTS": 2.0,
     "ELO": 2554,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.faustino-oro.2013",
@@ -133,20 +105,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 3187,
+     "rating": 3191,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 3,
+   "rank": 2,
    "participantId": "p.fernando-peralta",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 1.0,
+    "RANK": 2,
+    "PTS": 2.0,
     "ELO": 2546,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.fernando-peralta",
@@ -161,25 +133,25 @@
    },
    "extra": {
     "performance": {
-     "rating": 3105,
+     "rating": 3225,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 4,
-   "participantId": "p.federico-perez-ponsa",
+   "rank": 3,
+   "participantId": "p.diego-flores",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 1.0,
-    "ELO": 2546,
-    "GP": 1
+    "RANK": 3,
+    "PTS": 1.5,
+    "ELO": 2568,
+    "GP": 2
    },
    "person": {
-    "id": "p.federico-perez-ponsa",
+    "id": "p.diego-flores",
     "name": {
-     "full": "Federico Perez Ponsa"
+     "full": "Diego Flores"
     },
     "nationalities": [
      "AR"
@@ -189,48 +161,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 3057,
+     "rating": 2566,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 5,
-   "participantId": "p.julian-villca",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "PTS": 1.0,
-    "ELO": 2396,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.julian-villca",
-    "name": {
-     "full": "Julian Villca"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 3246,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "participantId": "p.sandro-mareco",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
-    "PTS": 0.5,
+    "RANK": 4,
+    "PTS": 1.5,
     "ELO": 2544,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.sandro-mareco",
@@ -245,7 +189,63 @@
    },
    "extra": {
     "performance": {
-     "rating": 2389,
+     "rating": 2540,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.federico-perez-ponsa",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 1.0,
+    "ELO": 2546,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.federico-perez-ponsa",
+    "name": {
+     "full": "Federico Perez Ponsa"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2401,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.julian-villca",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 1.0,
+    "ELO": 2396,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.julian-villca",
+    "name": {
+     "full": "Julian Villca"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2500,
      "isUncertain": true
     }
    }
@@ -256,9 +256,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 0.5,
+    "PTS": 1.0,
     "ELO": 2389,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.lucas-cumpe",
@@ -273,7 +273,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2544,
+     "rating": 2451,
      "isUncertain": true
     }
    }
@@ -284,9 +284,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 8,
-    "PTS": 0.0,
+    "PTS": 0.5,
     "ELO": 2446,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.diego-valerga",
@@ -301,7 +301,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1596,
+     "rating": 2133,
      "isUncertain": true
     }
    }
@@ -312,9 +312,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 9,
-    "PTS": 0.0,
+    "PTS": 0.5,
     "ELO": 2387,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.luca-giovanni-petti",
@@ -329,7 +329,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1754,
+     "rating": 2368,
      "isUncertain": true
     }
    }
@@ -340,9 +340,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 10,
-    "PTS": 0.0,
+    "PTS": 0.5,
     "ELO": 2359,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.maximiliano-perez",
@@ -357,48 +357,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 1768,
+     "rating": 2285,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 11,
-   "participantId": "p.ian-ocampos",
-   "participantType": "person",
-   "stats": {
-    "RANK": 11,
-    "PTS": 0.0,
-    "ELO": 2305,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.ian-ocampos",
-    "name": {
-     "full": "Ian Ocampos"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 1746,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 12,
    "participantId": "p.candela-be-francisco-guecamburu.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
-    "PTS": 0.0,
+    "RANK": 11,
+    "PTS": 0.5,
     "ELO": 2257,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.candela-be-francisco-guecamburu.2006",
@@ -414,7 +386,35 @@
    },
    "extra": {
     "performance": {
-     "rating": 1746,
+     "rating": 2303,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 12,
+   "participantId": "p.ian-ocampos",
+   "participantType": "person",
+   "stats": {
+    "RANK": 12,
+    "PTS": 0.0,
+    "ELO": 2305,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.ian-ocampos",
+    "name": {
+     "full": "Ian Ocampos"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 1745,
      "isUncertain": true
     }
    }

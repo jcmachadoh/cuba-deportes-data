@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:gLfdyESl",
- "updatedAt": "2026-12-03T10:46:06Z",
+ "updatedAt": "2026-12-03T16:57:52Z",
  "sources": [
   "lichess"
  ],
@@ -30,7 +30,7 @@
    {
     "name": "Semifinals",
     "startsAt": 1796310000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Finals",
@@ -46,9 +46,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 2.0,
+    "PTS": 4.0,
     "ELO": 2705,
-    "GP": 3
+    "GP": 5
    },
    "person": {
     "id": "p.parham-maghsoodloo.2000",
@@ -69,9 +69,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 2.0,
+    "PTS": 3.5,
     "ELO": 2684,
-    "GP": 2
+    "GP": 4
    },
    "person": {
     "id": "p.samuel-sevian.2000",
@@ -94,7 +94,7 @@
     "RANK": 3,
     "PTS": 2.0,
     "ELO": 2560,
-    "GP": 3
+    "GP": 5
    },
    "person": {
     "id": "p.benjamin-bok",
@@ -156,10 +156,33 @@
   },
   {
    "rank": 6,
-   "participantId": "p.vladimir-fedoseev.1995",
+   "participantId": "p.ian-nepomniachtchi.1990",
    "participantType": "person",
    "stats": {
     "RANK": 6,
+    "PTS": 0.5,
+    "ELO": 2725,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.ian-nepomniachtchi.1990",
+    "name": {
+     "full": "Ian Nepomniachtchi"
+    },
+    "birthDate": "1990",
+    "nationalities": [
+     "RU"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.vladimir-fedoseev.1995",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
     "PTS": 0.0,
     "ELO": 2691,
     "GP": 2
@@ -172,28 +195,6 @@
     "birthDate": "1995",
     "nationalities": [
      "SI"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 7,
-   "participantId": "p.ian-nepomniachtchi.1990",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "ELO": 2725,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.ian-nepomniachtchi.1990",
-    "name": {
-     "full": "Ian Nepomniachtchi"
-    },
-    "birthDate": "1990",
-    "nationalities": [
-     "RU"
     ],
     "isCuban": false,
     "title": "GM"
