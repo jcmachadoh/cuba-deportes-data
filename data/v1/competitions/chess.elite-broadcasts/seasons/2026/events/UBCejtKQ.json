@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:UBCejtKQ",
- "updatedAt": "2026-12-03T10:46:06Z",
+ "updatedAt": "2026-12-04T10:05:13Z",
  "sources": [
   "lichess"
  ],
@@ -36,7 +36,7 @@
    {
     "name": "Ottavi Spareggi",
     "startsAt": 1796306400000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Quarti Round 1",
@@ -88,10 +88,94 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.luca-jr-moroni",
+   "participantId": "p.michele-godena",
    "participantType": "person",
    "stats": {
     "RANK": 1,
+    "PTS": 2.5,
+    "ELO": 2435,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.michele-godena",
+    "name": {
+     "full": "Michele Godena"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2417,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.gabriele-lumachi",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 2.0,
+    "ELO": 2453,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.gabriele-lumachi",
+    "name": {
+     "full": "Gabriele Lumachi"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2404,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.carlos-horacio-garcia-palermo",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 2.0,
+    "ELO": 2404,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.carlos-horacio-garcia-palermo",
+    "name": {
+     "full": "Carlos Horacio Garcia Palermo"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2453,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.luca-jr-moroni",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
     "PTS": 1.5,
     "ELO": 2556,
     "GP": 2
@@ -115,11 +199,11 @@
    }
   },
   {
-   "rank": 2,
+   "rank": 5,
    "participantId": "p.lorenzo-lodici",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
+    "RANK": 5,
     "PTS": 1.5,
     "ELO": 2549,
     "GP": 2
@@ -143,11 +227,11 @@
    }
   },
   {
-   "rank": 3,
+   "rank": 6,
    "participantId": "p.sabino-brunello",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
+    "RANK": 6,
     "PTS": 1.5,
     "ELO": 2525,
     "GP": 2
@@ -171,11 +255,11 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 7,
    "participantId": "p.edoardo-di-benedetto",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 7,
     "PTS": 1.5,
     "ELO": 2482,
     "GP": 2
@@ -199,11 +283,11 @@
    }
   },
   {
-   "rank": 5,
+   "rank": 8,
    "participantId": "p.alberto-barp",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
+    "RANK": 8,
     "PTS": 1.5,
     "ELO": 2459,
     "GP": 2
@@ -227,11 +311,11 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 9,
    "participantId": "p.valerio-carnicelli",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
+    "RANK": 9,
     "PTS": 1.5,
     "ELO": 2431,
     "GP": 2
@@ -255,70 +339,14 @@
    }
   },
   {
-   "rank": 7,
-   "participantId": "p.gabriele-lumachi",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "PTS": 1.0,
-    "ELO": 2453,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.gabriele-lumachi",
-    "name": {
-     "full": "Gabriele Lumachi"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2404,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 8,
-   "participantId": "p.michele-godena",
-   "participantType": "person",
-   "stats": {
-    "RANK": 8,
-    "PTS": 1.0,
-    "ELO": 2435,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.michele-godena",
-    "name": {
-     "full": "Michele Godena"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2417,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "participantId": "p.andrea-favaloro",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
-    "PTS": 1.0,
+    "RANK": 10,
+    "PTS": 1.5,
     "ELO": 2417,
-    "GP": 2
+    "GP": 4
    },
    "person": {
     "id": "p.andrea-favaloro",
@@ -334,34 +362,6 @@
    "extra": {
     "performance": {
      "rating": 2435,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 10,
-   "participantId": "p.carlos-horacio-garcia-palermo",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "PTS": 1.0,
-    "ELO": 2404,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.carlos-horacio-garcia-palermo",
-    "name": {
-     "full": "Carlos Horacio Garcia Palermo"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2453,
      "isUncertain": true
     }
    }
