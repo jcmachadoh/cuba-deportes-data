@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.lvbp:2026-27",
- "updatedAt": "2026-12-04T09:40:27Z",
+ "updatedAt": "2026-12-05T02:26:34Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -14,9 +14,30 @@
    "name": "Liga Venezolana de Béisbol Profesional (LVBP)",
    "rows": [
     {
-     "participantId": "baseball.leones-del-caracas",
+     "participantId": "baseball.tigres-de-aragua",
      "participantType": "team",
      "rank": 1,
+     "stats": {
+      "GP": 39,
+      "W": 23,
+      "L": 16,
+      "PCT": 0.59,
+      "STRK": "W1",
+      "L10": "5-5",
+      "HOME": "11-6",
+      "AWAY": "12-10",
+      "RS": 248,
+      "RA": 220,
+      "RD": 28
+     },
+     "extra": {
+      "leagueRank": "1"
+     }
+    },
+    {
+     "participantId": "baseball.leones-del-caracas",
+     "participantType": "team",
+     "rank": 2,
      "stats": {
       "GP": 38,
       "W": 22,
@@ -29,27 +50,6 @@
       "RS": 255,
       "RA": 212,
       "RD": 43
-     },
-     "extra": {
-      "leagueRank": "1"
-     }
-    },
-    {
-     "participantId": "baseball.tigres-de-aragua",
-     "participantType": "team",
-     "rank": 2,
-     "stats": {
-      "GP": 38,
-      "W": 22,
-      "L": 16,
-      "PCT": 0.579,
-      "STRK": "L3",
-      "L10": "5-5",
-      "HOME": "10-6",
-      "AWAY": "12-10",
-      "RS": 239,
-      "RA": 220,
-      "RD": 19
      },
      "extra": {
       "leagueRank": "2"
@@ -98,30 +98,9 @@
      }
     },
     {
-     "participantId": "baseball.tiburones-de-la-guaira",
-     "participantType": "team",
-     "rank": 5,
-     "stats": {
-      "GP": 39,
-      "W": 19,
-      "L": 20,
-      "PCT": 0.487,
-      "STRK": "W1",
-      "L10": "5-5",
-      "HOME": "12-7",
-      "AWAY": "7-13",
-      "RS": 250,
-      "RA": 248,
-      "RD": 2
-     },
-     "extra": {
-      "leagueRank": "5"
-     }
-    },
-    {
      "participantId": "baseball.navegantes-del-magallanes",
      "participantType": "team",
-     "rank": 6,
+     "rank": 5,
      "stats": {
       "GP": 39,
       "W": 19,
@@ -134,6 +113,27 @@
       "RS": 237,
       "RA": 254,
       "RD": -17
+     },
+     "extra": {
+      "leagueRank": "5"
+     }
+    },
+    {
+     "participantId": "baseball.tiburones-de-la-guaira",
+     "participantType": "team",
+     "rank": 6,
+     "stats": {
+      "GP": 40,
+      "W": 19,
+      "L": 21,
+      "PCT": 0.475,
+      "STRK": "L1",
+      "L10": "5-5",
+      "HOME": "12-7",
+      "AWAY": "7-14",
+      "RS": 250,
+      "RA": 257,
+      "RD": -7
      },
      "extra": {
       "leagueRank": "6"
