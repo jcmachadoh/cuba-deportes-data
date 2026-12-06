@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.lvbp:2026-27",
- "updatedAt": "2026-12-05T13:18:49Z",
+ "updatedAt": "2026-12-06T03:14:55Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -14,9 +14,30 @@
    "name": "Liga Venezolana de Béisbol Profesional (LVBP)",
    "rows": [
     {
-     "participantId": "baseball.leones-del-caracas",
+     "participantId": "baseball.tigres-de-aragua",
      "participantType": "team",
      "rank": 1,
+     "stats": {
+      "GP": 40,
+      "W": 24,
+      "L": 16,
+      "PCT": 0.6,
+      "STRK": "W2",
+      "L10": "5-5",
+      "HOME": "12-6",
+      "AWAY": "12-10",
+      "RS": 261,
+      "RA": 224,
+      "RD": 37
+     },
+     "extra": {
+      "leagueRank": "1"
+     }
+    },
+    {
+     "participantId": "baseball.leones-del-caracas",
+     "participantType": "team",
+     "rank": 2,
      "stats": {
       "GP": 39,
       "W": 23,
@@ -31,27 +52,6 @@
       "RD": 49
      },
      "extra": {
-      "leagueRank": "1"
-     }
-    },
-    {
-     "participantId": "baseball.tigres-de-aragua",
-     "participantType": "team",
-     "rank": 2,
-     "stats": {
-      "GP": 39,
-      "W": 23,
-      "L": 16,
-      "PCT": 0.59,
-      "STRK": "W1",
-      "L10": "5-5",
-      "HOME": "11-6",
-      "AWAY": "12-10",
-      "RS": 248,
-      "RA": 220,
-      "RD": 28
-     },
-     "extra": {
       "leagueRank": "2"
      }
     },
@@ -60,17 +60,17 @@
      "participantType": "team",
      "rank": 3,
      "stats": {
-      "GP": 40,
+      "GP": 41,
       "W": 23,
-      "L": 17,
-      "PCT": 0.575,
-      "STRK": "W6",
+      "L": 18,
+      "PCT": 0.561,
+      "STRK": "L1",
       "L10": "7-3",
       "HOME": "13-5",
-      "AWAY": "10-12",
-      "RS": 248,
-      "RA": 238,
-      "RD": 10
+      "AWAY": "10-13",
+      "RS": 254,
+      "RA": 245,
+      "RD": 9
      },
      "extra": {
       "leagueRank": "3"
@@ -98,84 +98,84 @@
      }
     },
     {
-     "participantId": "baseball.navegantes-del-magallanes",
+     "participantId": "baseball.tiburones-de-la-guaira",
      "participantType": "team",
      "rank": 5,
      "stats": {
-      "GP": 40,
+      "GP": 41,
       "W": 20,
-      "L": 20,
-      "PCT": 0.5,
-      "STRK": "W2",
-      "L10": "4-6",
-      "HOME": "11-9",
-      "AWAY": "9-11",
-      "RS": 245,
-      "RA": 261,
-      "RD": -16
+      "L": 21,
+      "PCT": 0.488,
+      "STRK": "W1",
+      "L10": "6-4",
+      "HOME": "13-7",
+      "AWAY": "7-14",
+      "RS": 257,
+      "RA": 263,
+      "RD": -6
      },
      "extra": {
       "leagueRank": "5"
      }
     },
     {
-     "participantId": "baseball.tiburones-de-la-guaira",
+     "participantId": "baseball.navegantes-del-magallanes",
      "participantType": "team",
      "rank": 6,
      "stats": {
-      "GP": 40,
-      "W": 19,
+      "GP": 41,
+      "W": 20,
       "L": 21,
-      "PCT": 0.475,
+      "PCT": 0.488,
       "STRK": "L1",
-      "L10": "5-5",
-      "HOME": "12-7",
-      "AWAY": "7-14",
-      "RS": 250,
-      "RA": 257,
-      "RD": -7
+      "L10": "3-7",
+      "HOME": "11-9",
+      "AWAY": "9-12",
+      "RS": 251,
+      "RA": 268,
+      "RD": -17
      },
      "extra": {
       "leagueRank": "6"
      }
     },
     {
-     "participantId": "baseball.bravos-de-margarita",
+     "participantId": "baseball.aguilas-del-zulia",
      "participantType": "team",
      "rank": 7,
      "stats": {
-      "GP": 40,
-      "W": 16,
-      "L": 24,
-      "PCT": 0.4,
-      "STRK": "L2",
-      "L10": "4-6",
-      "HOME": "10-12",
-      "AWAY": "6-12",
-      "RS": 238,
-      "RA": 273,
-      "RD": -35
+      "GP": 43,
+      "W": 17,
+      "L": 26,
+      "PCT": 0.395,
+      "STRK": "W1",
+      "L10": "5-5",
+      "HOME": "10-11",
+      "AWAY": "7-15",
+      "RS": 239,
+      "RA": 264,
+      "RD": -25
      },
      "extra": {
       "leagueRank": "7"
      }
     },
     {
-     "participantId": "baseball.aguilas-del-zulia",
+     "participantId": "baseball.bravos-de-margarita",
      "participantType": "team",
      "rank": 8,
      "stats": {
-      "GP": 42,
+      "GP": 41,
       "W": 16,
-      "L": 26,
-      "PCT": 0.381,
-      "STRK": "L1",
-      "L10": "5-5",
-      "HOME": "9-11",
-      "AWAY": "7-15",
-      "RS": 232,
-      "RA": 258,
-      "RD": -26
+      "L": 25,
+      "PCT": 0.39,
+      "STRK": "L3",
+      "L10": "4-6",
+      "HOME": "10-12",
+      "AWAY": "6-13",
+      "RS": 242,
+      "RA": 286,
+      "RD": -44
      },
      "extra": {
       "leagueRank": "8"
