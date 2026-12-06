@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.lvbp:2026-27",
- "updatedAt": "2026-12-06T03:14:55Z",
+ "updatedAt": "2026-12-06T13:28:15Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -14,9 +14,30 @@
    "name": "Liga Venezolana de Béisbol Profesional (LVBP)",
    "rows": [
     {
-     "participantId": "baseball.tigres-de-aragua",
+     "participantId": "baseball.leones-del-caracas",
      "participantType": "team",
      "rank": 1,
+     "stats": {
+      "GP": 40,
+      "W": 24,
+      "L": 16,
+      "PCT": 0.6,
+      "STRK": "W2",
+      "L10": "7-3",
+      "HOME": "16-9",
+      "AWAY": "8-7",
+      "RS": 283,
+      "RA": 220,
+      "RD": 63
+     },
+     "extra": {
+      "leagueRank": "1"
+     }
+    },
+    {
+     "participantId": "baseball.tigres-de-aragua",
+     "participantType": "team",
+     "rank": 2,
      "stats": {
       "GP": 40,
       "W": 24,
@@ -29,27 +50,6 @@
       "RS": 261,
       "RA": 224,
       "RD": 37
-     },
-     "extra": {
-      "leagueRank": "1"
-     }
-    },
-    {
-     "participantId": "baseball.leones-del-caracas",
-     "participantType": "team",
-     "rank": 2,
-     "stats": {
-      "GP": 39,
-      "W": 23,
-      "L": 16,
-      "PCT": 0.59,
-      "STRK": "W1",
-      "L10": "6-4",
-      "HOME": "15-9",
-      "AWAY": "8-7",
-      "RS": 266,
-      "RA": 217,
-      "RD": 49
      },
      "extra": {
       "leagueRank": "2"
@@ -77,30 +77,9 @@
      }
     },
     {
-     "participantId": "baseball.caribes-de-anzoategui",
-     "participantType": "team",
-     "rank": 4,
-     "stats": {
-      "GP": 38,
-      "W": 19,
-      "L": 19,
-      "PCT": 0.5,
-      "STRK": "L4",
-      "L10": "2-8",
-      "HOME": "11-8",
-      "AWAY": "8-11",
-      "RS": 256,
-      "RA": 259,
-      "RD": -3
-     },
-     "extra": {
-      "leagueRank": "4"
-     }
-    },
-    {
      "participantId": "baseball.tiburones-de-la-guaira",
      "participantType": "team",
-     "rank": 5,
+     "rank": 4,
      "stats": {
       "GP": 41,
       "W": 20,
@@ -115,13 +94,13 @@
       "RD": -6
      },
      "extra": {
-      "leagueRank": "5"
+      "leagueRank": "4"
      }
     },
     {
      "participantId": "baseball.navegantes-del-magallanes",
      "participantType": "team",
-     "rank": 6,
+     "rank": 5,
      "stats": {
       "GP": 41,
       "W": 20,
@@ -133,6 +112,27 @@
       "AWAY": "9-12",
       "RS": 251,
       "RA": 268,
+      "RD": -17
+     },
+     "extra": {
+      "leagueRank": "5"
+     }
+    },
+    {
+     "participantId": "baseball.caribes-de-anzoategui",
+     "participantType": "team",
+     "rank": 6,
+     "stats": {
+      "GP": 39,
+      "W": 19,
+      "L": 20,
+      "PCT": 0.487,
+      "STRK": "L5",
+      "L10": "2-8",
+      "HOME": "11-8",
+      "AWAY": "8-12",
+      "RS": 259,
+      "RA": 276,
       "RD": -17
      },
      "extra": {
