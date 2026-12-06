@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:30ymcP9G",
- "updatedAt": "2026-12-03T16:57:52Z",
+ "updatedAt": "2026-12-06T17:46:47Z",
  "sources": [
   "lichess"
  ],
@@ -23,47 +23,47 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=bVbM0WYajtI_.webp&w=800&sig=b9103ba481090adbddd05d8b38751bcca40efcff",
   "rounds": [
    {
-    "name": "Round 1",
+    "name": "Ronda 1",
     "startsAt": 1796133600000,
     "finished": true
    },
    {
-    "name": "Round 2",
+    "name": "Ronda 2",
     "startsAt": 1796220000000,
     "finished": true
    },
    {
-    "name": "Round 3",
+    "name": "Ronda 3",
     "startsAt": 1796306400000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 4",
+    "name": "Ronda 4",
     "startsAt": 1796392800000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 5",
+    "name": "Ronda 5",
     "startsAt": 1796479200000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 6",
+    "name": "Ronda 6",
     "startsAt": 1796565600000,
     "finished": null
    },
    {
-    "name": "Round 7",
+    "name": "Ronda 7",
     "startsAt": 1796652000000,
     "finished": null
    },
    {
-    "name": "Round 8",
+    "name": "Ronda 8",
     "startsAt": 1796738400000,
     "finished": null
    },
    {
-    "name": "Round 9",
+    "name": "Ronda 9",
     "startsAt": 1796806800000,
     "finished": null
    }
@@ -72,97 +72,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.marina-brunello",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "PTS": 1.5,
-    "ELO": 2331,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.marina-brunello",
-    "name": {
-     "full": "Marina Brunello"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2178,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 2,
-   "participantId": "p.olga-zimina",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 1.5,
-    "ELO": 2285,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.olga-zimina",
-    "name": {
-     "full": "Olga Zimina"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2096,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 3,
-   "participantId": "p.elena-sedina",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 1.5,
-    "ELO": 2224,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.elena-sedina",
-    "name": {
-     "full": "Elena Sedina"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2220,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.greta-viti",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 1.5,
+    "RANK": 1,
+    "PTS": 5.0,
     "ELO": 2147,
-    "GP": 2
+    "GP": 6
    },
    "person": {
     "id": "p.greta-viti",
@@ -177,20 +93,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2271,
-     "isUncertain": true
+     "rating": 2407,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 5,
+   "rank": 2,
    "participantId": "p.giulia-sala",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
-    "PTS": 1.5,
+    "RANK": 2,
+    "PTS": 4.0,
     "ELO": 2127,
-    "GP": 2
+    "GP": 5
    },
    "person": {
     "id": "p.giulia-sala",
@@ -205,76 +121,104 @@
    },
    "extra": {
     "performance": {
-     "rating": 2382,
-     "isUncertain": true
+     "rating": 2351,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.olga-zimina",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 3.5,
+    "ELO": 2285,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.olga-zimina",
+    "name": {
+     "full": "Olga Zimina"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2232,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.marina-brunello",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.0,
+    "ELO": 2331,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.marina-brunello",
+    "name": {
+     "full": "Marina Brunello"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2159,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.elena-sedina",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 3.0,
+    "ELO": 2224,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.elena-sedina",
+    "name": {
+     "full": "Elena Sedina"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2116,
+     "isUncertain": false
     }
    }
   },
   {
    "rank": 6,
-   "participantId": "p.enrica-zito",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 1.5,
-    "ELO": 2063,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.enrica-zito",
-    "name": {
-     "full": "Enrica Zito"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2236,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 7,
-   "participantId": "p.valeria-martinelli",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "PTS": 1.0,
-    "ELO": 2098,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.valeria-martinelli",
-    "name": {
-     "full": "Valeria Martinelli"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2109,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 8,
    "participantId": "p.camelia-adriana-ciobanu",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
-    "PTS": 1.0,
+    "RANK": 6,
+    "PTS": 2.5,
     "ELO": 2094,
-    "GP": 2
+    "GP": 6
    },
    "person": {
     "id": "p.camelia-adriana-ciobanu",
@@ -289,47 +233,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2095,
-     "isUncertain": true
+     "rating": 2076,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 9,
-   "participantId": "p.eva-peretti",
+   "rank": 7,
+   "participantId": "p.enrica-zito",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
-    "PTS": 0.0,
-    "ELO": 1933,
-    "GP": 2
+    "RANK": 7,
+    "PTS": 2.0,
+    "ELO": 2063,
+    "GP": 5
    },
    "person": {
-    "id": "p.eva-peretti",
+    "id": "p.enrica-zito",
     "name": {
-     "full": "Eva Peretti"
+     "full": "Enrica Zito"
     },
     "nationalities": [
      "IT"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "WFM"
    },
    "extra": {
     "performance": {
-     "rating": 1322,
-     "isUncertain": true
+     "rating": 2076,
+     "isUncertain": false
     }
    }
   },
   {
-   "rank": 10,
+   "rank": 8,
    "participantId": "p.melissa-maione",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
-    "PTS": 0.0,
+    "RANK": 8,
+    "PTS": 2.0,
     "ELO": 1907,
-    "GP": 2
+    "GP": 6
    },
    "person": {
     "id": "p.melissa-maione",
@@ -343,8 +288,63 @@
    },
    "extra": {
     "performance": {
-     "rating": 1477,
-     "isUncertain": true
+     "rating": 2035,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.valeria-martinelli",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 1.5,
+    "ELO": 2098,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.valeria-martinelli",
+    "name": {
+     "full": "Valeria Martinelli"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 1884,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.eva-peretti",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 1.5,
+    "ELO": 1933,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.eva-peretti",
+    "name": {
+     "full": "Eva Peretti"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1901,
+     "isUncertain": false
     }
    }
   }

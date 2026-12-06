@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:RK4Hpyz4",
- "updatedAt": "2026-12-06T13:53:08Z",
+ "updatedAt": "2026-12-06T17:46:47Z",
  "sources": [
   "lichess"
  ],
@@ -24,57 +24,57 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=82ui7m3L_r-4.webp&w=800&sig=39a6e6d449201da913d6f6e8cf2343e15006fb79",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1796118300000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
+    "name": "Round 2",
     "startsAt": 1796206500000,
     "finished": true
    },
    {
-    "name": "Ronda 3",
+    "name": "Round 3",
     "startsAt": 1796292900000,
     "finished": true
    },
    {
-    "name": "Ronda 4",
+    "name": "Round 4",
     "startsAt": 1796379300000,
     "finished": true
    },
    {
-    "name": "Ronda 5",
+    "name": "Round 5",
     "startsAt": 1796465700000,
     "finished": true
    },
    {
-    "name": "Ronda 6",
+    "name": "Round 6",
     "startsAt": 1796552100000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 7",
+    "name": "Round 7",
     "startsAt": 1796638500000,
     "finished": null
    },
    {
-    "name": "Ronda 8",
+    "name": "Round 8",
     "startsAt": 1796724900000,
     "finished": null
    },
    {
-    "name": "Ronda 9",
+    "name": "Round 9",
     "startsAt": 1796811300000,
     "finished": null
    },
    {
-    "name": "Ronda 10",
+    "name": "Round 10",
     "startsAt": 1796897700000,
     "finished": null
    },
    {
-    "name": "Ronda 11",
+    "name": "Round 11",
     "startsAt": 1796966100000,
     "finished": null
    }
@@ -83,10 +83,39 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.haik-m-martirosyan.2000",
+   "participantId": "p.murali-karthikeyan.1999",
    "participantType": "person",
    "stats": {
     "RANK": 1,
+    "PTS": 4.5,
+    "ELO": 2655,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.murali-karthikeyan.1999",
+    "name": {
+     "full": "Murali Karthikeyan"
+    },
+    "birthDate": "1999",
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2790,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.haik-m-martirosyan.2000",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
     "PTS": 4.5,
     "ELO": 2695,
     "GP": 6
@@ -111,40 +140,40 @@
    }
   },
   {
-   "rank": 2,
-   "participantId": "p.murali-karthikeyan.1999",
+   "rank": 3,
+   "participantId": "p.alexey-sarana.2000",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
+    "RANK": 3,
     "PTS": 4.0,
-    "ELO": 2655,
-    "GP": 5
+    "ELO": 2684,
+    "GP": 6
    },
    "person": {
-    "id": "p.murali-karthikeyan.1999",
+    "id": "p.alexey-sarana.2000",
     "name": {
-     "full": "Murali Karthikeyan"
+     "full": "Alexey Sarana"
     },
-    "birthDate": "1999",
+    "birthDate": "2000",
     "nationalities": [
-     "IN"
+     "RS"
     ],
     "isCuban": false,
     "title": "GM"
    },
    "extra": {
     "performance": {
-     "rating": 2839,
+     "rating": 2702,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 3,
+   "rank": 4,
    "participantId": "p.andrey-esipenko.2002",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
+    "RANK": 4,
     "PTS": 3.5,
     "ELO": 2684,
     "GP": 6
@@ -169,43 +198,14 @@
    }
   },
   {
-   "rank": 4,
-   "participantId": "p.alexey-sarana.2000",
-   "participantType": "person",
-   "stats": {
-    "RANK": 4,
-    "PTS": 3.5,
-    "ELO": 2684,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.alexey-sarana.2000",
-    "name": {
-     "full": "Alexey Sarana"
-    },
-    "birthDate": "2000",
-    "nationalities": [
-     "RS"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2741,
-     "isUncertain": false
-    }
-   }
-  },
-  {
    "rank": 5,
    "participantId": "p.denis-makhnev",
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2588,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.denis-makhnev",
@@ -220,17 +220,46 @@
    },
    "extra": {
     "performance": {
-     "rating": 2606,
+     "rating": 2611,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 6,
-   "participantId": "p.kazybek-nogerbek",
+   "participantId": "p.daniyal-sapenov.2008",
    "participantType": "person",
    "stats": {
     "RANK": 6,
+    "PTS": 2.5,
+    "ELO": 2506,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.daniyal-sapenov.2008",
+    "name": {
+     "full": "Daniyal Sapenov"
+    },
+    "birthDate": "2008",
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2528,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.kazybek-nogerbek",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
     "PTS": 2.5,
     "ELO": 2496,
     "GP": 6
@@ -254,21 +283,20 @@
    }
   },
   {
-   "rank": 7,
-   "participantId": "p.daniyal-sapenov.2008",
+   "rank": 8,
+   "participantId": "p.arystanbek-urazayev",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
-    "PTS": 2.0,
-    "ELO": 2506,
-    "GP": 5
+    "RANK": 8,
+    "PTS": 2.5,
+    "ELO": 2479,
+    "GP": 6
    },
    "person": {
-    "id": "p.daniyal-sapenov.2008",
+    "id": "p.arystanbek-urazayev",
     "name": {
-     "full": "Daniyal Sapenov"
+     "full": "Arystanbek Urazayev"
     },
-    "birthDate": "2008",
     "nationalities": [
      "KZ"
     ],
@@ -277,45 +305,46 @@
    },
    "extra": {
     "performance": {
-     "rating": 2493,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 8,
-   "participantId": "p.david-paravyan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 8,
-    "PTS": 2.0,
-    "ELO": 2590,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.david-paravyan",
-    "name": {
-     "full": "David Paravyan"
-    },
-    "nationalities": [
-     "XX"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2502,
+     "rating": 2490,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 9,
-   "participantId": "p.emin-ohanyan.2006",
+   "participantId": "p.sergey-sklokin-bagiyan.2013",
    "participantType": "person",
    "stats": {
     "RANK": 9,
+    "PTS": 2.5,
+    "ELO": 2498,
+    "GP": 6
+   },
+   "person": {
+    "id": "p.sergey-sklokin-bagiyan.2013",
+    "name": {
+     "full": "Sergey Sklokin-Bagiyan"
+    },
+    "birthDate": "2013",
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2537,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.emin-ohanyan.2006",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
     "PTS": 2.0,
     "ELO": 2533,
     "GP": 6
@@ -340,58 +369,29 @@
    }
   },
   {
-   "rank": 10,
-   "participantId": "p.arystanbek-urazayev",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "PTS": 2.0,
-    "ELO": 2479,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.arystanbek-urazayev",
-    "name": {
-     "full": "Arystanbek Urazayev"
-    },
-    "nationalities": [
-     "KZ"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2484,
-     "isUncertain": false
-    }
-   }
-  },
-  {
    "rank": 11,
-   "participantId": "p.sergey-sklokin-bagiyan.2013",
+   "participantId": "p.david-paravyan",
    "participantType": "person",
    "stats": {
     "RANK": 11,
-    "PTS": 1.5,
-    "ELO": 2498,
-    "GP": 5
+    "PTS": 2.0,
+    "ELO": 2590,
+    "GP": 6
    },
    "person": {
-    "id": "p.sergey-sklokin-bagiyan.2013",
+    "id": "p.david-paravyan",
     "name": {
-     "full": "Sergey Sklokin-Bagiyan"
+     "full": "David Paravyan"
     },
-    "birthDate": "2013",
     "nationalities": [
-     "AM"
+     "XX"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "GM"
    },
    "extra": {
     "performance": {
-     "rating": 2446,
+     "rating": 2436,
      "isUncertain": false
     }
    }
@@ -402,9 +402,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 12,
-    "PTS": 1.5,
+    "PTS": 2.0,
     "ELO": 2504,
-    "GP": 5
+    "GP": 6
    },
    "person": {
     "id": "p.aldiyar-ansat.2008",
@@ -420,7 +420,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2431,
+     "rating": 2438,
      "isUncertain": false
     }
    }
