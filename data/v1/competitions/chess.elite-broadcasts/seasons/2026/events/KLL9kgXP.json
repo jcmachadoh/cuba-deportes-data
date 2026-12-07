@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:KLL9kgXP",
- "updatedAt": "2026-11-21T16:41:21Z",
+ "updatedAt": "2026-12-07T03:53:54Z",
  "sources": [
   "lichess"
  ],
@@ -41,7 +41,7 @@
    {
     "name": "Round 4",
     "startsAt": 1795262400000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 5",
@@ -94,7 +94,10 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 3160
+    "performance": {
+     "rating": 3160,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -120,7 +123,10 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2707
+    "performance": {
+     "rating": 2707,
+     "isUncertain": false
+    }
    }
   },
   {
@@ -146,7 +152,10 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2716
+    "performance": {
+     "rating": 2716,
+     "isUncertain": false
+    }
    }
   },
   {
@@ -172,7 +181,10 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2631
+    "performance": {
+     "rating": 2631,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -198,7 +210,10 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2592
+    "performance": {
+     "rating": 2592,
+     "isUncertain": false
+    }
    }
   },
   {
@@ -224,15 +239,47 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2632
+    "performance": {
+     "rating": 2632,
+     "isUncertain": false
+    }
    }
   },
   {
    "rank": 7,
-   "participantId": "p.lucas-van-foreest",
+   "participantId": "p.xander-wemmers",
    "participantType": "person",
    "stats": {
     "RANK": 7,
+    "PTS": 3.5,
+    "ELO": 2333,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.xander-wemmers",
+    "name": {
+     "full": "Xander Wemmers"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Paul Keres",
+    "performance": {
+     "rating": 2638,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.lucas-van-foreest",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
     "PTS": 3.0,
     "ELO": 2555,
     "GP": 4
@@ -250,15 +297,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2608
+    "performance": {
+     "rating": 2608,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 8,
+   "rank": 9,
    "participantId": "p.sipke-ernst",
    "participantType": "person",
    "stats": {
-    "RANK": 8,
+    "RANK": 9,
     "PTS": 3.0,
     "ELO": 2553,
     "GP": 4
@@ -276,15 +326,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2571
+    "performance": {
+     "rating": 2571,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "participantId": "p.liam-vrolijk",
    "participantType": "person",
    "stats": {
-    "RANK": 9,
+    "RANK": 10,
     "PTS": 3.0,
     "ELO": 2506,
     "GP": 4
@@ -302,15 +355,18 @@
    },
    "extra": {
     "team": "Kennemer Combinatie",
-    "performance": 2597
+    "performance": {
+     "rating": 2597,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "participantId": "p.khoi-pham",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
+    "RANK": 11,
     "PTS": 3.0,
     "ELO": 2419,
     "GP": 4
@@ -328,15 +384,18 @@
    },
    "extra": {
     "team": "Kennemer Combinatie",
-    "performance": 2531
+    "performance": {
+     "rating": 2531,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "participantId": "p.eelke-de-boer",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 12,
     "PTS": 3.0,
     "ELO": 2389,
     "GP": 4
@@ -354,15 +413,47 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2553
+    "performance": {
+     "rating": 2553,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
+   "participantId": "p.gachatur-kazarjan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 13,
+    "PTS": 3.0,
+    "ELO": 2320,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.gachatur-kazarjan",
+    "name": {
+     "full": "Gachatur Kazarjan"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2513,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 14,
    "participantId": "p.noah-ritzerveld",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 14,
     "PTS": 3.0,
     "ELO": 2311,
     "GP": 4
@@ -380,18 +471,79 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2520
+    "performance": {
+     "rating": 2520,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 13,
+   "rank": 15,
+   "participantId": "p.casper-schoppen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 2.5,
+    "ELO": 2582,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.casper-schoppen",
+    "name": {
+     "full": "Casper Schoppen"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2472,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 16,
+   "participantId": "p.max-warmerdam",
+   "participantType": "person",
+   "stats": {
+    "RANK": 16,
+    "PTS": 2.5,
+    "ELO": 2542,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.max-warmerdam",
+    "name": {
+     "full": "Max Warmerdam"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Apeldoorn",
+    "performance": {
+     "rating": 2450,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 17,
    "participantId": "p.thomas-beerdsen",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 17,
     "PTS": 2.5,
     "ELO": 2504,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.thomas-beerdsen",
@@ -406,15 +558,47 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2554
+    "performance": {
+     "rating": 2390,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 14,
+   "rank": 18,
+   "participantId": "p.arthur-pijpers",
+   "participantType": "person",
+   "stats": {
+    "RANK": 18,
+    "PTS": 2.5,
+    "ELO": 2484,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.arthur-pijpers",
+    "name": {
+     "full": "Arthur Pijpers"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "LSG",
+    "performance": {
+     "rating": 2476,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 19,
    "participantId": "p.stefan-kuipers",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 19,
     "PTS": 2.5,
     "ELO": 2454,
     "GP": 3
@@ -432,15 +616,18 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2577
+    "performance": {
+     "rating": 2577,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 15,
+   "rank": 20,
    "participantId": "p.daniel-hausrath",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 20,
     "PTS": 2.5,
     "ELO": 2446,
     "GP": 4
@@ -458,15 +645,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2436
+    "performance": {
+     "rating": 2436,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 16,
+   "rank": 21,
    "participantId": "p.elias-ruzhansky",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 21,
     "PTS": 2.5,
     "ELO": 2443,
     "GP": 3
@@ -484,15 +674,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2574
+    "performance": {
+     "rating": 2574,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 17,
+   "rank": 22,
    "participantId": "p.valentin-buckels",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 22,
     "PTS": 2.5,
     "ELO": 2435,
     "GP": 3
@@ -510,15 +703,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2706
+    "performance": {
+     "rating": 2706,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 18,
+   "rank": 23,
    "participantId": "p.atakan-sirin",
    "participantType": "person",
    "stats": {
-    "RANK": 18,
+    "RANK": 23,
     "PTS": 2.5,
     "ELO": 2401,
     "GP": 4
@@ -536,41 +732,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2466
+    "performance": {
+     "rating": 2466,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 19,
-   "participantId": "p.stefan-beukema",
-   "participantType": "person",
-   "stats": {
-    "RANK": 19,
-    "PTS": 2.5,
-    "ELO": 2382,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.stefan-beukema",
-    "name": {
-     "full": "Stefan Beukema"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "De Stukkenjagers",
-    "performance": 2489
-   }
-  },
-  {
-   "rank": 20,
+   "rank": 24,
    "participantId": "p.sasa-albers",
    "participantType": "person",
    "stats": {
-    "RANK": 20,
+    "RANK": 24,
     "PTS": 2.5,
     "ELO": 2344,
     "GP": 3
@@ -588,15 +761,47 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2643
+    "performance": {
+     "rating": 2643,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 21,
+   "rank": 25,
+   "participantId": "p.onno-elgersma",
+   "participantType": "person",
+   "stats": {
+    "RANK": 25,
+    "PTS": 2.5,
+    "ELO": 2340,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.onno-elgersma",
+    "name": {
+     "full": "Onno Elgersma"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2451,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 26,
    "participantId": "p.andrii-palchuk",
    "participantType": "person",
    "stats": {
-    "RANK": 21,
+    "RANK": 26,
     "PTS": 2.5,
     "ELO": 2334,
     "GP": 4
@@ -614,41 +819,77 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2388
+    "performance": {
+     "rating": 2388,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 22,
-   "participantId": "p.xander-wemmers",
+   "rank": 27,
+   "participantId": "p.machteld-van-foreest.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 22,
+    "RANK": 27,
     "PTS": 2.5,
     "ELO": 2333,
-    "GP": 3
+    "GP": 4
    },
    "person": {
-    "id": "p.xander-wemmers",
+    "id": "p.machteld-van-foreest.2007",
     "name": {
-     "full": "Xander Wemmers"
+     "full": "Machteld Van Foreest"
     },
+    "birthDate": "2007",
     "nationalities": [
      "NL"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "WGM"
    },
    "extra": {
-    "team": "Paul Keres",
-    "performance": 2504
+    "team": "Groninger Combinatie",
+    "performance": {
+     "rating": 2490,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 23,
+   "rank": 28,
+   "participantId": "p.emil-schuricht",
+   "participantType": "person",
+   "stats": {
+    "RANK": 28,
+    "PTS": 2.5,
+    "ELO": 2296,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.emil-schuricht",
+    "name": {
+     "full": "Emil Schuricht"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Zuid Limburg",
+    "performance": {
+     "rating": 2577,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 29,
    "participantId": "p.oleksandr-dovgaliuk",
    "participantType": "person",
    "stats": {
-    "RANK": 23,
+    "RANK": 29,
     "PTS": 2.5,
     "ELO": 2291,
     "GP": 4
@@ -666,15 +907,47 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2390
+    "performance": {
+     "rating": 2390,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 24,
+   "rank": 30,
+   "participantId": "p.sascha-kurt",
+   "participantType": "person",
+   "stats": {
+    "RANK": 30,
+    "PTS": 2.5,
+    "ELO": 2281,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.sascha-kurt",
+    "name": {
+     "full": "Sascha Kurt"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2414,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 31,
    "participantId": "p.rob-schoorl",
    "participantType": "person",
    "stats": {
-    "RANK": 24,
+    "RANK": 31,
     "PTS": 2.5,
     "ELO": 2281,
     "GP": 4
@@ -692,15 +965,77 @@
    },
    "extra": {
     "team": "Kennemer Combinatie",
-    "performance": 2420
+    "performance": {
+     "rating": 2420,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 25,
+   "rank": 32,
+   "participantId": "p.daniel-dardha",
+   "participantType": "person",
+   "stats": {
+    "RANK": 32,
+    "PTS": 2.0,
+    "ELO": 2608,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.daniel-dardha",
+    "name": {
+     "full": "Daniel Dardha"
+    },
+    "birthDate": "2005",
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2503,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 33,
+   "participantId": "p.arthur-de-winter",
+   "participantType": "person",
+   "stats": {
+    "RANK": 33,
+    "PTS": 2.0,
+    "ELO": 2458,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.arthur-de-winter",
+    "name": {
+     "full": "Arthur De Winter"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2422,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 34,
    "participantId": "p.mark-van-der-werf",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 34,
     "PTS": 2.0,
     "ELO": 2376,
     "GP": 4
@@ -718,15 +1053,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2366
+    "performance": {
+     "rating": 2366,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 26,
+   "rank": 35,
    "participantId": "p.carlo-pauly",
    "participantType": "person",
    "stats": {
-    "RANK": 26,
+    "RANK": 35,
     "PTS": 2.0,
     "ELO": 2368,
     "GP": 4
@@ -744,15 +1082,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2329
+    "performance": {
+     "rating": 2329,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 27,
+   "rank": 36,
    "participantId": "p.luuk-baselmans",
    "participantType": "person",
    "stats": {
-    "RANK": 27,
+    "RANK": 36,
     "PTS": 2.0,
     "ELO": 2367,
     "GP": 4
@@ -770,15 +1111,18 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2417
+    "performance": {
+     "rating": 2417,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 28,
+   "rank": 37,
    "participantId": "p.leandro-slagboom",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
+    "RANK": 37,
     "PTS": 2.0,
     "ELO": 2365,
     "GP": 4
@@ -796,15 +1140,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2358
+    "performance": {
+     "rating": 2358,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 29,
+   "rank": 38,
    "participantId": "p.siem-van-dael",
    "participantType": "person",
    "stats": {
-    "RANK": 29,
+    "RANK": 38,
     "PTS": 2.0,
     "ELO": 2334,
     "GP": 4
@@ -822,42 +1169,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2349
+    "performance": {
+     "rating": 2349,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 30,
-   "participantId": "p.machteld-van-foreest.2007",
-   "participantType": "person",
-   "stats": {
-    "RANK": 30,
-    "PTS": 2.0,
-    "ELO": 2333,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.machteld-van-foreest.2007",
-    "name": {
-     "full": "Machteld Van Foreest"
-    },
-    "birthDate": "2007",
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "team": "Groninger Combinatie",
-    "performance": 2553
-   }
-  },
-  {
-   "rank": 31,
+   "rank": 39,
    "participantId": "p.merijn-van-delft",
    "participantType": "person",
    "stats": {
-    "RANK": 31,
+    "RANK": 39,
     "PTS": 2.0,
     "ELO": 2332,
     "GP": 4
@@ -875,15 +1198,18 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2308
+    "performance": {
+     "rating": 2308,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 32,
+   "rank": 40,
    "participantId": "p.arne-nemegeer",
    "participantType": "person",
    "stats": {
-    "RANK": 32,
+    "RANK": 40,
     "PTS": 2.0,
     "ELO": 2328,
     "GP": 4
@@ -901,41 +1227,47 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2194
+    "performance": {
+     "rating": 2194,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 33,
-   "participantId": "p.gachatur-kazarjan",
+   "rank": 41,
+   "participantId": "p.thomas-willemze",
    "participantType": "person",
    "stats": {
-    "RANK": 33,
+    "RANK": 41,
     "PTS": 2.0,
-    "ELO": 2320,
+    "ELO": 2328,
     "GP": 4
    },
    "person": {
-    "id": "p.gachatur-kazarjan",
+    "id": "p.thomas-willemze",
     "name": {
-     "full": "Gachatur Kazarjan"
+     "full": "Thomas Willemze"
     },
     "nationalities": [
      "NL"
     ],
     "isCuban": false,
-    "title": "FM"
+    "title": "IM"
    },
    "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2320
+    "team": "LSG",
+    "performance": {
+     "rating": 2308,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 34,
+   "rank": 42,
    "participantId": "p.milan-mostertman",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
+    "RANK": 42,
     "PTS": 2.0,
     "ELO": 2310,
     "GP": 4
@@ -953,15 +1285,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2380
+    "performance": {
+     "rating": 2380,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 35,
+   "rank": 43,
    "participantId": "p.tommy-grooten",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
+    "RANK": 43,
     "PTS": 2.0,
     "ELO": 2308,
     "GP": 4
@@ -978,67 +1313,18 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2210
+    "performance": {
+     "rating": 2210,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 36,
-   "participantId": "p.sjoerd-van-roon",
-   "participantType": "person",
-   "stats": {
-    "RANK": 36,
-    "PTS": 2.0,
-    "ELO": 2303,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.sjoerd-van-roon",
-    "name": {
-     "full": "Sjoerd Van Roon"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "De Stukkenjagers",
-    "performance": 2332
-   }
-  },
-  {
-   "rank": 37,
-   "participantId": "p.emil-schuricht",
-   "participantType": "person",
-   "stats": {
-    "RANK": 37,
-    "PTS": 2.0,
-    "ELO": 2296,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.emil-schuricht",
-    "name": {
-     "full": "Emil Schuricht"
-    },
-    "nationalities": [
-     "DE"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Zuid Limburg",
-    "performance": 3130
-   }
-  },
-  {
-   "rank": 38,
+   "rank": 44,
    "participantId": "p.helmut-cardon",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 44,
     "PTS": 2.0,
     "ELO": 2278,
     "GP": 3
@@ -1056,15 +1342,47 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2446
+    "performance": {
+     "rating": 2446,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 39,
+   "rank": 45,
+   "participantId": "p.helmut-froeyman",
+   "participantType": "person",
+   "stats": {
+    "RANK": 45,
+    "PTS": 2.0,
+    "ELO": 2264,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.helmut-froeyman",
+    "name": {
+     "full": "Helmut Froeyman"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "De Stukkenjagers",
+    "performance": {
+     "rating": 2467,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 46,
    "participantId": "p.marc-ghannoum",
    "participantType": "person",
    "stats": {
-    "RANK": 39,
+    "RANK": 46,
     "PTS": 2.0,
     "ELO": 2252,
     "GP": 4
@@ -1082,15 +1400,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2462
+    "performance": {
+     "rating": 2462,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 40,
+   "rank": 47,
    "participantId": "p.bertalan-bokorovics",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 47,
     "PTS": 2.0,
     "ELO": 2218,
     "GP": 4
@@ -1107,15 +1428,18 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2403
+    "performance": {
+     "rating": 2403,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 41,
+   "rank": 48,
    "participantId": "p.daan-in-t-veld",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 48,
     "PTS": 2.0,
     "ELO": 2187,
     "GP": 4
@@ -1132,67 +1456,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2335
+    "performance": {
+     "rating": 2335,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 42,
-   "participantId": "p.casper-schoppen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 42,
-    "PTS": 1.5,
-    "ELO": 2582,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.casper-schoppen",
-    "name": {
-     "full": "Casper Schoppen"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2290
-   }
-  },
-  {
-   "rank": 43,
-   "participantId": "p.max-warmerdam",
-   "participantType": "person",
-   "stats": {
-    "RANK": 43,
-    "PTS": 1.5,
-    "ELO": 2542,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.max-warmerdam",
-    "name": {
-     "full": "Max Warmerdam"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Apeldoorn",
-    "performance": 2380
-   }
-  },
-  {
-   "rank": 44,
+   "rank": 49,
    "participantId": "p.vitaly-kunin",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 49,
     "PTS": 1.5,
     "ELO": 2520,
     "GP": 3
@@ -1210,15 +1485,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2396
+    "performance": {
+     "rating": 2396,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 45,
+   "rank": 50,
    "participantId": "p.pascal-charbonneau",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
+    "RANK": 50,
     "PTS": 1.5,
     "ELO": 2513,
     "GP": 2
@@ -1236,41 +1514,47 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2550
+    "performance": {
+     "rating": 2550,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 46,
-   "participantId": "p.arthur-pijpers",
+   "rank": 51,
+   "participantId": "p.konstantin-peyrer",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 51,
     "PTS": 1.5,
-    "ELO": 2484,
+    "ELO": 2492,
     "GP": 3
    },
    "person": {
-    "id": "p.arthur-pijpers",
+    "id": "p.konstantin-peyrer",
     "name": {
-     "full": "Arthur Pijpers"
+     "full": "Konstantin Peyrer"
     },
     "nationalities": [
-     "NL"
+     "AT"
     ],
     "isCuban": false,
-    "title": "GM"
+    "title": "IM"
    },
    "extra": {
-    "team": "LSG",
-    "performance": 2436
+    "team": "Kennemer Combinatie",
+    "performance": {
+     "rating": 2348,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 47,
+   "rank": 52,
    "participantId": "p.friso-nijboer",
    "participantType": "person",
    "stats": {
-    "RANK": 47,
+    "RANK": 52,
     "PTS": 1.5,
     "ELO": 2441,
     "GP": 3
@@ -1288,15 +1572,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2365
+    "performance": {
+     "rating": 2365,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 48,
+   "rank": 53,
    "participantId": "p.oleg-korneev",
    "participantType": "person",
    "stats": {
-    "RANK": 48,
+    "RANK": 53,
     "PTS": 1.5,
     "ELO": 2436,
     "GP": 3
@@ -1314,15 +1601,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2428
+    "performance": {
+     "rating": 2428,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 49,
+   "rank": 54,
    "participantId": "p.oliver-stork",
    "participantType": "person",
    "stats": {
-    "RANK": 49,
+    "RANK": 54,
     "PTS": 1.5,
     "ELO": 2409,
     "GP": 2
@@ -1340,15 +1630,47 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2442
+    "performance": {
+     "rating": 2442,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 50,
+   "rank": 55,
+   "participantId": "p.thibaut-vandenbussche",
+   "participantType": "person",
+   "stats": {
+    "RANK": 55,
+    "PTS": 1.5,
+    "ELO": 2407,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.thibaut-vandenbussche",
+    "name": {
+     "full": "Thibaut Vandenbussche"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "Charlois Europoort",
+    "performance": {
+     "rating": 2371,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 56,
    "participantId": "p.kobe-vandenhole",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 56,
     "PTS": 1.5,
     "ELO": 2392,
     "GP": 3
@@ -1366,15 +1688,76 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2173
+    "performance": {
+     "rating": 2173,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 51,
+   "rank": 57,
+   "participantId": "p.stefan-beukema",
+   "participantType": "person",
+   "stats": {
+    "RANK": 57,
+    "PTS": 1.5,
+    "ELO": 2382,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.stefan-beukema",
+    "name": {
+     "full": "Stefan Beukema"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "De Stukkenjagers",
+    "performance": {
+     "rating": 2307,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 58,
+   "participantId": "p.jelmer-jens",
+   "participantType": "person",
+   "stats": {
+    "RANK": 58,
+    "PTS": 1.5,
+    "ELO": 2370,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.jelmer-jens",
+    "name": {
+     "full": "Jelmer Jens"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "LSG",
+    "performance": {
+     "rating": 2310,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 59,
    "participantId": "p.philipp-leon-klaska",
    "participantType": "person",
    "stats": {
-    "RANK": 51,
+    "RANK": 59,
     "PTS": 1.5,
     "ELO": 2364,
     "GP": 4
@@ -1392,15 +1775,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2287
+    "performance": {
+     "rating": 2287,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 52,
+   "rank": 60,
    "participantId": "p.edwin-van-haastert",
    "participantType": "person",
    "stats": {
-    "RANK": 52,
+    "RANK": 60,
     "PTS": 1.5,
     "ELO": 2361,
     "GP": 3
@@ -1418,15 +1804,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2169
+    "performance": {
+     "rating": 2169,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 53,
+   "rank": 61,
    "participantId": "p.lennert-lenaerts",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 61,
     "PTS": 1.5,
     "ELO": 2357,
     "GP": 2
@@ -1444,15 +1833,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2426
+    "performance": {
+     "rating": 2426,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 54,
+   "rank": 62,
    "participantId": "p.jan-willem-van-de-griendt",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 62,
     "PTS": 1.5,
     "ELO": 2357,
     "GP": 4
@@ -1470,15 +1862,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2334
+    "performance": {
+     "rating": 2334,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 55,
+   "rank": 63,
    "participantId": "p.demre-kerigan",
    "participantType": "person",
    "stats": {
-    "RANK": 55,
+    "RANK": 63,
     "PTS": 1.5,
     "ELO": 2355,
     "GP": 3
@@ -1496,15 +1891,47 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2385
+    "performance": {
+     "rating": 2385,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 56,
+   "rank": 64,
+   "participantId": "p.peter-lombaers",
+   "participantType": "person",
+   "stats": {
+    "RANK": 64,
+    "PTS": 1.5,
+    "ELO": 2350,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.peter-lombaers",
+    "name": {
+     "full": "Peter Lombaers"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "Paul Keres",
+    "performance": {
+     "rating": 2251,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 65,
    "participantId": "p.amir-zouaghi",
    "participantType": "person",
    "stats": {
-    "RANK": 56,
+    "RANK": 65,
     "PTS": 1.5,
     "ELO": 2346,
     "GP": 3
@@ -1522,41 +1949,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2334
+    "performance": {
+     "rating": 2334,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 57,
-   "participantId": "p.onno-elgersma",
-   "participantType": "person",
-   "stats": {
-    "RANK": 57,
-    "PTS": 1.5,
-    "ELO": 2340,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.onno-elgersma",
-    "name": {
-     "full": "Onno Elgersma"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2269
-   }
-  },
-  {
-   "rank": 58,
+   "rank": 66,
    "participantId": "p.warre-de-waele",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 66,
     "PTS": 1.5,
     "ELO": 2321,
     "GP": 4
@@ -1574,15 +1978,47 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2311
+    "performance": {
+     "rating": 2311,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 59,
+   "rank": 67,
+   "participantId": "p.tex-de-wit",
+   "participantType": "person",
+   "stats": {
+    "RANK": 67,
+    "PTS": 1.5,
+    "ELO": 2302,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.tex-de-wit",
+    "name": {
+     "full": "Tex De Wit"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "VAS",
+    "performance": {
+     "rating": 2275,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 68,
    "participantId": "p.tim-lammens",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 68,
     "PTS": 1.5,
     "ELO": 2282,
     "GP": 2
@@ -1600,49 +2036,26 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2510
+    "performance": {
+     "rating": 2510,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 60,
-   "participantId": "p.sascha-kurt",
+   "rank": 69,
+   "participantId": "p.benjamin-decrop",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 69,
     "PTS": 1.5,
-    "ELO": 2281,
-    "GP": 3
+    "ELO": 2270,
+    "GP": 2
    },
    "person": {
-    "id": "p.sascha-kurt",
+    "id": "p.benjamin-decrop",
     "name": {
-     "full": "Sascha Kurt"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2359
-   }
-  },
-  {
-   "rank": 61,
-   "participantId": "p.helmut-froeyman",
-   "participantType": "person",
-   "stats": {
-    "RANK": 61,
-    "PTS": 1.5,
-    "ELO": 2264,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.helmut-froeyman",
-    "name": {
-     "full": "Helmut Froeyman"
+     "full": "Benjamin Decrop"
     },
     "nationalities": [
      "BE"
@@ -1651,16 +2064,19 @@
     "title": "FM"
    },
    "extra": {
-    "team": "De Stukkenjagers",
-    "performance": 2457
+    "team": "HWP Sas van Gent",
+    "performance": {
+     "rating": 2488,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 62,
+   "rank": 70,
    "participantId": "p.ruud-van-meegen",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 70,
     "PTS": 1.5,
     "ELO": 2261,
     "GP": 4
@@ -1678,15 +2094,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2225
+    "performance": {
+     "rating": 2225,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 63,
+   "rank": 71,
    "participantId": "p.mees-van-batenburg",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 71,
     "PTS": 1.5,
     "ELO": 2246,
     "GP": 4
@@ -1703,15 +2122,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2212
+    "performance": {
+     "rating": 2212,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 64,
+   "rank": 72,
    "participantId": "p.nils-vantorre",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 72,
     "PTS": 1.5,
     "ELO": 2240,
     "GP": 3
@@ -1728,18 +2150,21 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2298
+    "performance": {
+     "rating": 2298,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 65,
+   "rank": 73,
    "participantId": "p.sam-baselmans",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 73,
     "PTS": 1.5,
     "ELO": 2239,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.sam-baselmans",
@@ -1753,18 +2178,21 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2472
+    "performance": {
+     "rating": 2336,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 66,
+   "rank": 74,
    "participantId": "p.oscar-zecha",
    "participantType": "person",
    "stats": {
-    "RANK": 66,
+    "RANK": 74,
     "PTS": 1.5,
     "ELO": 2229,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.oscar-zecha",
@@ -1778,40 +2206,18 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2165
+    "performance": {
+     "rating": 2123,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 67,
-   "participantId": "p.joppe-raats",
-   "participantType": "person",
-   "stats": {
-    "RANK": 67,
-    "PTS": 1.5,
-    "ELO": 2227,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.joppe-raats",
-    "name": {
-     "full": "Joppe Raats"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "De Stukkenjagers",
-    "performance": 2217
-   }
-  },
-  {
-   "rank": 68,
+   "rank": 75,
    "participantId": "p.rhys-arnold",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 75,
     "PTS": 1.5,
     "ELO": 2217,
     "GP": 4
@@ -1829,15 +2235,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2331
+    "performance": {
+     "rating": 2331,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 69,
+   "rank": 76,
    "participantId": "p.victor-hendriks",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 76,
     "PTS": 1.5,
     "ELO": 2165,
     "GP": 3
@@ -1854,41 +2263,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2292
+    "performance": {
+     "rating": 2292,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 70,
-   "participantId": "p.daniel-dardha",
-   "participantType": "person",
-   "stats": {
-    "RANK": 70,
-    "PTS": 1.0,
-    "ELO": 2608,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.daniel-dardha",
-    "name": {
-     "full": "Daniel Dardha"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2253
-   }
-  },
-  {
-   "rank": 71,
+   "rank": 77,
    "participantId": "p.jan-smeets",
    "participantType": "person",
    "stats": {
-    "RANK": 71,
+    "RANK": 77,
     "PTS": 1.0,
     "ELO": 2564,
     "GP": 2
@@ -1906,15 +2292,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2318
+    "performance": {
+     "rating": 2318,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 72,
+   "rank": 78,
    "participantId": "p.sergei-tiviakov",
    "participantType": "person",
    "stats": {
-    "RANK": 72,
+    "RANK": 78,
     "PTS": 1.0,
     "ELO": 2539,
     "GP": 1
@@ -1932,15 +2321,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 3408
+    "performance": {
+     "rating": 3408,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 73,
+   "rank": 79,
    "participantId": "p.hugo-ten-hertog",
    "participantType": "person",
    "stats": {
-    "RANK": 73,
+    "RANK": 79,
     "PTS": 1.0,
     "ELO": 2507,
     "GP": 4
@@ -1958,67 +2350,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2292
+    "performance": {
+     "rating": 2292,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 74,
-   "participantId": "p.konstantin-peyrer",
-   "participantType": "person",
-   "stats": {
-    "RANK": 74,
-    "PTS": 1.0,
-    "ELO": 2492,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.konstantin-peyrer",
-    "name": {
-     "full": "Konstantin Peyrer"
-    },
-    "nationalities": [
-     "AT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2375
-   }
-  },
-  {
-   "rank": 75,
-   "participantId": "p.arthur-de-winter",
-   "participantType": "person",
-   "stats": {
-    "RANK": 75,
-    "PTS": 1.0,
-    "ELO": 2458,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.arthur-de-winter",
-    "name": {
-     "full": "Arthur De Winter"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Kennemer Combinatie",
-    "performance": 2362
-   }
-  },
-  {
-   "rank": 76,
+   "rank": 80,
    "participantId": "p.nico-zwirs",
    "participantType": "person",
    "stats": {
-    "RANK": 76,
+    "RANK": 80,
     "PTS": 1.0,
     "ELO": 2442,
     "GP": 4
@@ -2036,15 +2379,18 @@
    },
    "extra": {
     "team": "Apeldoorn",
-    "performance": 2276
+    "performance": {
+     "rating": 2276,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 77,
+   "rank": 81,
    "participantId": "p.steven-geirnaert",
    "participantType": "person",
    "stats": {
-    "RANK": 77,
+    "RANK": 81,
     "PTS": 1.0,
     "ELO": 2416,
     "GP": 3
@@ -2062,15 +2408,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2244
+    "performance": {
+     "rating": 2244,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 79,
+   "rank": 83,
    "participantId": "p.alexander-suvorov",
    "participantType": "person",
    "stats": {
-    "RANK": 79,
+    "RANK": 83,
     "PTS": 1.0,
     "ELO": 2410,
     "GP": 2
@@ -2088,41 +2437,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2428
+    "performance": {
+     "rating": 2428,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 80,
-   "participantId": "p.thibaut-vandenbussche",
-   "participantType": "person",
-   "stats": {
-    "RANK": 80,
-    "PTS": 1.0,
-    "ELO": 2407,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.thibaut-vandenbussche",
-    "name": {
-     "full": "Thibaut Vandenbussche"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "Charlois Europoort",
-    "performance": 2369
-   }
-  },
-  {
-   "rank": 81,
+   "rank": 84,
    "participantId": "p.li-riemersma",
    "participantType": "person",
    "stats": {
-    "RANK": 81,
+    "RANK": 84,
     "PTS": 1.0,
     "ELO": 2404,
     "GP": 2
@@ -2140,15 +2466,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2319
+    "performance": {
+     "rating": 2319,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 82,
+   "rank": 85,
    "participantId": "p.jacob-dreelinck",
    "participantType": "person",
    "stats": {
-    "RANK": 82,
+    "RANK": 85,
     "PTS": 1.0,
     "ELO": 2375,
     "GP": 3
@@ -2166,41 +2495,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2287
+    "performance": {
+     "rating": 2287,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 83,
-   "participantId": "p.jelmer-jens",
-   "participantType": "person",
-   "stats": {
-    "RANK": 83,
-    "PTS": 1.0,
-    "ELO": 2370,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.jelmer-jens",
-    "name": {
-     "full": "Jelmer Jens"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "LSG",
-    "performance": 2272
-   }
-  },
-  {
-   "rank": 84,
+   "rank": 86,
    "participantId": "p.niels-ondersteijn",
    "participantType": "person",
    "stats": {
-    "RANK": 84,
+    "RANK": 86,
     "PTS": 1.0,
     "ELO": 2367,
     "GP": 3
@@ -2218,15 +2524,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2277
+    "performance": {
+     "rating": 2277,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 85,
+   "rank": 87,
    "participantId": "p.kobe-smeets",
    "participantType": "person",
    "stats": {
-    "RANK": 85,
+    "RANK": 87,
     "PTS": 1.0,
     "ELO": 2356,
     "GP": 4
@@ -2244,15 +2553,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2147
+    "performance": {
+     "rating": 2147,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 86,
+   "rank": 88,
    "participantId": "p.rudy-van-wessel",
    "participantType": "person",
    "stats": {
-    "RANK": 86,
+    "RANK": 88,
     "PTS": 1.0,
     "ELO": 2352,
     "GP": 4
@@ -2270,15 +2582,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2180
+    "performance": {
+     "rating": 2180,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 87,
+   "rank": 89,
    "participantId": "p.glen-de-schampheleire",
    "participantType": "person",
    "stats": {
-    "RANK": 87,
+    "RANK": 89,
     "PTS": 1.0,
     "ELO": 2345,
     "GP": 2
@@ -2296,15 +2611,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2433
+    "performance": {
+     "rating": 2433,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 88,
+   "rank": 90,
    "participantId": "p.lars-ootes",
    "participantType": "person",
    "stats": {
-    "RANK": 88,
+    "RANK": 90,
     "PTS": 1.0,
     "ELO": 2344,
     "GP": 3
@@ -2322,15 +2640,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2122
+    "performance": {
+     "rating": 2122,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 89,
+   "rank": 91,
    "participantId": "p.dharma-tjiam",
    "participantType": "person",
    "stats": {
-    "RANK": 89,
+    "RANK": 91,
     "PTS": 1.0,
     "ELO": 2343,
     "GP": 4
@@ -2348,15 +2669,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2176
+    "performance": {
+     "rating": 2176,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 90,
+   "rank": 92,
    "participantId": "p.zsoka-gaal.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 90,
+    "RANK": 92,
     "PTS": 1.0,
     "ELO": 2341,
     "GP": 1
@@ -2375,41 +2699,18 @@
    },
    "extra": {
     "team": "Kennemer Combinatie",
-    "performance": 3364
+    "performance": {
+     "rating": 3364,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 91,
-   "participantId": "p.thomas-willemze",
-   "participantType": "person",
-   "stats": {
-    "RANK": 91,
-    "PTS": 1.0,
-    "ELO": 2328,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.thomas-willemze",
-    "name": {
-     "full": "Thomas Willemze"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "team": "LSG",
-    "performance": 2263
-   }
-  },
-  {
-   "rank": 92,
+   "rank": 93,
    "participantId": "p.anton-sinev",
    "participantType": "person",
    "stats": {
-    "RANK": 92,
+    "RANK": 93,
     "PTS": 1.0,
     "ELO": 2304,
     "GP": 3
@@ -2426,23 +2727,26 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2289
+    "performance": {
+     "rating": 2289,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 93,
-   "participantId": "p.tex-de-wit",
+   "rank": 94,
+   "participantId": "p.sjoerd-van-roon",
    "participantType": "person",
    "stats": {
-    "RANK": 93,
+    "RANK": 94,
     "PTS": 1.0,
-    "ELO": 2302,
-    "GP": 3
+    "ELO": 2303,
+    "GP": 4
    },
    "person": {
-    "id": "p.tex-de-wit",
+    "id": "p.sjoerd-van-roon",
     "name": {
-     "full": "Tex De Wit"
+     "full": "Sjoerd Van Roon"
     },
     "nationalities": [
      "NL"
@@ -2451,19 +2755,22 @@
     "title": "FM"
    },
    "extra": {
-    "team": "VAS",
-    "performance": 2253
+    "team": "De Stukkenjagers",
+    "performance": {
+     "rating": 2139,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 94,
+   "rank": 95,
    "participantId": "p.wouter-terlouw",
    "participantType": "person",
    "stats": {
-    "RANK": 94,
+    "RANK": 95,
     "PTS": 1.0,
     "ELO": 2299,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.wouter-terlouw",
@@ -2478,15 +2785,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2218
+    "performance": {
+     "rating": 2203,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 95,
+   "rank": 96,
    "participantId": "p.william-boudry",
    "participantType": "person",
    "stats": {
-    "RANK": 95,
+    "RANK": 96,
     "PTS": 1.0,
     "ELO": 2282,
     "GP": 2
@@ -2504,15 +2814,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2292
+    "performance": {
+     "rating": 2292,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 96,
+   "rank": 97,
    "participantId": "p.enrico-follesa",
    "participantType": "person",
    "stats": {
-    "RANK": 96,
+    "RANK": 97,
     "PTS": 1.0,
     "ELO": 2276,
     "GP": 3
@@ -2529,67 +2842,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2273
-   }
-  },
-  {
-   "rank": 97,
-   "participantId": "p.nick-bijlsma",
-   "participantType": "person",
-   "stats": {
-    "RANK": 97,
-    "PTS": 1.0,
-    "ELO": 2274,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.nick-bijlsma",
-    "name": {
-     "full": "Nick Bijlsma"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "De Stukkenjagers",
-    "performance": 2223
+    "performance": {
+     "rating": 2273,
+     "isUncertain": true
+    }
    }
   },
   {
    "rank": 98,
-   "participantId": "p.benjamin-decrop",
-   "participantType": "person",
-   "stats": {
-    "RANK": 98,
-    "PTS": 1.0,
-    "ELO": 2270,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.benjamin-decrop",
-    "name": {
-     "full": "Benjamin Decrop"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "HWP Sas van Gent",
-    "performance": 3103
-   }
-  },
-  {
-   "rank": 99,
    "participantId": "p.adriaan-dreelinck",
    "participantType": "person",
    "stats": {
-    "RANK": 99,
+    "RANK": 98,
     "PTS": 1.0,
     "ELO": 2236,
     "GP": 2
@@ -2606,15 +2870,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2326
+    "performance": {
+     "rating": 2326,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 100,
+   "rank": 99,
    "participantId": "p.rafael-goudriaan",
    "participantType": "person",
    "stats": {
-    "RANK": 100,
+    "RANK": 99,
     "PTS": 1.0,
     "ELO": 2223,
     "GP": 2
@@ -2631,18 +2898,21 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2341
+    "performance": {
+     "rating": 2341,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 101,
+   "rank": 100,
    "participantId": "p.roger-labruyere",
    "participantType": "person",
    "stats": {
-    "RANK": 101,
+    "RANK": 100,
     "PTS": 1.0,
     "ELO": 2220,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.roger-labruyere",
@@ -2657,15 +2927,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2240
+    "performance": {
+     "rating": 2197,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 102,
+   "rank": 101,
    "participantId": "p.take-snijders",
    "participantType": "person",
    "stats": {
-    "RANK": 102,
+    "RANK": 101,
     "PTS": 1.0,
     "ELO": 2158,
     "GP": 2
@@ -2682,15 +2955,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2325
+    "performance": {
+     "rating": 2325,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 103,
+   "rank": 102,
    "participantId": "p.lode-de-jong",
    "participantType": "person",
    "stats": {
-    "RANK": 103,
+    "RANK": 102,
     "PTS": 1.0,
     "ELO": 2095,
     "GP": 2
@@ -2708,15 +2984,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2339
+    "performance": {
+     "rating": 2339,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 104,
+   "rank": 103,
    "participantId": "p.jan-werle",
    "participantType": "person",
    "stats": {
-    "RANK": 104,
+    "RANK": 103,
     "PTS": 0.5,
     "ELO": 2540,
     "GP": 1
@@ -2734,15 +3013,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2561
+    "performance": {
+     "rating": 2561,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 105,
+   "rank": 104,
    "participantId": "p.vyacheslav-ikonnikov",
    "participantType": "person",
    "stats": {
-    "RANK": 105,
+    "RANK": 104,
     "PTS": 0.5,
     "ELO": 2460,
     "GP": 2
@@ -2760,15 +3042,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2128
+    "performance": {
+     "rating": 2128,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 106,
+   "rank": 105,
    "participantId": "p.novak-pezelj",
    "participantType": "person",
    "stats": {
-    "RANK": 106,
+    "RANK": 105,
     "PTS": 0.5,
     "ELO": 2437,
     "GP": 1
@@ -2786,15 +3071,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2355
+    "performance": {
+     "rating": 2355,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 107,
+   "rank": 106,
    "participantId": "p.jan-willem-de-jong",
    "participantType": "person",
    "stats": {
-    "RANK": 107,
+    "RANK": 106,
     "PTS": 0.5,
     "ELO": 2408,
     "GP": 2
@@ -2812,15 +3100,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 2199
+    "performance": {
+     "rating": 2199,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 108,
+   "rank": 107,
    "participantId": "p.jan-breukelman",
    "participantType": "person",
    "stats": {
-    "RANK": 108,
+    "RANK": 107,
     "PTS": 0.5,
     "ELO": 2403,
     "GP": 2
@@ -2838,15 +3129,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2124
+    "performance": {
+     "rating": 2124,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 109,
+   "rank": 108,
    "participantId": "p.natan-pirard",
    "participantType": "person",
    "stats": {
-    "RANK": 109,
+    "RANK": 108,
     "PTS": 0.5,
     "ELO": 2356,
     "GP": 1
@@ -2864,41 +3158,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2504
+    "performance": {
+     "rating": 2504,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 110,
-   "participantId": "p.peter-lombaers",
-   "participantType": "person",
-   "stats": {
-    "RANK": 110,
-    "PTS": 0.5,
-    "ELO": 2350,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.peter-lombaers",
-    "name": {
-     "full": "Peter Lombaers"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "Paul Keres",
-    "performance": 2077
-   }
-  },
-  {
-   "rank": 111,
+   "rank": 109,
    "participantId": "p.nathan-de-strycker",
    "participantType": "person",
    "stats": {
-    "RANK": 111,
+    "RANK": 109,
     "PTS": 0.5,
     "ELO": 2338,
     "GP": 1
@@ -2916,15 +3187,18 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2100
+    "performance": {
+     "rating": 2100,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 112,
+   "rank": 110,
    "participantId": "p.ramon-koster",
    "participantType": "person",
    "stats": {
-    "RANK": 112,
+    "RANK": 110,
     "PTS": 0.5,
     "ELO": 2302,
     "GP": 3
@@ -2942,15 +3216,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2053
+    "performance": {
+     "rating": 2053,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 113,
+   "rank": 111,
    "participantId": "p.michiel-bosman",
    "participantType": "person",
    "stats": {
-    "RANK": 113,
+    "RANK": 111,
     "PTS": 0.5,
     "ELO": 2285,
     "GP": 4
@@ -2968,15 +3245,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 1984
+    "performance": {
+     "rating": 1984,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 114,
+   "rank": 112,
    "participantId": "p.joost-wempe",
    "participantType": "person",
    "stats": {
-    "RANK": 114,
+    "RANK": 112,
     "PTS": 0.5,
     "ELO": 2283,
     "GP": 1
@@ -2994,15 +3274,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 2131
+    "performance": {
+     "rating": 2131,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 115,
+   "rank": 113,
    "participantId": "p.tom-piceu",
    "participantType": "person",
    "stats": {
-    "RANK": 115,
+    "RANK": 113,
     "PTS": 0.5,
     "ELO": 2280,
     "GP": 1
@@ -3020,15 +3303,18 @@
    },
    "extra": {
     "team": "HWP Sas van Gent",
-    "performance": 2365
+    "performance": {
+     "rating": 2365,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 116,
+   "rank": 114,
    "participantId": "p.joris-kokje",
    "participantType": "person",
    "stats": {
-    "RANK": 116,
+    "RANK": 114,
     "PTS": 0.5,
     "ELO": 2270,
     "GP": 2
@@ -3046,15 +3332,18 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2084
+    "performance": {
+     "rating": 2084,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 117,
+   "rank": 115,
    "participantId": "p.kambiz-sekandar",
    "participantType": "person",
    "stats": {
-    "RANK": 117,
+    "RANK": 115,
     "PTS": 0.5,
     "ELO": 2251,
     "GP": 1
@@ -3071,15 +3360,46 @@
    },
    "extra": {
     "team": "Paul Keres",
-    "performance": 2334
+    "performance": {
+     "rating": 2334,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 118,
+   "rank": 116,
+   "participantId": "p.joppe-raats",
+   "participantType": "person",
+   "stats": {
+    "RANK": 116,
+    "PTS": 0.5,
+    "ELO": 2227,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.joppe-raats",
+    "name": {
+     "full": "Joppe Raats"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "De Stukkenjagers",
+    "performance": {
+     "rating": 1982,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 117,
    "participantId": "p.luisa-bashylina",
    "participantType": "person",
    "stats": {
-    "RANK": 118,
+    "RANK": 117,
     "PTS": 0.5,
     "ELO": 2181,
     "GP": 3
@@ -3097,15 +3417,18 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 2040
+    "performance": {
+     "rating": 2040,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 119,
+   "rank": 118,
    "participantId": "p.xiheng-zhang",
    "participantType": "person",
    "stats": {
-    "RANK": 119,
+    "RANK": 118,
     "PTS": 0.5,
     "ELO": 2101,
     "GP": 2
@@ -3122,15 +3445,18 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 2079
+    "performance": {
+     "rating": 2079,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 120,
+   "rank": 119,
    "participantId": "p.raghav-pathak",
    "participantType": "person",
    "stats": {
-    "RANK": 120,
+    "RANK": 119,
     "PTS": 0.5,
     "ELO": 2100,
     "GP": 2
@@ -3147,15 +3473,18 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2144
+    "performance": {
+     "rating": 2144,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 121,
+   "rank": 120,
    "participantId": "p.niels-van-dam",
    "participantType": "person",
    "stats": {
-    "RANK": 121,
+    "RANK": 120,
     "PTS": 0.5,
     "ELO": 2081,
     "GP": 2
@@ -3172,18 +3501,21 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 2176
+    "performance": {
+     "rating": 2176,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 122,
+   "rank": 121,
    "participantId": "p.stefan-tabak",
    "participantType": "person",
    "stats": {
-    "RANK": 122,
+    "RANK": 121,
     "PTS": 0.5,
     "ELO": 2067,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.stefan-tabak",
@@ -3198,15 +3530,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 2327
+    "performance": {
+     "rating": 2131,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 123,
+   "rank": 122,
    "participantId": "p.igor-glek",
    "participantType": "person",
    "stats": {
-    "RANK": 123,
+    "RANK": 122,
     "PTS": 0.0,
     "ELO": 2424,
     "GP": 1
@@ -3224,15 +3559,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 1795
+    "performance": {
+     "rating": 1795,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 124,
+   "rank": 123,
    "participantId": "p.marc-erwich",
    "participantType": "person",
    "stats": {
-    "RANK": 124,
+    "RANK": 123,
     "PTS": 0.0,
     "ELO": 2361,
     "GP": 1
@@ -3250,15 +3588,18 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 1511
+    "performance": {
+     "rating": 1511,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 125,
+   "rank": 124,
    "participantId": "p.martin-roobol",
    "participantType": "person",
    "stats": {
-    "RANK": 125,
+    "RANK": 124,
     "PTS": 0.0,
     "ELO": 2303,
     "GP": 1
@@ -3276,15 +3617,18 @@
    },
    "extra": {
     "team": "LSG",
-    "performance": 1470
+    "performance": {
+     "rating": 1470,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 126,
+   "rank": 125,
    "participantId": "p.maurice-schippers",
    "participantType": "person",
    "stats": {
-    "RANK": 126,
+    "RANK": 125,
     "PTS": 0.0,
     "ELO": 2296,
     "GP": 1
@@ -3302,15 +3646,18 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 1753
+    "performance": {
+     "rating": 1753,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 127,
+   "rank": 126,
    "participantId": "p.hilke-van-den-berg",
    "participantType": "person",
    "stats": {
-    "RANK": 127,
+    "RANK": 126,
     "PTS": 0.0,
     "ELO": 2280,
     "GP": 2
@@ -3327,7 +3674,39 @@
    },
    "extra": {
     "team": "VAS",
-    "performance": 1513
+    "performance": {
+     "rating": 1513,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 127,
+   "participantId": "p.nick-bijlsma",
+   "participantType": "person",
+   "stats": {
+    "RANK": 127,
+    "PTS": 0.0,
+    "ELO": 2274,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.nick-bijlsma",
+    "name": {
+     "full": "Nick Bijlsma"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "De Stukkenjagers",
+    "performance": {
+     "rating": 1616,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -3353,7 +3732,10 @@
    },
    "extra": {
     "team": "Kennemer Combinatie",
-    "performance": 1589
+    "performance": {
+     "rating": 1589,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -3379,7 +3761,10 @@
    },
    "extra": {
     "team": "Zuid Limburg",
-    "performance": 1718
+    "performance": {
+     "rating": 1718,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -3405,7 +3790,10 @@
    },
    "extra": {
     "team": "Groninger Combinatie",
-    "performance": 1538
+    "performance": {
+     "rating": 1538,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -3416,7 +3804,7 @@
     "RANK": 131,
     "PTS": 0.0,
     "ELO": 2228,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.remco-sprangers",
@@ -3431,7 +3819,10 @@
    },
    "extra": {
     "team": "De Stukkenjagers",
-    "performance": 1714
+    "performance": {
+     "rating": 1628,
+     "isUncertain": true
+    }
    }
   },
   {
@@ -3456,7 +3847,10 @@
    },
    "extra": {
     "team": "Charlois Europoort",
-    "performance": 1592
+    "performance": {
+     "rating": 1592,
+     "isUncertain": true
+    }
    }
   }
  ]
