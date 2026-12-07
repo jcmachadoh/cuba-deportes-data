@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:UBCejtKQ",
- "updatedAt": "2026-12-07T15:42:46Z",
+ "updatedAt": "2026-12-07T22:19:33Z",
  "sources": [
   "lichess"
  ],
@@ -56,7 +56,7 @@
    {
     "name": "Semifinale Round 1",
     "startsAt": 1796652000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Semifinale Round 2",
@@ -92,9 +92,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 5.0,
+    "PTS": 5.5,
     "ELO": 2556,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.luca-jr-moroni",
@@ -109,17 +109,45 @@
    },
    "extra": {
     "performance": {
-     "rating": 2434,
+     "rating": 2435,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.michele-godena",
+   "participantId": "p.lorenzo-lodici",
    "participantType": "person",
    "stats": {
     "RANK": 2,
+    "PTS": 5.0,
+    "ELO": 2549,
+    "GP": 7
+   },
+   "person": {
+    "id": "p.lorenzo-lodici",
+    "name": {
+     "full": "Lorenzo Lodici"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2430,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.michele-godena",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
     "PTS": 5.0,
     "ELO": 2435,
     "GP": 10
@@ -143,42 +171,14 @@
    }
   },
   {
-   "rank": 3,
-   "participantId": "p.lorenzo-lodici",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 4.5,
-    "ELO": 2549,
-    "GP": 6
-   },
-   "person": {
-    "id": "p.lorenzo-lodici",
-    "name": {
-     "full": "Lorenzo Lodici"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2422,
-     "isUncertain": false
-    }
-   }
-  },
-  {
    "rank": 4,
    "participantId": "p.edoardo-di-benedetto",
    "participantType": "person",
    "stats": {
     "RANK": 4,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2482,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.edoardo-di-benedetto",
@@ -193,7 +193,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2548,
+     "rating": 2543,
      "isUncertain": false
     }
    }
@@ -204,9 +204,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2459,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.alberto-barp",
@@ -221,7 +221,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2661,
+     "rating": 2635,
      "isUncertain": false
     }
    }
