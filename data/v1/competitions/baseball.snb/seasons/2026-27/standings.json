@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.snb:2026-27",
- "updatedAt": "2026-11-30T00:11:52Z",
+ "updatedAt": "2026-12-08T05:00:16Z",
  "sources": [
   "beisbolcubano"
  ],
@@ -10,8 +10,8 @@
  "season": "2026-27",
  "groups": [
   {
-   "id": "zona-occidental",
-   "name": "Zona Occidental",
+   "id": "general",
+   "name": "General",
    "rows": [
     {
      "participantId": "baseball.pinar-del-rio",
@@ -29,9 +29,25 @@
      }
     },
     {
-     "participantId": "baseball.industriales",
+     "participantId": "baseball.las-tunas",
      "participantType": "team",
      "rank": 2,
+     "stats": {
+      "GP": 43,
+      "W": 31,
+      "L": 12,
+      "GB": 0.5,
+      "PCT": 0.721,
+      "L10": "9-1",
+      "STRK": "P-1",
+      "HOME": "15-6",
+      "AWAY": "16-6"
+     }
+    },
+    {
+     "participantId": "baseball.industriales",
+     "participantType": "team",
+     "rank": 3,
      "stats": {
       "GP": 42,
       "W": 26,
@@ -47,7 +63,7 @@
     {
      "participantId": "baseball.cienfuegos",
      "participantType": "team",
-     "rank": 3,
+     "rank": 4,
      "stats": {
       "GP": 44,
       "W": 25,
@@ -61,9 +77,25 @@
      }
     },
     {
+     "participantId": "baseball.granma",
+     "participantType": "team",
+     "rank": 5,
+     "stats": {
+      "GP": 44,
+      "W": 24,
+      "L": 20,
+      "GB": 8.0,
+      "PCT": 0.545,
+      "L10": "6-4",
+      "STRK": "G-1",
+      "HOME": "12-10",
+      "AWAY": "12-10"
+     }
+    },
+    {
      "participantId": "baseball.mayabeque",
      "participantType": "team",
-     "rank": 4,
+     "rank": 6,
      "stats": {
       "GP": 43,
       "W": 23,
@@ -79,7 +111,7 @@
     {
      "participantId": "baseball.matanzas",
      "participantType": "team",
-     "rank": 5,
+     "rank": 7,
      "stats": {
       "GP": 42,
       "W": 22,
@@ -93,9 +125,73 @@
      }
     },
     {
+     "participantId": "baseball.holguin",
+     "participantType": "team",
+     "rank": 7,
+     "stats": {
+      "GP": 42,
+      "W": 22,
+      "L": 20,
+      "GB": 9.0,
+      "PCT": 0.524,
+      "L10": "1-9",
+      "STRK": "P-2",
+      "HOME": "12-10",
+      "AWAY": "10-10"
+     }
+    },
+    {
+     "participantId": "baseball.ciego-de-avila",
+     "participantType": "team",
+     "rank": 9,
+     "stats": {
+      "GP": 44,
+      "W": 23,
+      "L": 21,
+      "GB": 9.0,
+      "PCT": 0.523,
+      "L10": "7-3",
+      "STRK": "G-3",
+      "HOME": "11-11",
+      "AWAY": "12-10"
+     }
+    },
+    {
+     "participantId": "baseball.sancti-spiritus",
+     "participantType": "team",
+     "rank": 10,
+     "stats": {
+      "GP": 44,
+      "W": 22,
+      "L": 22,
+      "GB": 10.0,
+      "PCT": 0.5,
+      "L10": "7-3",
+      "STRK": "G-3",
+      "HOME": "11-11",
+      "AWAY": "11-11"
+     }
+    },
+    {
+     "participantId": "baseball.santiago-de-cuba",
+     "participantType": "team",
+     "rank": 11,
+     "stats": {
+      "GP": 43,
+      "W": 21,
+      "L": 22,
+      "GB": 10.5,
+      "PCT": 0.488,
+      "L10": "3-7",
+      "STRK": "P-3",
+      "HOME": "9-12",
+      "AWAY": "12-10"
+     }
+    },
+    {
      "participantId": "baseball.villa-clara",
      "participantType": "team",
-     "rank": 6,
+     "rank": 11,
      "stats": {
       "GP": 41,
       "W": 20,
@@ -109,9 +205,25 @@
      }
     },
     {
+     "participantId": "baseball.camaguey",
+     "participantType": "team",
+     "rank": 13,
+     "stats": {
+      "GP": 43,
+      "W": 18,
+      "L": 25,
+      "GB": 13.5,
+      "PCT": 0.419,
+      "L10": "4-6",
+      "STRK": "G-2",
+      "HOME": "10-11",
+      "AWAY": "8-14"
+     }
+    },
+    {
      "participantId": "baseball.artemisa",
      "participantType": "team",
-     "rank": 7,
+     "rank": 14,
      "stats": {
       "GP": 44,
       "W": 15,
@@ -125,9 +237,25 @@
      }
     },
     {
+     "participantId": "baseball.guantanamo",
+     "participantType": "team",
+     "rank": 15,
+     "stats": {
+      "GP": 43,
+      "W": 12,
+      "L": 31,
+      "GB": 19.5,
+      "PCT": 0.279,
+      "L10": "3-7",
+      "STRK": "P-3",
+      "HOME": "10-12",
+      "AWAY": "2-19"
+     }
+    },
+    {
      "participantId": "baseball.isla-de-la-juventud",
      "participantType": "team",
-     "rank": 8,
+     "rank": 16,
      "stats": {
       "GP": 42,
       "W": 8,
@@ -138,139 +266,6 @@
       "STRK": "P-2",
       "HOME": "4-17",
       "AWAY": "4-17"
-     }
-    }
-   ]
-  },
-  {
-   "id": "zona-oriental",
-   "name": "Zona Oriental",
-   "rows": [
-    {
-     "participantId": "baseball.las-tunas",
-     "participantType": "team",
-     "rank": 1,
-     "stats": {
-      "GP": 43,
-      "W": 31,
-      "L": 12,
-      "PCT": 0.721,
-      "L10": "9-1",
-      "STRK": "P-1",
-      "HOME": "15-6",
-      "AWAY": "16-6"
-     }
-    },
-    {
-     "participantId": "baseball.granma",
-     "participantType": "team",
-     "rank": 2,
-     "stats": {
-      "GP": 44,
-      "W": 24,
-      "L": 20,
-      "GB": 7.5,
-      "PCT": 0.545,
-      "L10": "6-4",
-      "STRK": "G-1",
-      "HOME": "12-10",
-      "AWAY": "12-10"
-     }
-    },
-    {
-     "participantId": "baseball.holguin",
-     "participantType": "team",
-     "rank": 3,
-     "stats": {
-      "GP": 42,
-      "W": 22,
-      "L": 20,
-      "GB": 8.5,
-      "PCT": 0.524,
-      "L10": "1-9",
-      "STRK": "P-2",
-      "HOME": "12-10",
-      "AWAY": "10-10"
-     }
-    },
-    {
-     "participantId": "baseball.ciego-de-avila",
-     "participantType": "team",
-     "rank": 4,
-     "stats": {
-      "GP": 44,
-      "W": 23,
-      "L": 21,
-      "GB": 8.5,
-      "PCT": 0.523,
-      "L10": "7-3",
-      "STRK": "G-3",
-      "HOME": "11-11",
-      "AWAY": "12-10"
-     }
-    },
-    {
-     "participantId": "baseball.sancti-spiritus",
-     "participantType": "team",
-     "rank": 5,
-     "stats": {
-      "GP": 44,
-      "W": 22,
-      "L": 22,
-      "GB": 9.5,
-      "PCT": 0.5,
-      "L10": "7-3",
-      "STRK": "G-3",
-      "HOME": "11-11",
-      "AWAY": "11-11"
-     }
-    },
-    {
-     "participantId": "baseball.santiago-de-cuba",
-     "participantType": "team",
-     "rank": 6,
-     "stats": {
-      "GP": 43,
-      "W": 21,
-      "L": 22,
-      "GB": 10.0,
-      "PCT": 0.488,
-      "L10": "3-7",
-      "STRK": "P-3",
-      "HOME": "9-12",
-      "AWAY": "12-10"
-     }
-    },
-    {
-     "participantId": "baseball.camaguey",
-     "participantType": "team",
-     "rank": 7,
-     "stats": {
-      "GP": 43,
-      "W": 18,
-      "L": 25,
-      "GB": 13.0,
-      "PCT": 0.419,
-      "L10": "4-6",
-      "STRK": "G-2",
-      "HOME": "10-11",
-      "AWAY": "8-14"
-     }
-    },
-    {
-     "participantId": "baseball.guantanamo",
-     "participantType": "team",
-     "rank": 8,
-     "stats": {
-      "GP": 43,
-      "W": 12,
-      "L": 31,
-      "GB": 19.0,
-      "PCT": 0.279,
-      "L10": "3-7",
-      "STRK": "P-3",
-      "HOME": "10-12",
-      "AWAY": "2-19"
      }
     }
    ]
