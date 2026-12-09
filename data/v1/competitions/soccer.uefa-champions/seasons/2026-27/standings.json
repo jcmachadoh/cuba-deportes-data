@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.uefa-champions:2026-27",
- "updatedAt": "2026-12-08T20:54:29Z",
+ "updatedAt": "2026-12-09T04:47:30Z",
  "sources": [
   "espn"
  ],
@@ -14,9 +14,30 @@
    "name": "League Phase",
    "rows": [
     {
-     "participantId": "soccer.real-madrid",
+     "participantId": "soccer.barcelona",
      "participantType": "team",
      "rank": 1,
+     "stats": {
+      "GP": 6,
+      "W": 5,
+      "D": 0,
+      "L": 1,
+      "GF": 20,
+      "GA": 8,
+      "GD": 12,
+      "PTS": 15
+     },
+     "extra": {
+      "note": {
+       "text": "Qualifies for round of 16",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.real-madrid",
+     "participantType": "team",
+     "rank": 2,
      "stats": {
       "GP": 5,
       "W": 5,
@@ -37,16 +58,16 @@
     {
      "participantId": "soccer.paris-saint-germain",
      "participantType": "team",
-     "rank": 2,
+     "rank": 3,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 4,
-      "D": 1,
+      "D": 2,
       "L": 0,
-      "GF": 22,
-      "GA": 7,
+      "GF": 23,
+      "GA": 8,
       "GD": 15,
-      "PTS": 13
+      "PTS": 14
      },
      "extra": {
       "note": {
@@ -58,7 +79,7 @@
     {
      "participantId": "soccer.como",
      "participantType": "team",
-     "rank": 3,
+     "rank": 4,
      "stats": {
       "GP": 5,
       "W": 4,
@@ -67,27 +88,6 @@
       "GF": 20,
       "GA": 6,
       "GD": 14,
-      "PTS": 12
-     },
-     "extra": {
-      "note": {
-       "text": "Qualifies for round of 16",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.barcelona",
-     "participantType": "team",
-     "rank": 4,
-     "stats": {
-      "GP": 5,
-      "W": 4,
-      "D": 0,
-      "L": 1,
-      "GF": 18,
-      "GA": 7,
-      "GD": 11,
       "PTS": 12
      },
      "extra": {
@@ -161,18 +161,18 @@
      }
     },
     {
-     "participantId": "soccer.manchester-city",
+     "participantId": "soccer.sporting-cp",
      "participantType": "team",
      "rank": 8,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 3,
-      "D": 1,
+      "D": 2,
       "L": 1,
-      "GF": 14,
-      "GA": 9,
-      "GD": 5,
-      "PTS": 10
+      "GF": 10,
+      "GA": 6,
+      "GD": 4,
+      "PTS": 11
      },
      "extra": {
       "note": {
@@ -182,16 +182,37 @@
      }
     },
     {
-     "participantId": "soccer.sporting-cp",
+     "participantId": "soccer.aston-villa",
      "participantType": "team",
      "rank": 9,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 3,
       "D": 1,
-      "L": 1,
-      "GF": 10,
-      "GA": 6,
+      "L": 2,
+      "GF": 13,
+      "GA": 8,
+      "GD": 5,
+      "PTS": 10
+     },
+     "extra": {
+      "note": {
+       "text": "Knockout phase playoffs - seeded",
+       "color": "#B5E7CE"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.manchester-city",
+     "participantType": "team",
+     "rank": 10,
+     "stats": {
+      "GP": 6,
+      "W": 3,
+      "D": 1,
+      "L": 2,
+      "GF": 15,
+      "GA": 11,
       "GD": 4,
       "PTS": 10
      },
@@ -205,7 +226,7 @@
     {
      "participantId": "soccer.borussia-dortmund",
      "participantType": "team",
-     "rank": 10,
+     "rank": 11,
      "stats": {
       "GP": 5,
       "W": 3,
@@ -224,18 +245,18 @@
      }
     },
     {
-     "participantId": "soccer.aston-villa",
+     "participantId": "soccer.galatasaray",
      "participantType": "team",
-     "rank": 11,
+     "rank": 12,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 3,
-      "D": 0,
+      "D": 1,
       "L": 2,
       "GF": 12,
-      "GA": 7,
-      "GD": 5,
-      "PTS": 9
+      "GA": 12,
+      "GD": 0,
+      "PTS": 10
      },
      "extra": {
       "note": {
@@ -247,7 +268,7 @@
     {
      "participantId": "soccer.internazionale",
      "participantType": "team",
-     "rank": 12,
+     "rank": 13,
      "stats": {
       "GP": 5,
       "W": 3,
@@ -268,35 +289,14 @@
     {
      "participantId": "soccer.club-brugge",
      "participantType": "team",
-     "rank": 13,
-     "stats": {
-      "GP": 5,
-      "W": 3,
-      "D": 0,
-      "L": 2,
-      "GF": 11,
-      "GA": 10,
-      "GD": 1,
-      "PTS": 9
-     },
-     "extra": {
-      "note": {
-       "text": "Knockout phase playoffs - seeded",
-       "color": "#B5E7CE"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.galatasaray",
-     "participantType": "team",
      "rank": 14,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 3,
       "D": 0,
-      "L": 2,
-      "GF": 9,
-      "GA": 9,
+      "L": 3,
+      "GF": 12,
+      "GA": 12,
       "GD": 0,
       "PTS": 9
      },
@@ -333,13 +333,13 @@
      "participantType": "team",
      "rank": 16,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 2,
       "D": 2,
-      "L": 1,
-      "GF": 13,
-      "GA": 7,
-      "GD": 6,
+      "L": 2,
+      "GF": 16,
+      "GA": 12,
+      "GD": 4,
       "PTS": 8
      },
      "extra": {
@@ -350,9 +350,30 @@
      }
     },
     {
-     "participantId": "soccer.fenerbahce",
+     "participantId": "soccer.manchester-united",
      "participantType": "team",
      "rank": 17,
+     "stats": {
+      "GP": 6,
+      "W": 2,
+      "D": 2,
+      "L": 2,
+      "GF": 11,
+      "GA": 11,
+      "GD": 0,
+      "PTS": 8
+     },
+     "extra": {
+      "note": {
+       "text": "Knockout phase playoffs - unseeded",
+       "color": "#B2BFD0"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.fenerbahce",
+     "participantType": "team",
+     "rank": 18,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -373,7 +394,7 @@
     {
      "participantId": "soccer.vfb-stuttgart",
      "participantType": "team",
-     "rank": 18,
+     "rank": 19,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -394,7 +415,7 @@
     {
      "participantId": "soccer.atletico-madrid",
      "participantType": "team",
-     "rank": 19,
+     "rank": 20,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -403,27 +424,6 @@
       "GF": 6,
       "GA": 5,
       "GD": 1,
-      "PTS": 7
-     },
-     "extra": {
-      "note": {
-       "text": "Knockout phase playoffs - unseeded",
-       "color": "#B2BFD0"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.manchester-united",
-     "participantType": "team",
-     "rank": 20,
-     "stats": {
-      "GP": 5,
-      "W": 2,
-      "D": 1,
-      "L": 2,
-      "GF": 10,
-      "GA": 10,
-      "GD": 0,
       "PTS": 7
      },
      "extra": {
@@ -455,9 +455,51 @@
      }
     },
     {
-     "participantId": "soccer.bodo-glimt",
+     "participantId": "soccer.napoli",
      "participantType": "team",
      "rank": 22,
+     "stats": {
+      "GP": 6,
+      "W": 2,
+      "D": 1,
+      "L": 3,
+      "GF": 10,
+      "GA": 14,
+      "GD": -4,
+      "PTS": 7
+     },
+     "extra": {
+      "note": {
+       "text": "Knockout phase playoffs - unseeded",
+       "color": "#B2BFD0"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.rb-leipzig",
+     "participantType": "team",
+     "rank": 23,
+     "stats": {
+      "GP": 6,
+      "W": 2,
+      "D": 1,
+      "L": 3,
+      "GF": 9,
+      "GA": 13,
+      "GD": -4,
+      "PTS": 7
+     },
+     "extra": {
+      "note": {
+       "text": "Knockout phase playoffs - unseeded",
+       "color": "#B2BFD0"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.bodo-glimt",
+     "participantType": "team",
+     "rank": 24,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -476,9 +518,30 @@
      }
     },
     {
+     "participantId": "soccer.as-roma",
+     "participantType": "team",
+     "rank": 25,
+     "stats": {
+      "GP": 6,
+      "W": 1,
+      "D": 3,
+      "L": 2,
+      "GF": 12,
+      "GA": 10,
+      "GD": 2,
+      "PTS": 6
+     },
+     "extra": {
+      "note": {
+       "text": "Eliminated",
+       "color": "#FF7F84"
+      }
+     }
+    },
+    {
      "participantId": "soccer.lask-linz",
      "participantType": "team",
-     "rank": 23,
+     "rank": 26,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -491,15 +554,15 @@
      },
      "extra": {
       "note": {
-       "text": "Knockout phase playoffs - unseeded",
-       "color": "#B2BFD0"
+       "text": "Eliminated",
+       "color": "#FF7F84"
       }
      }
     },
     {
      "participantId": "soccer.fc-porto",
      "participantType": "team",
-     "rank": 24,
+     "rank": 27,
      "stats": {
       "GP": 5,
       "W": 2,
@@ -512,48 +575,6 @@
      },
      "extra": {
       "note": {
-       "text": "Knockout phase playoffs - unseeded",
-       "color": "#B2BFD0"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.rb-leipzig",
-     "participantType": "team",
-     "rank": 25,
-     "stats": {
-      "GP": 5,
-      "W": 2,
-      "D": 0,
-      "L": 3,
-      "GF": 8,
-      "GA": 12,
-      "GD": -4,
-      "PTS": 6
-     },
-     "extra": {
-      "note": {
-       "text": "Eliminated",
-       "color": "#FF7F84"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.as-roma",
-     "participantType": "team",
-     "rank": 26,
-     "stats": {
-      "GP": 5,
-      "W": 1,
-      "D": 2,
-      "L": 2,
-      "GF": 12,
-      "GA": 10,
-      "GD": 2,
-      "PTS": 5
-     },
-     "extra": {
-      "note": {
        "text": "Eliminated",
        "color": "#FF7F84"
       }
@@ -562,7 +583,7 @@
     {
      "participantId": "soccer.shakhtar-donetsk",
      "participantType": "team",
-     "rank": 27,
+     "rank": 28,
      "stats": {
       "GP": 5,
       "W": 1,
@@ -581,17 +602,17 @@
      }
     },
     {
-     "participantId": "soccer.napoli",
+     "participantId": "soccer.slavia-prague",
      "participantType": "team",
-     "rank": 28,
+     "rank": 29,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 1,
       "D": 1,
-      "L": 3,
-      "GF": 8,
+      "L": 4,
+      "GF": 10,
       "GA": 13,
-      "GD": -5,
+      "GD": -3,
       "PTS": 4
      },
      "extra": {
@@ -604,7 +625,7 @@
     {
      "participantId": "soccer.lille",
      "participantType": "team",
-     "rank": 29,
+     "rank": 30,
      "stats": {
       "GP": 5,
       "W": 1,
@@ -625,7 +646,7 @@
     {
      "participantId": "soccer.psv-eindhoven",
      "participantType": "team",
-     "rank": 30,
+     "rank": 31,
      "stats": {
       "GP": 5,
       "W": 1,
@@ -646,16 +667,16 @@
     {
      "participantId": "soccer.aek-athens",
      "participantType": "team",
-     "rank": 31,
+     "rank": 32,
      "stats": {
-      "GP": 5,
+      "GP": 6,
       "W": 1,
-      "D": 0,
+      "D": 1,
       "L": 4,
-      "GF": 5,
-      "GA": 12,
+      "GF": 8,
+      "GA": 15,
       "GD": -7,
-      "PTS": 3
+      "PTS": 4
      },
      "extra": {
       "note": {
@@ -667,7 +688,7 @@
     {
      "participantId": "soccer.feyenoord-rotterdam",
      "participantType": "team",
-     "rank": 32,
+     "rank": 33,
      "stats": {
       "GP": 6,
       "W": 1,
@@ -688,7 +709,7 @@
     {
      "participantId": "soccer.sabah-fk",
      "participantType": "team",
-     "rank": 33,
+     "rank": 34,
      "stats": {
       "GP": 6,
       "W": 1,
@@ -709,7 +730,7 @@
     {
      "participantId": "soccer.lens",
      "participantType": "team",
-     "rank": 34,
+     "rank": 35,
      "stats": {
       "GP": 5,
       "W": 1,
@@ -719,27 +740,6 @@
       "GA": 19,
       "GD": -14,
       "PTS": 3
-     },
-     "extra": {
-      "note": {
-       "text": "Eliminated",
-       "color": "#FF7F84"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.slavia-prague",
-     "participantType": "team",
-     "rank": 35,
-     "stats": {
-      "GP": 5,
-      "W": 0,
-      "D": 1,
-      "L": 4,
-      "GF": 5,
-      "GA": 10,
-      "GD": -5,
-      "PTS": 1
      },
      "extra": {
       "note": {
