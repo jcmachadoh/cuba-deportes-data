@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.esp-1:2026-27",
- "updatedAt": "2026-12-07T22:09:35Z",
+ "updatedAt": "2026-12-09T20:56:07Z",
  "sources": [
   "espn"
  ],
@@ -119,9 +119,30 @@
      }
     },
     {
-     "participantId": "soccer.real-sociedad",
+     "participantId": "soccer.athletic-club",
      "participantType": "team",
      "rank": 6,
+     "stats": {
+      "GP": 15,
+      "W": 6,
+      "D": 5,
+      "L": 4,
+      "GF": 25,
+      "GA": 16,
+      "GD": 9,
+      "PTS": 23
+     },
+     "extra": {
+      "note": {
+       "text": "Europa League",
+       "color": "#c6d1e0"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.real-sociedad",
+     "participantType": "team",
+     "rank": 7,
      "stats": {
       "GP": 16,
       "W": 7,
@@ -134,15 +155,15 @@
      },
      "extra": {
       "note": {
-       "text": "Europa League",
-       "color": "#c6d1e0"
+       "text": "Conference League qualifying",
+       "color": "#B2BFD0"
       }
      }
     },
     {
      "participantId": "soccer.villarreal",
      "participantType": "team",
-     "rank": 7,
+     "rank": 8,
      "stats": {
       "GP": 15,
       "W": 6,
@@ -152,27 +173,6 @@
       "GA": 20,
       "GD": 4,
       "PTS": 21
-     },
-     "extra": {
-      "note": {
-       "text": "Conference League qualifying",
-       "color": "#B2BFD0"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.athletic-club",
-     "participantType": "team",
-     "rank": 8,
-     "stats": {
-      "GP": 14,
-      "W": 5,
-      "D": 5,
-      "L": 4,
-      "GF": 20,
-      "GA": 16,
-      "GD": 4,
-      "PTS": 20
      }
     },
     {
@@ -246,13 +246,13 @@
      "participantType": "team",
      "rank": 13,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 5,
       "D": 3,
-      "L": 6,
+      "L": 7,
       "GF": 18,
-      "GA": 23,
-      "GD": -5,
+      "GA": 28,
+      "GD": -10,
       "PTS": 18
      }
     },

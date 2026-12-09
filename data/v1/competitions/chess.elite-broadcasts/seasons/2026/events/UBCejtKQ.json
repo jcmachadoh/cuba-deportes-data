@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:UBCejtKQ",
- "updatedAt": "2026-12-08T21:09:53Z",
+ "updatedAt": "2026-12-09T21:19:48Z",
  "sources": [
   "lichess"
  ],
@@ -65,12 +65,12 @@
    },
    {
     "name": "Semifinale Spareggi",
-    "startsAt": 1796824800000,
-    "finished": null
+    "startsAt": 1796828400000,
+    "finished": true
    },
    {
     "name": "Finale Round 1",
-    "startsAt": 1796911200000,
+    "startsAt": 1796891400000,
     "finished": null
    },
    {
@@ -92,9 +92,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 6.0,
+    "PTS": 9.0,
     "ELO": 2556,
-    "GP": 10
+    "GP": 14
    },
    "person": {
     "id": "p.luca-jr-moroni",
@@ -120,9 +120,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 5.5,
+    "PTS": 7.0,
     "ELO": 2549,
-    "GP": 8
+    "GP": 10
    },
    "person": {
     "id": "p.lorenzo-lodici",
@@ -144,10 +144,38 @@
   },
   {
    "rank": 3,
-   "participantId": "p.michele-godena",
+   "participantId": "p.alberto-barp",
    "participantType": "person",
    "stats": {
     "RANK": 3,
+    "PTS": 5.0,
+    "ELO": 2459,
+    "GP": 10
+   },
+   "person": {
+    "id": "p.alberto-barp",
+    "name": {
+     "full": "Alberto Barp"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2622,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.michele-godena",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
     "PTS": 5.0,
     "ELO": 2435,
     "GP": 10
@@ -171,14 +199,14 @@
    }
   },
   {
-   "rank": 4,
+   "rank": 5,
    "participantId": "p.edoardo-di-benedetto",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 4.0,
+    "RANK": 5,
+    "PTS": 4.5,
     "ELO": 2482,
-    "GP": 6
+    "GP": 8
    },
    "person": {
     "id": "p.edoardo-di-benedetto",
@@ -194,34 +222,6 @@
    "extra": {
     "performance": {
      "rating": 2545,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 5,
-   "participantId": "p.alberto-barp",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "PTS": 4.0,
-    "ELO": 2459,
-    "GP": 6
-   },
-   "person": {
-    "id": "p.alberto-barp",
-    "name": {
-     "full": "Alberto Barp"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2622,
      "isUncertain": false
     }
    }

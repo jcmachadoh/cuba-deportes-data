@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:nOhTH9Dl",
- "updatedAt": "2026-12-08T18:25:01Z",
+ "updatedAt": "2026-12-09T21:19:48Z",
  "sources": [
   "lichess"
  ],
@@ -26,12 +26,12 @@
    {
     "name": "Round 1",
     "startsAt": 1796821200000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 2",
     "startsAt": 1796826600000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 3",
@@ -80,5 +80,211 @@
    }
   ]
  },
- "standings": []
+ "standings": [
+  {
+   "rank": 1,
+   "participantId": "p.nazar-talgatov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 1,
+    "PTS": 1.0,
+    "ELO": 2357,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.nazar-talgatov",
+    "name": {
+     "full": "Nazar Talgatov"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2902,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.farid-tamer-waguih",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 1.0,
+    "ELO": 2331,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.farid-tamer-waguih",
+    "name": {
+     "full": "Farid Tamer Waguih"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2817,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.mina-wael-sabry",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 1.0,
+    "ELO": 2292,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.mina-wael-sabry",
+    "name": {
+     "full": "Mina Wael Sabry"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.mahmoud-abdin",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 1.0,
+    "ELO": 2172,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.mahmoud-abdin",
+    "name": {
+     "full": "Mahmoud Abdin"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2557,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.ezz-bassri",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 0.0,
+    "ELO": 2102,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.ezz-bassri",
+    "name": {
+     "full": "ezz bassri"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1557,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.mikhail-davydenya",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 0.0,
+    "ELO": 2017,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.mikhail-davydenya",
+    "name": {
+     "full": "Mikhail Davydenya"
+    },
+    "nationalities": [
+     "RU"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1531,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.seddiq-abutair",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "PTS": 0.0,
+    "ELO": 1829,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.seddiq-abutair",
+    "name": {
+     "full": "Seddiq Abutair"
+    },
+    "isCuban": false
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.ahmed-walid-ahmed",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 0.0,
+    "ELO": 1757,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.ahmed-walid-ahmed",
+    "name": {
+     "full": "Ahmed Walid Ahmed"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1372,
+     "isUncertain": true
+    }
+   }
+  }
+ ]
 }
