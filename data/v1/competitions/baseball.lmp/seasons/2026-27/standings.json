@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.lmp:2026-27",
- "updatedAt": "2026-12-11T05:51:15Z",
+ "updatedAt": "2026-12-11T23:26:51Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -14,31 +14,9 @@
    "name": "Liga Mexicana del Pacífico (LMP)",
    "rows": [
     {
-     "participantId": "baseball.aguilas-de-mexicali",
-     "participantType": "team",
-     "rank": 1,
-     "stats": {
-      "GP": 49,
-      "W": 30,
-      "L": 19,
-      "PCT": 0.612,
-      "GB": -6.0,
-      "STRK": "W2",
-      "L10": "7-3",
-      "HOME": "15-10",
-      "AWAY": "15-9",
-      "RS": 272,
-      "RA": 196,
-      "RD": 76
-     },
-     "extra": {
-      "leagueRank": "1"
-     }
-    },
-    {
      "participantId": "baseball.caneros-de-los-mochis",
      "participantType": "team",
-     "rank": 2,
+     "rank": 1,
      "stats": {
       "GP": 50,
       "W": 30,
@@ -52,6 +30,28 @@
       "RS": 279,
       "RA": 244,
       "RD": 35
+     },
+     "extra": {
+      "leagueRank": "1"
+     }
+    },
+    {
+     "participantId": "baseball.aguilas-de-mexicali",
+     "participantType": "team",
+     "rank": 2,
+     "stats": {
+      "GP": 50,
+      "W": 30,
+      "L": 20,
+      "PCT": 0.6,
+      "GB": -5.5,
+      "STRK": "L1",
+      "L10": "7-3",
+      "HOME": "15-10",
+      "AWAY": "15-10",
+      "RS": 277,
+      "RA": 202,
+      "RD": 75
      },
      "extra": {
       "leagueRank": "2"
@@ -167,9 +167,31 @@
      }
     },
     {
-     "participantId": "baseball.jaguares-de-nayarit",
+     "participantId": "baseball.venados-de-mazatlan",
      "participantType": "team",
      "rank": 8,
+     "stats": {
+      "GP": 46,
+      "W": 19,
+      "L": 27,
+      "PCT": 0.413,
+      "GB": 3.5,
+      "STRK": "W1",
+      "L10": "3-7",
+      "HOME": "9-18",
+      "AWAY": "10-9",
+      "RS": 193,
+      "RA": 281,
+      "RD": -88
+     },
+     "extra": {
+      "leagueRank": "8"
+     }
+    },
+    {
+     "participantId": "baseball.jaguares-de-nayarit",
+     "participantType": "team",
+     "rank": 9,
      "stats": {
       "GP": 49,
       "W": 20,
@@ -183,28 +205,6 @@
       "RS": 244,
       "RA": 316,
       "RD": -72
-     },
-     "extra": {
-      "leagueRank": "8"
-     }
-    },
-    {
-     "participantId": "baseball.venados-de-mazatlan",
-     "participantType": "team",
-     "rank": 9,
-     "stats": {
-      "GP": 45,
-      "W": 18,
-      "L": 27,
-      "PCT": 0.4,
-      "GB": 4.0,
-      "STRK": "L2",
-      "L10": "2-8",
-      "HOME": "8-18",
-      "AWAY": "10-9",
-      "RS": 187,
-      "RA": 276,
-      "RD": -89
      },
      "extra": {
       "leagueRank": "9"
