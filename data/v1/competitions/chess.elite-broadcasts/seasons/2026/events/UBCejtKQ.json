@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:UBCejtKQ",
- "updatedAt": "2026-12-11T23:51:15Z",
+ "updatedAt": "2026-12-12T15:11:13Z",
  "sources": [
   "lichess"
  ],
@@ -81,7 +81,7 @@
    {
     "name": "Finale Spareggi",
     "startsAt": 1797066000000,
-    "finished": null
+    "finished": true
    }
   ]
  },
@@ -92,9 +92,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 10.0,
+    "PTS": 10.5,
     "ELO": 2556,
-    "GP": 16
+    "GP": 18
    },
    "person": {
     "id": "p.luca-jr-moroni",
@@ -120,9 +120,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 8.0,
+    "PTS": 9.5,
     "ELO": 2549,
-    "GP": 12
+    "GP": 14
    },
    "person": {
     "id": "p.lorenzo-lodici",
@@ -144,41 +144,13 @@
   },
   {
    "rank": 3,
-   "participantId": "p.alberto-barp",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 6.0,
-    "ELO": 2459,
-    "GP": 12
-   },
-   "person": {
-    "id": "p.alberto-barp",
-    "name": {
-     "full": "Alberto Barp"
-    },
-    "nationalities": [
-     "IT"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2588,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.edoardo-di-benedetto",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 5.5,
+    "RANK": 3,
+    "PTS": 7.0,
     "ELO": 2482,
-    "GP": 10
+    "GP": 12
    },
    "person": {
     "id": "p.edoardo-di-benedetto",
@@ -194,6 +166,34 @@
    "extra": {
     "performance": {
      "rating": 2524,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.alberto-barp",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 6.5,
+    "ELO": 2459,
+    "GP": 14
+   },
+   "person": {
+    "id": "p.alberto-barp",
+    "name": {
+     "full": "Alberto Barp"
+    },
+    "nationalities": [
+     "IT"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2588,
      "isUncertain": false
     }
    }
