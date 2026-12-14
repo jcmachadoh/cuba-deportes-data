@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.ned-1:2026-27",
- "updatedAt": "2026-12-13T00:34:41Z",
+ "updatedAt": "2026-12-13T23:47:24Z",
  "sources": [
   "espn"
  ],
@@ -18,13 +18,34 @@
      "participantType": "team",
      "rank": 1,
      "stats": {
-      "GP": 15,
-      "W": 11,
+      "GP": 16,
+      "W": 12,
       "D": 2,
       "L": 2,
-      "GF": 50,
+      "GF": 54,
+      "GA": 18,
+      "GD": 36,
+      "PTS": 38
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.ajax-amsterdam",
+     "participantType": "team",
+     "rank": 2,
+     "stats": {
+      "GP": 16,
+      "W": 10,
+      "D": 5,
+      "L": 1,
+      "GF": 42,
       "GA": 17,
-      "GD": 33,
+      "GD": 25,
       "PTS": 35
      },
      "extra": {
@@ -37,7 +58,7 @@
     {
      "participantId": "soccer.heerenveen",
      "participantType": "team",
-     "rank": 2,
+     "rank": 3,
      "stats": {
       "GP": 16,
       "W": 10,
@@ -47,27 +68,6 @@
       "GA": 19,
       "GD": 15,
       "PTS": 33
-     },
-     "extra": {
-      "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.ajax-amsterdam",
-     "participantType": "team",
-     "rank": 3,
-     "stats": {
-      "GP": 15,
-      "W": 9,
-      "D": 5,
-      "L": 1,
-      "GF": 40,
-      "GA": 16,
-      "GD": 24,
-      "PTS": 32
      },
      "extra": {
       "note": {
@@ -102,13 +102,13 @@
      "participantType": "team",
      "rank": 5,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 8,
       "D": 3,
-      "L": 4,
+      "L": 5,
       "GF": 31,
-      "GA": 20,
-      "GD": 11,
+      "GA": 21,
+      "GD": 10,
       "PTS": 27
      },
      "extra": {
@@ -123,13 +123,13 @@
      "participantType": "team",
      "rank": 6,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 7,
       "D": 5,
-      "L": 3,
-      "GF": 39,
-      "GA": 22,
-      "GD": 17,
+      "L": 4,
+      "GF": 44,
+      "GA": 28,
+      "GD": 16,
       "PTS": 26
      }
     },
@@ -170,9 +170,39 @@
      }
     },
     {
-     "participantId": "soccer.go-ahead-eagles",
+     "participantId": "soccer.fc-groningen",
      "participantType": "team",
      "rank": 9,
+     "stats": {
+      "GP": 16,
+      "W": 5,
+      "D": 5,
+      "L": 6,
+      "GF": 38,
+      "GA": 38,
+      "GD": 0,
+      "PTS": 20
+     }
+    },
+    {
+     "participantId": "soccer.nec-nijmegen",
+     "participantType": "team",
+     "rank": 10,
+     "stats": {
+      "GP": 16,
+      "W": 5,
+      "D": 5,
+      "L": 6,
+      "GF": 25,
+      "GA": 26,
+      "GD": -1,
+      "PTS": 20
+     }
+    },
+    {
+     "participantId": "soccer.go-ahead-eagles",
+     "participantType": "team",
+     "rank": 11,
      "stats": {
       "GP": 16,
       "W": 5,
@@ -187,22 +217,22 @@
     {
      "participantId": "soccer.sc-cambuur",
      "participantType": "team",
-     "rank": 10,
+     "rank": 12,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 5,
       "D": 4,
-      "L": 6,
-      "GF": 31,
-      "GA": 33,
-      "GD": -2,
+      "L": 7,
+      "GF": 32,
+      "GA": 35,
+      "GD": -3,
       "PTS": 19
      }
     },
     {
      "participantId": "soccer.fc-utrecht",
      "participantType": "team",
-     "rank": 11,
+     "rank": 13,
      "stats": {
       "GP": 16,
       "W": 5,
@@ -212,36 +242,6 @@
       "GA": 44,
       "GD": -16,
       "PTS": 18
-     }
-    },
-    {
-     "participantId": "soccer.fc-groningen",
-     "participantType": "team",
-     "rank": 12,
-     "stats": {
-      "GP": 15,
-      "W": 4,
-      "D": 5,
-      "L": 6,
-      "GF": 32,
-      "GA": 33,
-      "GD": -1,
-      "PTS": 17
-     }
-    },
-    {
-     "participantId": "soccer.nec-nijmegen",
-     "participantType": "team",
-     "rank": 13,
-     "stats": {
-      "GP": 15,
-      "W": 4,
-      "D": 5,
-      "L": 6,
-      "GF": 24,
-      "GA": 26,
-      "GD": -2,
-      "PTS": 17
      }
     },
     {
@@ -279,13 +279,13 @@
      "participantType": "team",
      "rank": 16,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 2,
       "D": 5,
-      "L": 8,
-      "GF": 20,
-      "GA": 30,
-      "GD": -10,
+      "L": 9,
+      "GF": 21,
+      "GA": 34,
+      "GD": -13,
       "PTS": 11
      },
      "extra": {
@@ -300,14 +300,14 @@
      "participantType": "team",
      "rank": 17,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 2,
-      "D": 3,
+      "D": 4,
       "L": 9,
       "GF": 19,
       "GA": 32,
       "GD": -13,
-      "PTS": 9
+      "PTS": 10
      },
      "extra": {
       "note": {
@@ -321,14 +321,14 @@
      "participantType": "team",
      "rank": 18,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 1,
-      "D": 4,
+      "D": 5,
       "L": 10,
       "GF": 14,
       "GA": 43,
       "GD": -29,
-      "PTS": 7
+      "PTS": 8
      },
      "extra": {
       "note": {

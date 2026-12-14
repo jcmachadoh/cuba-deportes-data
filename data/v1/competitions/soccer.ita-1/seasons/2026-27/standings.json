@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.ita-1:2026-27",
- "updatedAt": "2026-12-13T00:34:11Z",
+ "updatedAt": "2026-12-13T23:47:21Z",
  "sources": [
   "espn"
  ],
@@ -18,35 +18,14 @@
      "participantType": "team",
      "rank": 1,
      "stats": {
-      "GP": 14,
-      "W": 11,
+      "GP": 15,
+      "W": 12,
       "D": 3,
       "L": 0,
-      "GF": 32,
-      "GA": 12,
-      "GD": 20,
-      "PTS": 36
-     },
-     "extra": {
-      "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.as-roma",
-     "participantType": "team",
-     "rank": 2,
-     "stats": {
-      "GP": 14,
-      "W": 10,
-      "D": 3,
-      "L": 1,
-      "GF": 40,
-      "GA": 12,
-      "GD": 28,
-      "PTS": 33
+      "GF": 34,
+      "GA": 13,
+      "GD": 21,
+      "PTS": 39
      },
      "extra": {
       "note": {
@@ -58,16 +37,16 @@
     {
      "participantId": "soccer.internazionale",
      "participantType": "team",
-     "rank": 3,
+     "rank": 2,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 10,
-      "D": 3,
+      "D": 4,
       "L": 1,
-      "GF": 40,
-      "GA": 21,
+      "GF": 43,
+      "GA": 24,
       "GD": 19,
-      "PTS": 33
+      "PTS": 34
      },
      "extra": {
       "note": {
@@ -79,15 +58,36 @@
     {
      "participantId": "soccer.ac-milan",
      "participantType": "team",
+     "rank": 3,
+     "stats": {
+      "GP": 15,
+      "W": 10,
+      "D": 4,
+      "L": 1,
+      "GF": 31,
+      "GA": 15,
+      "GD": 16,
+      "PTS": 34
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.as-roma",
+     "participantType": "team",
      "rank": 4,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 10,
       "D": 3,
-      "L": 1,
-      "GF": 30,
+      "L": 2,
+      "GF": 41,
       "GA": 14,
-      "GD": 16,
+      "GD": 27,
       "PTS": 33
      },
      "extra": {
@@ -180,14 +180,14 @@
      "participantType": "team",
      "rank": 9,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 5,
-      "D": 4,
+      "D": 5,
       "L": 5,
-      "GF": 19,
-      "GA": 15,
+      "GF": 20,
+      "GA": 16,
       "GD": 4,
-      "PTS": 19
+      "PTS": 20
      }
     },
     {
@@ -240,14 +240,14 @@
      "participantType": "team",
      "rank": 13,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 4,
-      "D": 3,
+      "D": 4,
       "L": 7,
-      "GF": 18,
-      "GA": 22,
+      "GF": 21,
+      "GA": 25,
       "GD": -4,
-      "PTS": 15
+      "PTS": 16
      }
     },
     {
@@ -285,13 +285,13 @@
      "participantType": "team",
      "rank": 16,
      "stats": {
-      "GP": 14,
+      "GP": 15,
       "W": 3,
       "D": 3,
-      "L": 8,
+      "L": 9,
       "GF": 20,
-      "GA": 30,
-      "GD": -10,
+      "GA": 31,
+      "GD": -11,
       "PTS": 12
      }
     },
@@ -311,9 +311,30 @@
      }
     },
     {
-     "participantId": "soccer.venezia",
+     "participantId": "soccer.parma",
      "participantType": "team",
      "rank": 18,
+     "stats": {
+      "GP": 15,
+      "W": 3,
+      "D": 2,
+      "L": 10,
+      "GF": 11,
+      "GA": 26,
+      "GD": -15,
+      "PTS": 11
+     },
+     "extra": {
+      "note": {
+       "text": "Relegated",
+       "color": "#FF7F84"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.venezia",
+     "participantType": "team",
+     "rank": 19,
      "stats": {
       "GP": 15,
       "W": 3,
@@ -334,7 +355,7 @@
     {
      "participantId": "soccer.udinese",
      "participantType": "team",
-     "rank": 19,
+     "rank": 20,
      "stats": {
       "GP": 15,
       "W": 2,
@@ -344,27 +365,6 @@
       "GA": 33,
       "GD": -17,
       "PTS": 9
-     },
-     "extra": {
-      "note": {
-       "text": "Relegated",
-       "color": "#FF7F84"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.parma",
-     "participantType": "team",
-     "rank": 20,
-     "stats": {
-      "GP": 14,
-      "W": 2,
-      "D": 2,
-      "L": 10,
-      "GF": 10,
-      "GA": 26,
-      "GD": -16,
-      "PTS": 8
      },
      "extra": {
       "note": {

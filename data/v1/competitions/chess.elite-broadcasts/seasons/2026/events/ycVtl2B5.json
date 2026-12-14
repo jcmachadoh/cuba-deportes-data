@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:ycVtl2B5",
- "updatedAt": "2026-12-11T23:51:15Z",
+ "updatedAt": "2026-12-14T00:10:54Z",
  "sources": [
   "lichess"
  ],
@@ -24,61 +24,368 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=bLOO924IX4wy.webp&w=800&sig=69462a3ab60c38c678753cf4cbaff0c0ad3088f0",
   "rounds": [
    {
-    "name": "Round 1",
+    "name": "Ronda 1",
     "startsAt": 1797166800000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 2",
+    "name": "Ronda 2",
     "startsAt": 1797169500000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 3",
+    "name": "Ronda 3",
     "startsAt": 1797172200000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 4",
+    "name": "Ronda 4",
     "startsAt": 1797174900000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 5",
+    "name": "Ronda 5",
     "startsAt": 1797177600000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 6",
+    "name": "Ronda 6",
     "startsAt": 1797180300000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Round 7",
+    "name": "Ronda 7",
     "startsAt": 1797237000000,
     "finished": null
    },
    {
-    "name": "Round 8",
+    "name": "Ronda 8",
     "startsAt": 1797239700000,
     "finished": null
    },
    {
-    "name": "Round 9",
+    "name": "Ronda 9",
     "startsAt": 1797242400000,
     "finished": null
    },
    {
-    "name": "Round 10",
+    "name": "Ronda 10",
     "startsAt": 1797245100000,
     "finished": null
    },
    {
-    "name": "Round 11",
+    "name": "Ronda 11",
     "startsAt": 1797247800000,
     "finished": null
    }
   ]
  },
- "standings": []
+ "standings": [
+  {
+   "rank": 1,
+   "participantId": "p.khumoyun-begmuratov.2010",
+   "participantType": "person",
+   "stats": {
+    "RANK": 1,
+    "PTS": 4.5,
+    "ELO": 2522,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.khumoyun-begmuratov.2010",
+    "name": {
+     "full": "Khumoyun Begmuratov"
+    },
+    "birthDate": "2010",
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2654,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.akbarali-abdukhakimov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 4.0,
+    "ELO": 2318,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.akbarali-abdukhakimov",
+    "name": {
+     "full": "Akbarali Abdukhakimov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2406,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.asrorjon-omonov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 3.5,
+    "ELO": 2383,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.asrorjon-omonov",
+    "name": {
+     "full": "Asrorjon Omonov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2285,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.nazar-talgatov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.0,
+    "ELO": 2323,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.nazar-talgatov",
+    "name": {
+     "full": "Nazar Talgatov"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2342,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.sadullo-azizov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 3.0,
+    "ELO": 2313,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.sadullo-azizov",
+    "name": {
+     "full": "Sadullo Azizov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2208,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.mahmoud-abdin",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 2.5,
+    "ELO": 2104,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.mahmoud-abdin",
+    "name": {
+     "full": "Mahmoud Abdin"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2084,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.mina-wael-sabry",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "PTS": 1.5,
+    "ELO": 2151,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.mina-wael-sabry",
+    "name": {
+     "full": "Mina Wael Sabry"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2164,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.mikhail-davydenya",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 1.5,
+    "ELO": 1817,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.mikhail-davydenya",
+    "name": {
+     "full": "Mikhail Davydenya"
+    },
+    "nationalities": [
+     "RU"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2151,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.ezz-bassri",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 1.0,
+    "ELO": 1963,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.ezz-bassri",
+    "name": {
+     "full": "ezz bassri"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1991,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.farid-tamer-waguih",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 0.5,
+    "ELO": 2207,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.farid-tamer-waguih",
+    "name": {
+     "full": "Farid Tamer Waguih"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 1775,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 11,
+   "participantId": "p.ahmed-walid-ahmed",
+   "participantType": "person",
+   "stats": {
+    "RANK": 11,
+    "PTS": 0.0,
+    "ELO": 1724,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.ahmed-walid-ahmed",
+    "name": {
+     "full": "Ahmed Walid Ahmed"
+    },
+    "nationalities": [
+     "EG"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 1390,
+     "isUncertain": true
+    }
+   }
+  }
+ ]
 }
