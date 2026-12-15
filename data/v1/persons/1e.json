@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "persons",
  "id": "1e",
- "updatedAt": "2026-12-09T23:59:40Z",
+ "updatedAt": "2026-12-15T11:50:24Z",
  "persons": {
   "p.abhijith-u": {
    "id": "p.abhijith-u",
@@ -107,6 +107,25 @@
    "sources": [
     "mlb-statsapi"
    ]
+  },
+  "p.aleksander-dobrowolski": {
+   "id": "p.aleksander-dobrowolski",
+   "name": {
+    "full": "Aleksander Dobrowolski"
+   },
+   "nationalities": [
+    "PL"
+   ],
+   "isCuban": false,
+   "externalIds": {
+    "fide": "1112040"
+   },
+   "sources": [
+    "lichess"
+   ],
+   "extra": {
+    "federation": "POL"
+   }
   },
   "p.alex-reyes.1994": {
    "id": "p.alex-reyes.1994",
@@ -1574,11 +1593,13 @@
     "fide": "21818754"
    },
    "sources": [
-    "fide"
+    "fide",
+    "lichess"
    ],
    "extra": {
     "federation": "POL"
-   }
+   },
+   "title": "WIM"
   },
   "p.matias-zepeda.2004": {
    "id": "p.matias-zepeda.2004",
