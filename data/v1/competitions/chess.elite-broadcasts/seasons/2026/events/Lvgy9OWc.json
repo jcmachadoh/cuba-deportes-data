@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:Lvgy9OWc",
- "updatedAt": "2026-12-14T00:10:54Z",
+ "updatedAt": "2026-12-16T04:03:47Z",
  "sources": [
   "lichess"
  ],
@@ -31,29 +31,73 @@
    {
     "name": "Round 2",
     "startsAt": null,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 3",
     "startsAt": null,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 4",
     "startsAt": null,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 5",
     "startsAt": null,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 6",
     "startsAt": null,
-    "finished": null
+    "finished": true
    }
   ]
  },
- "standings": []
+ "standings": [
+  {
+   "rank": 1,
+   "participantId": "p.david-navara",
+   "participantType": "person",
+   "stats": {
+    "RANK": 1,
+    "ELO": 2598,
+    "GP": 0
+   },
+   "person": {
+    "id": "p.david-navara",
+    "name": {
+     "full": "David Navara"
+    },
+    "nationalities": [
+     "CZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.vaclav-finek.2010",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "ELO": 2475,
+    "GP": 0
+   },
+   "person": {
+    "id": "p.vaclav-finek.2010",
+    "name": {
+     "full": "Vaclav Finek"
+    },
+    "birthDate": "2010",
+    "nationalities": [
+     "CZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   }
+  }
+ ]
 }

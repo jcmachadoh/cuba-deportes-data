@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:33Q3suhK",
- "updatedAt": "2026-12-15T05:56:38Z",
+ "updatedAt": "2026-12-16T04:03:47Z",
  "sources": [
   "lichess"
  ],
@@ -35,7 +35,7 @@
    {
     "name": "Round 3",
     "startsAt": 1797357600000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 4",
@@ -76,9 +76,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 1.5,
+    "PTS": 2.5,
     "ELO": 2650,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.aryan-tari.1999",
@@ -94,48 +94,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2698,
+     "rating": 2799,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.diego-flores",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 1.5,
-    "ELO": 2568,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.diego-flores",
-    "name": {
-     "full": "Diego Flores"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2608,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 3,
    "participantId": "p.faustino-oro.2013",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 1.5,
+    "RANK": 2,
+    "PTS": 2.5,
     "ELO": 2554,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.faustino-oro.2013",
@@ -151,7 +123,35 @@
    },
    "extra": {
     "performance": {
-     "rating": 2679,
+     "rating": 2752,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.sandro-mareco",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 2.0,
+    "ELO": 2544,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.sandro-mareco",
+    "name": {
+     "full": "Sandro Mareco"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2646,
      "isUncertain": true
     }
    }
@@ -162,9 +162,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 4,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2609,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.ivan-cheparinov.1986",
@@ -180,7 +180,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2568,
+     "rating": 2581,
      "isUncertain": true
     }
    }
@@ -191,9 +191,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2606,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.julio-e-granda-zuniga",
@@ -208,7 +208,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2549,
+     "rating": 2569,
      "isUncertain": true
     }
    }
@@ -219,9 +219,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 6,
-    "PTS": 1.0,
+    "PTS": 1.5,
     "ELO": 2591,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.alexei-shirov",
@@ -236,25 +236,25 @@
    },
    "extra": {
     "performance": {
-     "rating": 2576,
+     "rating": 2566,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 7,
-   "participantId": "p.sandro-mareco",
+   "participantId": "p.diego-flores",
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 1.0,
-    "ELO": 2544,
-    "GP": 2
+    "PTS": 1.5,
+    "ELO": 2568,
+    "GP": 3
    },
    "person": {
-    "id": "p.sandro-mareco",
+    "id": "p.diego-flores",
     "name": {
-     "full": "Sandro Mareco"
+     "full": "Diego Flores"
     },
     "nationalities": [
      "AR"
@@ -264,48 +264,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2598,
+     "rating": 2493,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 8,
-   "participantId": "p.ilan-schnaider",
+   "participantId": "p.federico-perez-ponsa",
    "participantType": "person",
    "stats": {
     "RANK": 8,
     "PTS": 1.0,
-    "ELO": 2465,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.ilan-schnaider",
-    "name": {
-     "full": "Ilan Schnaider"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2609,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 9,
-   "participantId": "p.federico-perez-ponsa",
-   "participantType": "person",
-   "stats": {
-    "RANK": 9,
-    "PTS": 0.5,
     "ELO": 2546,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.federico-perez-ponsa",
@@ -320,7 +292,35 @@
    },
    "extra": {
     "performance": {
-     "rating": 2436,
+     "rating": 2491,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.ilan-schnaider",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 1.0,
+    "ELO": 2465,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.ilan-schnaider",
+    "name": {
+     "full": "Ilan Schnaider"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2465,
      "isUncertain": true
     }
    }
@@ -333,7 +333,7 @@
     "RANK": 10,
     "PTS": 0.0,
     "ELO": 2366,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.sergio-slipak",
@@ -348,7 +348,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1761,
+     "rating": 1755,
      "isUncertain": true
     }
    }
