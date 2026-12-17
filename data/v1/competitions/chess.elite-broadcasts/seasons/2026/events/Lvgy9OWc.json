@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:Lvgy9OWc",
- "updatedAt": "2026-12-17T00:26:49Z",
+ "updatedAt": "2026-12-17T13:03:04Z",
  "sources": [
   "lichess"
  ],
@@ -24,32 +24,32 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=7G_5fgJQwWfS.webp&w=800&sig=cca23b5b78c1c5b3c8a4b22cf70a619b321a6204",
   "rounds": [
    {
-    "name": "Round 1",
+    "name": "Ronda 1",
     "startsAt": 1797508800000,
+    "finished": true
+   },
+   {
+    "name": "Ronda 2",
+    "startsAt": 1797512120204,
     "finished": null
    },
    {
-    "name": "Round 2",
+    "name": "Ronda 3",
     "startsAt": null,
     "finished": null
    },
    {
-    "name": "Round 3",
+    "name": "Ronda 4",
     "startsAt": null,
     "finished": null
    },
    {
-    "name": "Round 4",
+    "name": "Ronda 5",
     "startsAt": null,
     "finished": null
    },
    {
-    "name": "Round 5",
-    "startsAt": null,
-    "finished": null
-   },
-   {
-    "name": "Round 6",
+    "name": "Ronda 6",
     "startsAt": null,
     "finished": null
    }
@@ -58,33 +58,13 @@
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.david-navara",
-   "participantType": "person",
-   "stats": {
-    "RANK": 1,
-    "ELO": 2598,
-    "GP": 0
-   },
-   "person": {
-    "id": "p.david-navara",
-    "name": {
-     "full": "David Navara"
-    },
-    "nationalities": [
-     "CZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 2,
    "participantId": "p.vaclav-finek.2010",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
+    "RANK": 1,
+    "PTS": 1.0,
     "ELO": 2475,
-    "GP": 0
+    "GP": 1
    },
    "person": {
     "id": "p.vaclav-finek.2010",
@@ -97,6 +77,40 @@
     ],
     "isCuban": false,
     "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 3398,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.david-navara",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 0.0,
+    "ELO": 2598,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.david-navara",
+    "name": {
+     "full": "David Navara"
+    },
+    "nationalities": [
+     "CZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 1675,
+     "isUncertain": true
+    }
    }
   }
  ]
