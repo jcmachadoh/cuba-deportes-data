@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:33Q3suhK",
- "updatedAt": "2026-12-17T19:24:48Z",
+ "updatedAt": "2026-12-17T23:41:13Z",
  "sources": [
   "lichess"
  ],
@@ -23,47 +23,47 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=sCuU--fW0BIJ.webp&w=800&sig=405f0a9765b6ecead778510eadbdac7c9f718a84",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1797183000000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
+    "name": "Round 2",
     "startsAt": 1797271200000,
     "finished": true
    },
    {
-    "name": "Ronda 3",
+    "name": "Round 3",
     "startsAt": 1797357600000,
     "finished": true
    },
    {
-    "name": "Ronda 4",
+    "name": "Round 4",
     "startsAt": 1797444000000,
     "finished": true
    },
    {
-    "name": "Ronda 5",
+    "name": "Round 5",
     "startsAt": 1797531000000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 6",
+    "name": "Round 6",
     "startsAt": 1797617400000,
     "finished": null
    },
    {
-    "name": "Ronda 7",
+    "name": "Round 7",
     "startsAt": 1797703800000,
     "finished": null
    },
    {
-    "name": "Ronda 8",
+    "name": "Round 8",
     "startsAt": 1797790200000,
     "finished": null
    },
    {
-    "name": "Ronda 9",
+    "name": "Round 9",
     "startsAt": 1797873000000,
     "finished": null
    }
@@ -76,9 +76,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2650,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.aryan-tari.1999",
@@ -94,7 +94,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2735,
+     "rating": 2693,
      "isUncertain": false
     }
    }
@@ -105,9 +105,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2554,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.faustino-oro.2013",
@@ -123,48 +123,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2694,
+     "rating": 2680,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 3,
-   "participantId": "p.julio-e-granda-zuniga",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 2.5,
-    "ELO": 2606,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.julio-e-granda-zuniga",
-    "name": {
-     "full": "Julio E Granda Zuniga"
-    },
-    "nationalities": [
-     "PE"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2658,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.ivan-cheparinov.1986",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 2.0,
+    "RANK": 3,
+    "PTS": 3.0,
     "ELO": 2609,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.ivan-cheparinov.1986",
@@ -180,76 +152,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2527,
+     "rating": 2586,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.julio-e-granda-zuniga",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.0,
+    "ELO": 2606,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.julio-e-granda-zuniga",
+    "name": {
+     "full": "Julio E Granda Zuniga"
+    },
+    "nationalities": [
+     "PE"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2640,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 5,
-   "participantId": "p.alexei-shirov",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "PTS": 2.0,
-    "ELO": 2591,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.alexei-shirov",
-    "name": {
-     "full": "Alexei Shirov"
-    },
-    "nationalities": [
-     "ES"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2587,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 6,
-   "participantId": "p.diego-flores",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 2.0,
-    "ELO": 2568,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.diego-flores",
-    "name": {
-     "full": "Diego Flores"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2508,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 7,
    "participantId": "p.sandro-mareco",
    "participantType": "person",
    "stats": {
-    "RANK": 7,
-    "PTS": 2.0,
+    "RANK": 5,
+    "PTS": 3.0,
     "ELO": 2544,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.sandro-mareco",
@@ -264,48 +208,76 @@
    },
    "extra": {
     "performance": {
-     "rating": 2507,
+     "rating": 2591,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.alexei-shirov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 2.5,
+    "ELO": 2591,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.alexei-shirov",
+    "name": {
+     "full": "Alexei Shirov"
+    },
+    "nationalities": [
+     "ES"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2591,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.diego-flores",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "PTS": 2.0,
+    "ELO": 2568,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.diego-flores",
+    "name": {
+     "full": "Diego Flores"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2443,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 8,
-   "participantId": "p.ilan-schnaider",
+   "participantId": "p.federico-perez-ponsa",
    "participantType": "person",
    "stats": {
     "RANK": 8,
     "PTS": 2.0,
-    "ELO": 2465,
-    "GP": 4
-   },
-   "person": {
-    "id": "p.ilan-schnaider",
-    "name": {
-     "full": "Ilan Schnaider"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2579,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 9,
-   "participantId": "p.federico-perez-ponsa",
-   "participantType": "person",
-   "stats": {
-    "RANK": 9,
-    "PTS": 1.0,
     "ELO": 2546,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.federico-perez-ponsa",
@@ -320,7 +292,35 @@
    },
    "extra": {
     "performance": {
-     "rating": 2421,
+     "rating": 2492,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.ilan-schnaider",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 2.0,
+    "ELO": 2465,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.ilan-schnaider",
+    "name": {
+     "full": "Ilan Schnaider"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2513,
      "isUncertain": false
     }
    }
@@ -333,7 +333,7 @@
     "RANK": 10,
     "PTS": 0.5,
     "ELO": 2366,
-    "GP": 4
+    "GP": 5
    },
    "person": {
     "id": "p.sergio-slipak",
@@ -348,7 +348,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2246,
+     "rating": 2198,
      "isUncertain": false
     }
    }
