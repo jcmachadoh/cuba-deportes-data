@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.eng-1:2026-27",
- "updatedAt": "2026-12-19T17:02:34Z",
+ "updatedAt": "2026-12-19T21:21:54Z",
  "sources": [
   "espn"
  ],
@@ -56,9 +56,30 @@
      }
     },
     {
-     "participantId": "soccer.brighton-hove-albion",
+     "participantId": "soccer.liverpool",
      "participantType": "team",
      "rank": 3,
+     "stats": {
+      "GP": 16,
+      "W": 8,
+      "D": 5,
+      "L": 3,
+      "GF": 23,
+      "GA": 16,
+      "GD": 7,
+      "PTS": 29
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.brighton-hove-albion",
+     "participantType": "team",
+     "rank": 4,
      "stats": {
       "GP": 15,
       "W": 8,
@@ -77,39 +98,18 @@
      }
     },
     {
-     "participantId": "soccer.liverpool",
-     "participantType": "team",
-     "rank": 4,
-     "stats": {
-      "GP": 15,
-      "W": 7,
-      "D": 5,
-      "L": 3,
-      "GF": 21,
-      "GA": 15,
-      "GD": 6,
-      "PTS": 26
-     },
-     "extra": {
-      "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.brentford",
+     "participantId": "soccer.leeds-united",
      "participantType": "team",
      "rank": 5,
      "stats": {
       "GP": 16,
-      "W": 6,
-      "D": 7,
+      "W": 7,
+      "D": 6,
       "L": 3,
-      "GF": 29,
-      "GA": 17,
-      "GD": 12,
-      "PTS": 25
+      "GF": 22,
+      "GA": 12,
+      "GD": 10,
+      "PTS": 27
      },
      "extra": {
       "note": {
@@ -119,9 +119,24 @@
      }
     },
     {
-     "participantId": "soccer.newcastle-united",
+     "participantId": "soccer.brentford",
      "participantType": "team",
      "rank": 6,
+     "stats": {
+      "GP": 16,
+      "W": 6,
+      "D": 7,
+      "L": 3,
+      "GF": 29,
+      "GA": 17,
+      "GD": 12,
+      "PTS": 25
+     }
+    },
+    {
+     "participantId": "soccer.newcastle-united",
+     "participantType": "team",
+     "rank": 7,
      "stats": {
       "GP": 16,
       "W": 7,
@@ -131,21 +146,6 @@
       "GA": 21,
       "GD": 4,
       "PTS": 25
-     }
-    },
-    {
-     "participantId": "soccer.leeds-united",
-     "participantType": "team",
-     "rank": 7,
-     "stats": {
-      "GP": 15,
-      "W": 6,
-      "D": 6,
-      "L": 3,
-      "GF": 19,
-      "GA": 12,
-      "GD": 7,
-      "PTS": 24
      }
     },
     {
@@ -213,13 +213,13 @@
      "participantType": "team",
      "rank": 12,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 5,
       "D": 5,
-      "L": 5,
-      "GF": 16,
-      "GA": 15,
-      "GD": 1,
+      "L": 6,
+      "GF": 17,
+      "GA": 17,
+      "GD": 0,
       "PTS": 20
      }
     },
@@ -273,13 +273,13 @@
      "participantType": "team",
      "rank": 16,
      "stats": {
-      "GP": 15,
+      "GP": 16,
       "W": 2,
       "D": 7,
-      "L": 6,
+      "L": 7,
       "GF": 15,
-      "GA": 20,
-      "GD": -5,
+      "GA": 23,
+      "GD": -8,
       "PTS": 13
      }
     },
