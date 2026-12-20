@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:33Q3suhK",
- "updatedAt": "2026-12-19T21:23:19Z",
+ "updatedAt": "2026-12-20T01:25:55Z",
  "sources": [
   "lichess"
  ],
@@ -55,7 +55,7 @@
    {
     "name": "Round 7",
     "startsAt": 1797703800000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 8",
@@ -215,10 +215,38 @@
   },
   {
    "rank": 6,
-   "participantId": "p.sandro-mareco",
+   "participantId": "p.federico-perez-ponsa",
    "participantType": "person",
    "stats": {
     "RANK": 6,
+    "PTS": 3.5,
+    "ELO": 2546,
+    "GP": 7
+   },
+   "person": {
+    "id": "p.federico-perez-ponsa",
+    "name": {
+     "full": "Federico Perez Ponsa"
+    },
+    "nationalities": [
+     "AR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2550,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.sandro-mareco",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
     "PTS": 3.5,
     "ELO": 2544,
     "GP": 7
@@ -242,42 +270,14 @@
    }
   },
   {
-   "rank": 7,
-   "participantId": "p.federico-perez-ponsa",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "PTS": 3.0,
-    "ELO": 2546,
-    "GP": 6
-   },
-   "person": {
-    "id": "p.federico-perez-ponsa",
-    "name": {
-     "full": "Federico Perez Ponsa"
-    },
-    "nationalities": [
-     "AR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2547,
-     "isUncertain": false
-    }
-   }
-  },
-  {
    "rank": 8,
    "participantId": "p.diego-flores",
    "participantType": "person",
    "stats": {
     "RANK": 8,
-    "PTS": 2.5,
+    "PTS": 3.0,
     "ELO": 2568,
-    "GP": 6
+    "GP": 7
    },
    "person": {
     "id": "p.diego-flores",
@@ -292,7 +292,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2474,
+     "rating": 2483,
      "isUncertain": false
     }
    }
