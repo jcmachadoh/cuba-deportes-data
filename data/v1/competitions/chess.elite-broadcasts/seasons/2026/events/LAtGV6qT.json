@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:LAtGV6qT",
- "updatedAt": "2026-12-20T08:32:51Z",
+ "updatedAt": "2026-12-20T15:02:33Z",
  "sources": [
   "lichess"
  ],
@@ -24,52 +24,52 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=D3jRjDtSm4I1.webp&w=800&sig=3e5bf4e474ba29720328479b6fdfba23b44fd065",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1797678000000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
+    "name": "Round 2",
     "startsAt": 1797682500000,
     "finished": true
    },
    {
-    "name": "Ronda 3",
+    "name": "Round 3",
     "startsAt": 1797687000000,
     "finished": true
    },
    {
-    "name": "Ronda 4",
+    "name": "Round 4",
     "startsAt": 1797691500000,
     "finished": true
    },
    {
-    "name": "Ronda 5",
+    "name": "Round 5",
     "startsAt": 1797696000000,
     "finished": true
    },
    {
-    "name": "Ronda 6",
+    "name": "Round 6",
     "startsAt": 1797764400000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 7",
+    "name": "Round 7",
     "startsAt": 1797768900000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 8",
+    "name": "Round 8",
     "startsAt": 1797773400000,
-    "finished": null
+    "finished": true
    },
    {
-    "name": "Ronda 9",
+    "name": "Round 9",
     "startsAt": 1797777900000,
     "finished": null
    },
    {
-    "name": "Ronda 10",
+    "name": "Round 10",
     "startsAt": 1797782400000,
     "finished": null
    }
@@ -82,9 +82,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 3.5,
+    "PTS": 5.5,
     "ELO": 2694,
-    "GP": 5
+    "GP": 8
    },
    "person": {
     "id": "p.hans-moke-niemann.2003",
@@ -100,78 +100,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2717,
+     "rating": 2707,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.m-amin-tabatabaei.2001",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 3.5,
-    "ELO": 2575,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.m-amin-tabatabaei.2001",
-    "name": {
-     "full": "M. Amin Tabatabaei"
-    },
-    "birthDate": "2001",
-    "nationalities": [
-     "IR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2741,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 3,
-   "participantId": "p.raunak-sadhwani.2005",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 2.5,
-    "ELO": 2597,
-    "GP": 5
-   },
-   "person": {
-    "id": "p.raunak-sadhwani.2005",
-    "name": {
-     "full": "Raunak Sadhwani"
-    },
-    "birthDate": "2005",
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2587,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.aydin-suleymanli.2005",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 2.5,
+    "RANK": 2,
+    "PTS": 4.5,
     "ELO": 2581,
-    "GP": 5
+    "GP": 8
    },
    "person": {
     "id": "p.aydin-suleymanli.2005",
@@ -187,7 +129,65 @@
    },
    "extra": {
     "performance": {
-     "rating": 2591,
+     "rating": 2642,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.m-amin-tabatabaei.2001",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 4.5,
+    "ELO": 2575,
+    "GP": 8
+   },
+   "person": {
+    "id": "p.m-amin-tabatabaei.2001",
+    "name": {
+     "full": "M. Amin Tabatabaei"
+    },
+    "birthDate": "2001",
+    "nationalities": [
+     "IR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2641,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.raunak-sadhwani.2005",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.5,
+    "ELO": 2597,
+    "GP": 8
+   },
+   "person": {
+    "id": "p.raunak-sadhwani.2005",
+    "name": {
+     "full": "Raunak Sadhwani"
+    },
+    "birthDate": "2005",
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2538,
      "isUncertain": false
     }
    }
@@ -198,9 +198,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 2.5,
+    "PTS": 3.5,
     "ELO": 2536,
-    "GP": 5
+    "GP": 8
    },
    "person": {
     "id": "p.yagiz-kaan-erdogmus.2011",
@@ -216,7 +216,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2600,
+     "rating": 2559,
      "isUncertain": false
     }
    }
@@ -227,9 +227,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 6,
-    "PTS": 0.5,
+    "PTS": 2.5,
     "ELO": 2553,
-    "GP": 5
+    "GP": 8
    },
    "person": {
     "id": "p.mahammad-muradli.2003",
@@ -245,7 +245,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2230,
+     "rating": 2446,
      "isUncertain": false
     }
    }
