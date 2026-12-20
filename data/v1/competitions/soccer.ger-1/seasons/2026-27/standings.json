@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.ger-1:2026-27",
- "updatedAt": "2026-12-19T21:21:56Z",
+ "updatedAt": "2026-12-20T20:04:28Z",
  "sources": [
   "espn"
  ],
@@ -35,9 +35,30 @@
      }
     },
     {
-     "participantId": "soccer.borussia-dortmund",
+     "participantId": "soccer.sc-freiburg",
      "participantType": "team",
      "rank": 2,
+     "stats": {
+      "GP": 14,
+      "W": 9,
+      "D": 3,
+      "L": 2,
+      "GF": 30,
+      "GA": 15,
+      "GD": 15,
+      "PTS": 30
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.borussia-dortmund",
+     "participantType": "team",
+     "rank": 3,
      "stats": {
       "GP": 14,
       "W": 9,
@@ -58,7 +79,7 @@
     {
      "participantId": "soccer.bayern-munich",
      "participantType": "team",
-     "rank": 3,
+     "rank": 4,
      "stats": {
       "GP": 14,
       "W": 8,
@@ -68,27 +89,6 @@
       "GA": 13,
       "GD": 21,
       "PTS": 29
-     },
-     "extra": {
-      "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.sc-freiburg",
-     "participantType": "team",
-     "rank": 4,
-     "stats": {
-      "GP": 13,
-      "W": 8,
-      "D": 3,
-      "L": 2,
-      "GF": 28,
-      "GA": 14,
-      "GD": 14,
-      "PTS": 27
      },
      "extra": {
       "note": {
@@ -176,9 +176,24 @@
      }
     },
     {
-     "participantId": "soccer.werder-bremen",
+     "participantId": "soccer.tsg-hoffenheim",
      "participantType": "team",
      "rank": 9,
+     "stats": {
+      "GP": 14,
+      "W": 6,
+      "D": 1,
+      "L": 7,
+      "GF": 25,
+      "GA": 25,
+      "GD": 0,
+      "PTS": 19
+     }
+    },
+    {
+     "participantId": "soccer.werder-bremen",
+     "participantType": "team",
+     "rank": 10,
      "stats": {
       "GP": 14,
       "W": 5,
@@ -193,7 +208,7 @@
     {
      "participantId": "soccer.fc-cologne",
      "participantType": "team",
-     "rank": 10,
+     "rank": 11,
      "stats": {
       "GP": 14,
       "W": 4,
@@ -202,21 +217,6 @@
       "GF": 22,
       "GA": 20,
       "GD": 2,
-      "PTS": 17
-     }
-    },
-    {
-     "participantId": "soccer.vfb-stuttgart",
-     "participantType": "team",
-     "rank": 11,
-     "stats": {
-      "GP": 13,
-      "W": 5,
-      "D": 2,
-      "L": 6,
-      "GF": 21,
-      "GA": 23,
-      "GD": -2,
       "PTS": 17
      }
     },
@@ -236,9 +236,24 @@
      }
     },
     {
-     "participantId": "soccer.hamburg-sv",
+     "participantId": "soccer.vfb-stuttgart",
      "participantType": "team",
      "rank": 13,
+     "stats": {
+      "GP": 14,
+      "W": 5,
+      "D": 2,
+      "L": 7,
+      "GF": 22,
+      "GA": 25,
+      "GD": -3,
+      "PTS": 17
+     }
+    },
+    {
+     "participantId": "soccer.hamburg-sv",
+     "participantType": "team",
+     "rank": 14,
      "stats": {
       "GP": 14,
       "W": 5,
@@ -248,21 +263,6 @@
       "GA": 29,
       "GD": -15,
       "PTS": 17
-     }
-    },
-    {
-     "participantId": "soccer.tsg-hoffenheim",
-     "participantType": "team",
-     "rank": 14,
-     "stats": {
-      "GP": 13,
-      "W": 5,
-      "D": 1,
-      "L": 7,
-      "GF": 20,
-      "GA": 24,
-      "GD": -4,
-      "PTS": 16
      }
     },
     {
@@ -306,13 +306,13 @@
      "participantType": "team",
      "rank": 17,
      "stats": {
-      "GP": 13,
+      "GP": 14,
       "W": 1,
       "D": 4,
-      "L": 8,
-      "GF": 11,
-      "GA": 32,
-      "GD": -21,
+      "L": 9,
+      "GF": 12,
+      "GA": 37,
+      "GD": -25,
       "PTS": 7
      },
      "extra": {
