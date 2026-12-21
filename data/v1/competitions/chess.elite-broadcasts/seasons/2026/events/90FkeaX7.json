@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:90FkeaX7",
- "updatedAt": "2026-12-21T06:01:07Z",
+ "updatedAt": "2026-12-21T15:39:47Z",
  "sources": [
   "lichess"
  ],
@@ -26,52 +26,52 @@
    {
     "name": "Round 1",
     "startsAt": 1797850800000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 2",
     "startsAt": 1797852000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 3",
     "startsAt": 1797853200000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 4",
     "startsAt": 1797854400000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 5",
     "startsAt": 1797855600000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 6",
     "startsAt": 1797856800000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 7",
     "startsAt": 1797858000000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 8",
     "startsAt": 1797859200000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 9",
     "startsAt": 1797860400000,
-    "finished": null
+    "finished": true
    },
    {
     "name": "Round 10",
     "startsAt": 1797861600000,
-    "finished": null
+    "finished": true
    }
   ]
  },
@@ -82,9 +82,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 7.5,
+    "PTS": 13.0,
     "ELO": 2694,
-    "GP": 10
+    "GP": 20
    },
    "person": {
     "id": "p.hans-moke-niemann.2003",
@@ -97,63 +97,23 @@
     ],
     "isCuban": false,
     "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2634,
+     "isUncertain": false
+    }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.aydin-suleymanli.2005",
-   "participantType": "person",
-   "stats": {
-    "RANK": 2,
-    "PTS": 5.5,
-    "ELO": 2581,
-    "GP": 10
-   },
-   "person": {
-    "id": "p.aydin-suleymanli.2005",
-    "name": {
-     "full": "Aydin Suleymanli"
-    },
-    "birthDate": "2005",
-    "nationalities": [
-     "AZ"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 3,
-   "participantId": "p.m-amin-tabatabaei.2001",
-   "participantType": "person",
-   "stats": {
-    "RANK": 3,
-    "PTS": 5.5,
-    "ELO": 2575,
-    "GP": 10
-   },
-   "person": {
-    "id": "p.m-amin-tabatabaei.2001",
-    "name": {
-     "full": "M. Amin Tabatabaei"
-    },
-    "birthDate": "2001",
-    "nationalities": [
-     "IR"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   }
-  },
-  {
-   "rank": 4,
    "participantId": "p.yagiz-kaan-erdogmus.2011",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
-    "PTS": 5.5,
+    "RANK": 2,
+    "PTS": 11.5,
     "ELO": 2536,
-    "GP": 10
+    "GP": 20
    },
    "person": {
     "id": "p.yagiz-kaan-erdogmus.2011",
@@ -166,17 +126,23 @@
     ],
     "isCuban": false,
     "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2697,
+     "isUncertain": false
+    }
    }
   },
   {
-   "rank": 5,
+   "rank": 3,
    "participantId": "p.raunak-sadhwani.2005",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
-    "PTS": 3.5,
+    "RANK": 3,
+    "PTS": 9.5,
     "ELO": 2597,
-    "GP": 10
+    "GP": 20
    },
    "person": {
     "id": "p.raunak-sadhwani.2005",
@@ -189,6 +155,70 @@
     ],
     "isCuban": false,
     "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2677,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.m-amin-tabatabaei.2001",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 9.0,
+    "ELO": 2575,
+    "GP": 20
+   },
+   "person": {
+    "id": "p.m-amin-tabatabaei.2001",
+    "name": {
+     "full": "M. Amin Tabatabaei"
+    },
+    "birthDate": "2001",
+    "nationalities": [
+     "IR"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2508,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.aydin-suleymanli.2005",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 8.5,
+    "ELO": 2581,
+    "GP": 20
+   },
+   "person": {
+    "id": "p.aydin-suleymanli.2005",
+    "name": {
+     "full": "Aydin Suleymanli"
+    },
+    "birthDate": "2005",
+    "nationalities": [
+     "AZ"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2478,
+     "isUncertain": false
+    }
    }
   },
   {
@@ -197,9 +227,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 6,
-    "PTS": 2.5,
+    "PTS": 8.5,
     "ELO": 2553,
-    "GP": 10
+    "GP": 20
    },
    "person": {
     "id": "p.mahammad-muradli.2003",
@@ -212,6 +242,12 @@
     ],
     "isCuban": false,
     "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2701,
+     "isUncertain": false
+    }
    }
   }
  ]
