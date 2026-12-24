@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:1TRgailV",
- "updatedAt": "2026-12-24T09:15:37Z",
+ "updatedAt": "2026-12-24T16:28:03Z",
  "sources": [
   "lichess"
  ],
@@ -66,7 +66,7 @@
    {
     "name": "Round 9",
     "startsAt": 1798102800000,
-    "finished": null
+    "finished": true
    }
   ]
  },
@@ -77,9 +77,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 7.0,
+    "PTS": 7.5,
     "ELO": 2558,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.lucas-van-foreest",
@@ -94,7 +94,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2725,
+     "rating": 2676,
      "isUncertain": false
     }
    }
@@ -105,9 +105,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 7.0,
+    "PTS": 7.5,
     "ELO": 2446,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.vladimir-hamitevici",
@@ -122,7 +122,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 2715,
+     "rating": 2654,
      "isUncertain": false
     }
    }
@@ -133,9 +133,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 3,
-    "PTS": 6.0,
+    "PTS": 7.0,
     "ELO": 2556,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.s-p-sethuraman",
@@ -150,76 +150,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2575,
+     "rating": 2605,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 4,
-   "participantId": "p.sayantan-das",
-   "participantType": "person",
-   "stats": {
-    "RANK": 4,
-    "PTS": 6.0,
-    "ELO": 2403,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.sayantan-das",
-    "name": {
-     "full": "Sayantan Das"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2520,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 5,
-   "participantId": "p.thomas-beerdsen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 5,
-    "PTS": 5.5,
-    "ELO": 2514,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.thomas-beerdsen",
-    "name": {
-     "full": "Thomas Beerdsen"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2424,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 6,
    "participantId": "p.vignesh-n-r",
    "participantType": "person",
    "stats": {
-    "RANK": 6,
-    "PTS": 5.5,
+    "RANK": 4,
+    "PTS": 6.5,
     "ELO": 2469,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.vignesh-n-r",
@@ -234,17 +178,325 @@
    },
    "extra": {
     "performance": {
-     "rating": 2439,
+     "rating": 2474,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.sayantan-das",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 6.5,
+    "ELO": 2403,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.sayantan-das",
+    "name": {
+     "full": "Sayantan Das"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2507,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.christoph-dahl",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 6.5,
+    "ELO": 2386,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.christoph-dahl",
+    "name": {
+     "full": "Christoph Dahl"
+    },
+    "nationalities": [
+     "DE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2415,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 7,
-   "participantId": "p.evan-park",
+   "participantId": "p.suleiman-akhmet",
    "participantType": "person",
    "stats": {
     "RANK": 7,
+    "PTS": 6.5,
+    "ELO": 2126,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.suleiman-akhmet",
+    "name": {
+     "full": "Suleiman Akhmet"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2537,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.thomas-beerdsen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 6.0,
+    "ELO": 2514,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.thomas-beerdsen",
+    "name": {
+     "full": "Thomas Beerdsen"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2439,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.elias-ruzhansky",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 6.0,
+    "ELO": 2446,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.elias-ruzhansky",
+    "name": {
+     "full": "Elias Ruzhansky"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2471,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.nico-zwirs",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 6.0,
+    "ELO": 2435,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.nico-zwirs",
+    "name": {
+     "full": "Nico Zwirs"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2438,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 11,
+   "participantId": "p.raahul-v-s",
+   "participantType": "person",
+   "stats": {
+    "RANK": 11,
+    "PTS": 6.0,
+    "ELO": 2423,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.raahul-v-s",
+    "name": {
+     "full": "Raahul V S"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2410,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 12,
+   "participantId": "p.shyaam-nikhil-p",
+   "participantType": "person",
+   "stats": {
+    "RANK": 12,
+    "PTS": 6.0,
+    "ELO": 2386,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.shyaam-nikhil-p",
+    "name": {
+     "full": "Shyaam Nikhil P"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "GM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2376,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 13,
+   "participantId": "p.alexander-khripachenko",
+   "participantType": "person",
+   "stats": {
+    "RANK": 13,
+    "PTS": 6.0,
+    "ELO": 2385,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.alexander-khripachenko",
+    "name": {
+     "full": "Alexander Khripachenko"
+    },
+    "nationalities": [
+     "XX"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2378,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 14,
+   "participantId": "p.ritvik-krishnan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 6.0,
+    "ELO": 2286,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.ritvik-krishnan",
+    "name": {
+     "full": "Ritvik Krishnan"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2442,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 15,
+   "participantId": "p.reyaansh-chakrabarty",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 6.0,
+    "ELO": 2266,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.reyaansh-chakrabarty",
+    "name": {
+     "full": "Reyaansh Chakrabarty"
+    },
+    "nationalities": [
+     "AU"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2457,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 16,
+   "participantId": "p.evan-park",
+   "participantType": "person",
+   "stats": {
+    "RANK": 16,
     "PTS": 5.5,
     "ELO": 2446,
     "GP": 8
@@ -268,70 +520,14 @@
    }
   },
   {
-   "rank": 8,
-   "participantId": "p.elias-ruzhansky",
-   "participantType": "person",
-   "stats": {
-    "RANK": 8,
-    "PTS": 5.5,
-    "ELO": 2446,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.elias-ruzhansky",
-    "name": {
-     "full": "Elias Ruzhansky"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2495,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 9,
-   "participantId": "p.nico-zwirs",
-   "participantType": "person",
-   "stats": {
-    "RANK": 9,
-    "PTS": 5.5,
-    "ELO": 2435,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.nico-zwirs",
-    "name": {
-     "full": "Nico Zwirs"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2460,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 10,
+   "rank": 17,
    "participantId": "p.nick-maatman",
    "participantType": "person",
    "stats": {
-    "RANK": 10,
+    "RANK": 17,
     "PTS": 5.5,
     "ELO": 2403,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.nick-maatman",
@@ -346,20 +542,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2454,
+     "rating": 2420,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 11,
+   "rank": 18,
+   "participantId": "p.eelke-de-boer",
+   "participantType": "person",
+   "stats": {
+    "RANK": 18,
+    "PTS": 5.5,
+    "ELO": 2397,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.eelke-de-boer",
+    "name": {
+     "full": "Eelke De Boer"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2367,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 19,
    "participantId": "p.noah-ritzerveld",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 19,
     "PTS": 5.5,
     "ELO": 2389,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.noah-ritzerveld",
@@ -374,48 +598,77 @@
    },
    "extra": {
     "performance": {
-     "rating": 2367,
+     "rating": 2333,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 12,
-   "participantId": "p.christoph-dahl",
+   "rank": 20,
+   "participantId": "p.amina-kairbekova.2006",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 20,
     "PTS": 5.5,
-    "ELO": 2386,
-    "GP": 8
+    "ELO": 2346,
+    "GP": 9
    },
    "person": {
-    "id": "p.christoph-dahl",
+    "id": "p.amina-kairbekova.2006",
     "name": {
-     "full": "Christoph Dahl"
+     "full": "Amina Kairbekova"
+    },
+    "birthDate": "2006",
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2349,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 21,
+   "participantId": "p.onno-elgersma",
+   "participantType": "person",
+   "stats": {
+    "RANK": 21,
+    "PTS": 5.5,
+    "ELO": 2325,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.onno-elgersma",
+    "name": {
+     "full": "Onno Elgersma"
     },
     "nationalities": [
-     "DE"
+     "NL"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2384,
+     "rating": 2323,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 13,
+   "rank": 22,
    "participantId": "p.yevgeni-sprenger-de-la-iglesia",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 22,
     "PTS": 5.5,
     "ELO": 2320,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.yevgeni-sprenger-de-la-iglesia",
@@ -430,20 +683,104 @@
    },
    "extra": {
     "performance": {
-     "rating": 2356,
+     "rating": 2285,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 14,
+   "rank": 23,
+   "participantId": "p.bagwe-gaurang",
+   "participantType": "person",
+   "stats": {
+    "RANK": 23,
+    "PTS": 5.5,
+    "ELO": 2317,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.bagwe-gaurang",
+    "name": {
+     "full": "Bagwe Gaurang"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2328,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 24,
+   "participantId": "p.olga-dm-karmanova.2007",
+   "participantType": "person",
+   "stats": {
+    "RANK": 24,
+    "PTS": 5.5,
+    "ELO": 2312,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.olga-dm-karmanova.2007",
+    "name": {
+     "full": "Olga Dm. Karmanova"
+    },
+    "birthDate": "2007",
+    "nationalities": [
+     "XX"
+    ],
+    "isCuban": false,
+    "title": "WGM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2388,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 25,
+   "participantId": "p.tommy-grooten",
+   "participantType": "person",
+   "stats": {
+    "RANK": 25,
+    "PTS": 5.5,
+    "ELO": 2306,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.tommy-grooten",
+    "name": {
+     "full": "Tommy Grooten"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2320,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 26,
    "participantId": "p.maurice-schippers",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 26,
     "PTS": 5.5,
     "ELO": 2293,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.maurice-schippers",
@@ -458,25 +795,25 @@
    },
    "extra": {
     "performance": {
-     "rating": 2412,
+     "rating": 2364,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 15,
-   "participantId": "p.ritvik-krishnan",
+   "rank": 27,
+   "participantId": "p.shah-jeet",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 27,
     "PTS": 5.5,
-    "ELO": 2286,
-    "GP": 8
+    "ELO": 2277,
+    "GP": 9
    },
    "person": {
-    "id": "p.ritvik-krishnan",
+    "id": "p.shah-jeet",
     "name": {
-     "full": "Ritvik Krishnan"
+     "full": "Shah Jeet"
     },
     "nationalities": [
      "IN"
@@ -486,45 +823,72 @@
    },
    "extra": {
     "performance": {
-     "rating": 2442,
+     "rating": 2315,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 16,
-   "participantId": "p.reyaansh-chakrabarty",
+   "rank": 28,
+   "participantId": "p.jagesia-daksh",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 28,
     "PTS": 5.5,
-    "ELO": 2266,
-    "GP": 8
+    "ELO": 2264,
+    "GP": 9
    },
    "person": {
-    "id": "p.reyaansh-chakrabarty",
+    "id": "p.jagesia-daksh",
     "name": {
-     "full": "Reyaansh Chakrabarty"
+     "full": "Jagesia Daksh"
     },
     "nationalities": [
-     "AU"
+     "IN"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2386,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 29,
+   "participantId": "p.nikita-filindash",
+   "participantType": "person",
+   "stats": {
+    "RANK": 29,
+    "PTS": 5.5,
+    "ELO": 2246,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.nikita-filindash",
+    "name": {
+     "full": "Nikita Filindash"
+    },
+    "nationalities": [
+     "CZ"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2460,
+     "rating": 2358,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 17,
+   "rank": 30,
    "participantId": "p.loek-van-der-hagen",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 30,
     "PTS": 5.5,
     "ELO": 2187,
     "GP": 9
@@ -548,47 +912,48 @@
    }
   },
   {
-   "rank": 18,
-   "participantId": "p.suleiman-akhmet",
+   "rank": 31,
+   "participantId": "p.liam-putnam.2008",
    "participantType": "person",
    "stats": {
-    "RANK": 18,
-    "PTS": 5.5,
-    "ELO": 2126,
-    "GP": 8
+    "RANK": 31,
+    "PTS": 5.0,
+    "ELO": 2510,
+    "GP": 9
    },
    "person": {
-    "id": "p.suleiman-akhmet",
+    "id": "p.liam-putnam.2008",
     "name": {
-     "full": "Suleiman Akhmet"
+     "full": "Liam Putnam"
     },
+    "birthDate": "2008",
     "nationalities": [
-     "KZ"
+     "US"
     ],
     "isCuban": false,
-    "title": "CM"
+    "title": "GM"
    },
    "extra": {
     "performance": {
-     "rating": 2518,
+     "rating": 2330,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 19,
-   "participantId": "p.raahul-v-s",
+   "rank": 32,
+   "participantId": "p.sahaj-grover",
    "participantType": "person",
    "stats": {
-    "RANK": 19,
+    "RANK": 32,
     "PTS": 5.0,
-    "ELO": 2423,
-    "GP": 8
+    "ELO": 2473,
+    "GP": 9
    },
    "person": {
-    "id": "p.raahul-v-s",
+    "id": "p.sahaj-grover",
     "name": {
-     "full": "Raahul V S"
+     "full": "Sahaj Grover"
     },
     "nationalities": [
      "IN"
@@ -598,105 +963,76 @@
    },
    "extra": {
     "performance": {
-     "rating": 2375,
+     "rating": 2247,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 20,
-   "participantId": "p.shyaam-nikhil-p",
+   "rank": 33,
+   "participantId": "p.ivo-maris",
    "participantType": "person",
    "stats": {
-    "RANK": 20,
+    "RANK": 33,
     "PTS": 5.0,
-    "ELO": 2386,
-    "GP": 8
+    "ELO": 2365,
+    "GP": 9
    },
    "person": {
-    "id": "p.shyaam-nikhil-p",
+    "id": "p.ivo-maris",
     "name": {
-     "full": "Shyaam Nikhil P"
+     "full": "Ivo Maris"
     },
     "nationalities": [
-     "IN"
+     "NL"
     ],
     "isCuban": false,
-    "title": "GM"
+    "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2345,
+     "rating": 2312,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 21,
-   "participantId": "p.alexander-khripachenko",
+   "rank": 34,
+   "participantId": "p.sasa-albers",
    "participantType": "person",
    "stats": {
-    "RANK": 21,
+    "RANK": 34,
     "PTS": 5.0,
-    "ELO": 2385,
-    "GP": 8
+    "ELO": 2341,
+    "GP": 9
    },
    "person": {
-    "id": "p.alexander-khripachenko",
+    "id": "p.sasa-albers",
     "name": {
-     "full": "Alexander Khripachenko"
+     "full": "Sasa Albers"
     },
     "nationalities": [
-     "XX"
+     "NL"
     ],
     "isCuban": false,
-    "title": "IM"
+    "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2341,
+     "rating": 2339,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 22,
-   "participantId": "p.amina-kairbekova.2006",
-   "participantType": "person",
-   "stats": {
-    "RANK": 22,
-    "PTS": 5.0,
-    "ELO": 2346,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.amina-kairbekova.2006",
-    "name": {
-     "full": "Amina Kairbekova"
-    },
-    "birthDate": "2006",
-    "nationalities": [
-     "KZ"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2360,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 23,
+   "rank": 35,
    "participantId": "p.machteld-van-foreest.2007",
    "participantType": "person",
    "stats": {
-    "RANK": 23,
+    "RANK": 35,
     "PTS": 5.0,
     "ELO": 2327,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.machteld-van-foreest.2007",
@@ -712,47 +1048,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2331,
+     "rating": 2300,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 24,
-   "participantId": "p.tommy-grooten",
-   "participantType": "person",
-   "stats": {
-    "RANK": 24,
-    "PTS": 5.0,
-    "ELO": 2306,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.tommy-grooten",
-    "name": {
-     "full": "Tommy Grooten"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2322,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 25,
+   "rank": 36,
    "participantId": "p.sascha-kurt",
    "participantType": "person",
    "stats": {
-    "RANK": 25,
+    "RANK": 36,
     "PTS": 5.0,
     "ELO": 2303,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.sascha-kurt",
@@ -767,20 +1076,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2380,
+     "rating": 2339,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 26,
+   "rank": 37,
+   "participantId": "p.wouter-terlouw",
+   "participantType": "person",
+   "stats": {
+    "RANK": 37,
+    "PTS": 5.0,
+    "ELO": 2294,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.wouter-terlouw",
+    "name": {
+     "full": "Wouter Terlouw"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2181,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 38,
    "participantId": "p.iren-lyutsinger.2009",
    "participantType": "person",
    "stats": {
-    "RANK": 26,
+    "RANK": 38,
     "PTS": 5.0,
     "ELO": 2264,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.iren-lyutsinger.2009",
@@ -796,17 +1133,73 @@
    },
    "extra": {
     "performance": {
-     "rating": 2485,
+     "rating": 2433,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 27,
+   "rank": 39,
+   "participantId": "p.qixiang-han",
+   "participantType": "person",
+   "stats": {
+    "RANK": 39,
+    "PTS": 5.0,
+    "ELO": 2252,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.qixiang-han",
+    "name": {
+     "full": "Qixiang Han"
+    },
+    "nationalities": [
+     "GB"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2304,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 40,
+   "participantId": "p.kan-nakahara",
+   "participantType": "person",
+   "stats": {
+    "RANK": 40,
+    "PTS": 5.0,
+    "ELO": 2249,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.kan-nakahara",
+    "name": {
+     "full": "Kan Nakahara"
+    },
+    "nationalities": [
+     "JP"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2271,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 41,
    "participantId": "p.dildarav-lishoy-gengis-paratazham",
    "participantType": "person",
    "stats": {
-    "RANK": 27,
+    "RANK": 41,
     "PTS": 5.0,
     "ELO": 2237,
     "GP": 8
@@ -830,71 +1223,152 @@
    }
   },
   {
-   "rank": 28,
-   "participantId": "p.liam-putnam.2008",
+   "rank": 42,
+   "participantId": "p.sreyas-payyappat",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
-    "PTS": 4.5,
-    "ELO": 2510,
-    "GP": 8
+    "RANK": 42,
+    "PTS": 5.0,
+    "ELO": 2204,
+    "GP": 9
    },
    "person": {
-    "id": "p.liam-putnam.2008",
+    "id": "p.sreyas-payyappat",
     "name": {
-     "full": "Liam Putnam"
+     "full": "Sreyas Payyappat"
     },
-    "birthDate": "2008",
     "nationalities": [
-     "US"
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2302,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 43,
+   "participantId": "p.mika-kleibeuker",
+   "participantType": "person",
+   "stats": {
+    "RANK": 43,
+    "PTS": 5.0,
+    "ELO": 2203,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.mika-kleibeuker",
+    "name": {
+     "full": "Mika Kleibeuker"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2345,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 44,
+   "participantId": "p.pratik-mulay",
+   "participantType": "person",
+   "stats": {
+    "RANK": 44,
+    "PTS": 5.0,
+    "ELO": 2132,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.pratik-mulay",
+    "name": {
+     "full": "Pratik Mulay"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2225,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 45,
+   "participantId": "p.raghav-pathak",
+   "participantType": "person",
+   "stats": {
+    "RANK": 45,
+    "PTS": 5.0,
+    "ELO": 2092,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.raghav-pathak",
+    "name": {
+     "full": "Raghav Pathak"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2268,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 46,
+   "participantId": "p.meylis-annaberdiyev",
+   "participantType": "person",
+   "stats": {
+    "RANK": 46,
+    "PTS": 4.5,
+    "ELO": 2424,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.meylis-annaberdiyev",
+    "name": {
+     "full": "Meylis Annaberdiyev"
+    },
+    "nationalities": [
+     "TM"
     ],
     "isCuban": false,
     "title": "GM"
    },
    "extra": {
     "performance": {
-     "rating": 2334,
+     "rating": 2185,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 29,
-   "participantId": "p.eelke-de-boer",
-   "participantType": "person",
-   "stats": {
-    "RANK": 29,
-    "PTS": 4.5,
-    "ELO": 2397,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.eelke-de-boer",
-    "name": {
-     "full": "Eelke De Boer"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "IM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2334,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 30,
+   "rank": 47,
    "participantId": "p.bram-ten-dam",
    "participantType": "person",
    "stats": {
-    "RANK": 30,
+    "RANK": 47,
     "PTS": 4.5,
     "ELO": 2366,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.bram-ten-dam",
@@ -909,48 +1383,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2303,
+     "rating": 2262,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 31,
-   "participantId": "p.ivo-maris",
-   "participantType": "person",
-   "stats": {
-    "RANK": 31,
-    "PTS": 4.5,
-    "ELO": 2365,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.ivo-maris",
-    "name": {
-     "full": "Ivo Maris"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2314,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 32,
+   "rank": 48,
    "participantId": "p.leandro-slagboom",
    "participantType": "person",
    "stats": {
-    "RANK": 32,
+    "RANK": 48,
     "PTS": 4.5,
     "ELO": 2354,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.leandro-slagboom",
@@ -965,25 +1411,25 @@
    },
    "extra": {
     "performance": {
-     "rating": 2346,
+     "rating": 2297,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 33,
-   "participantId": "p.sasa-albers",
+   "rank": 49,
+   "participantId": "p.kobe-smeets",
    "participantType": "person",
    "stats": {
-    "RANK": 33,
+    "RANK": 49,
     "PTS": 4.5,
-    "ELO": 2341,
-    "GP": 8
+    "ELO": 2332,
+    "GP": 9
    },
    "person": {
-    "id": "p.sasa-albers",
+    "id": "p.kobe-smeets",
     "name": {
-     "full": "Sasa Albers"
+     "full": "Kobe Smeets"
     },
     "nationalities": [
      "NL"
@@ -993,76 +1439,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2350,
+     "rating": 2237,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 34,
-   "participantId": "p.onno-elgersma",
-   "participantType": "person",
-   "stats": {
-    "RANK": 34,
-    "PTS": 4.5,
-    "ELO": 2325,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.onno-elgersma",
-    "name": {
-     "full": "Onno Elgersma"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2294,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 35,
-   "participantId": "p.bagwe-gaurang",
-   "participantType": "person",
-   "stats": {
-    "RANK": 35,
-    "PTS": 4.5,
-    "ELO": 2317,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.bagwe-gaurang",
-    "name": {
-     "full": "Bagwe Gaurang"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2305,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 36,
+   "rank": 50,
    "participantId": "p.david-madularea",
    "participantType": "person",
    "stats": {
-    "RANK": 36,
+    "RANK": 50,
     "PTS": 4.5,
     "ELO": 2313,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.david-madularea",
@@ -1077,46 +1467,17 @@
    },
    "extra": {
     "performance": {
-     "rating": 2226,
+     "rating": 2192,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 37,
-   "participantId": "p.olga-dm-karmanova.2007",
-   "participantType": "person",
-   "stats": {
-    "RANK": 37,
-    "PTS": 4.5,
-    "ELO": 2312,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.olga-dm-karmanova.2007",
-    "name": {
-     "full": "Olga Dm. Karmanova"
-    },
-    "birthDate": "2007",
-    "nationalities": [
-     "XX"
-    ],
-    "isCuban": false,
-    "title": "WGM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2359,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 38,
+   "rank": 51,
    "participantId": "p.milan-mostertman",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 51,
     "PTS": 4.5,
     "ELO": 2309,
     "GP": 9
@@ -1140,39 +1501,11 @@
    }
   },
   {
-   "rank": 39,
-   "participantId": "p.shah-jeet",
-   "participantType": "person",
-   "stats": {
-    "RANK": 39,
-    "PTS": 4.5,
-    "ELO": 2277,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.shah-jeet",
-    "name": {
-     "full": "Shah Jeet"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2262,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 40,
+   "rank": 52,
    "participantId": "p.alexander-kitze",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 52,
     "PTS": 4.5,
     "ELO": 2266,
     "GP": 8
@@ -1196,41 +1529,14 @@
    }
   },
   {
-   "rank": 41,
-   "participantId": "p.jagesia-daksh",
-   "participantType": "person",
-   "stats": {
-    "RANK": 41,
-    "PTS": 4.5,
-    "ELO": 2264,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.jagesia-daksh",
-    "name": {
-     "full": "Jagesia Daksh"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2348,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 42,
+   "rank": 53,
    "participantId": "p.boyd-leenen",
    "participantType": "person",
    "stats": {
-    "RANK": 42,
+    "RANK": 53,
     "PTS": 4.5,
     "ELO": 2255,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.boyd-leenen",
@@ -1245,104 +1551,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2242,
+     "rating": 2218,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 43,
-   "participantId": "p.qixiang-han",
+   "rank": 54,
+   "participantId": "p.stefan-moisei-vieira-lima",
    "participantType": "person",
    "stats": {
-    "RANK": 43,
+    "RANK": 54,
     "PTS": 4.5,
-    "ELO": 2252,
-    "GP": 8
+    "ELO": 2247,
+    "GP": 9
    },
    "person": {
-    "id": "p.qixiang-han",
+    "id": "p.stefan-moisei-vieira-lima",
     "name": {
-     "full": "Qixiang Han"
+     "full": "Stefan Moisei VIeira Lima"
     },
     "nationalities": [
-     "GB"
+     "BR"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2273,
+     "rating": 2183,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 44,
-   "participantId": "p.kan-nakahara",
-   "participantType": "person",
-   "stats": {
-    "RANK": 44,
-    "PTS": 4.5,
-    "ELO": 2249,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.kan-nakahara",
-    "name": {
-     "full": "Kan Nakahara"
-    },
-    "nationalities": [
-     "JP"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2254,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 45,
-   "participantId": "p.nikita-filindash",
-   "participantType": "person",
-   "stats": {
-    "RANK": 45,
-    "PTS": 4.5,
-    "ELO": 2246,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.nikita-filindash",
-    "name": {
-     "full": "Nikita Filindash"
-    },
-    "nationalities": [
-     "CZ"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2311,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 46,
+   "rank": 55,
    "participantId": "p.davit-tatvidze",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 55,
     "PTS": 4.5,
     "ELO": 2244,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.davit-tatvidze",
@@ -1356,25 +1606,25 @@
    },
    "extra": {
     "performance": {
-     "rating": 2280,
+     "rating": 2245,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 47,
-   "participantId": "p.sreyas-payyappat",
+   "rank": 56,
+   "participantId": "p.nagarkatte-vedant",
    "participantType": "person",
    "stats": {
-    "RANK": 47,
+    "RANK": 56,
     "PTS": 4.5,
-    "ELO": 2204,
-    "GP": 8
+    "ELO": 2241,
+    "GP": 9
    },
    "person": {
-    "id": "p.sreyas-payyappat",
+    "id": "p.nagarkatte-vedant",
     "name": {
-     "full": "Sreyas Payyappat"
+     "full": "Nagarkatte Vedant"
     },
     "nationalities": [
      "IN"
@@ -1384,47 +1634,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2291,
+     "rating": 2282,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 48,
-   "participantId": "p.mika-kleibeuker",
+   "rank": 57,
+   "participantId": "p.kenneth-hobson",
    "participantType": "person",
    "stats": {
-    "RANK": 48,
+    "RANK": 57,
     "PTS": 4.5,
-    "ELO": 2203,
-    "GP": 8
+    "ELO": 2237,
+    "GP": 9
    },
    "person": {
-    "id": "p.mika-kleibeuker",
+    "id": "p.kenneth-hobson",
     "name": {
-     "full": "Mika Kleibeuker"
+     "full": "Kenneth Hobson"
     },
     "nationalities": [
-     "NL"
+     "GB"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2352,
+     "rating": 2240,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 49,
+   "rank": 58,
    "participantId": "p.philippe-krylov",
    "participantType": "person",
    "stats": {
-    "RANK": 49,
+    "RANK": 58,
     "PTS": 4.5,
     "ELO": 2184,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.philippe-krylov",
@@ -1438,20 +1689,47 @@
    },
    "extra": {
     "performance": {
-     "rating": 2263,
+     "rating": 2232,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 50,
+   "rank": 59,
+   "participantId": "p.ethan-chua",
+   "participantType": "person",
+   "stats": {
+    "RANK": 59,
+    "PTS": 4.5,
+    "ELO": 2163,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.ethan-chua",
+    "name": {
+     "full": "Ethan Chua"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2282,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 60,
    "participantId": "p.efe-aynaoglu",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 60,
     "PTS": 4.5,
     "ELO": 2134,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.efe-aynaoglu",
@@ -1466,48 +1744,101 @@
    },
    "extra": {
     "performance": {
-     "rating": 2314,
+     "rating": 2276,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 51,
-   "participantId": "p.sahaj-grover",
+   "rank": 61,
+   "participantId": "p.jasper-zwirs",
    "participantType": "person",
    "stats": {
-    "RANK": 51,
-    "PTS": 4.0,
-    "ELO": 2473,
-    "GP": 8
+    "RANK": 61,
+    "PTS": 4.5,
+    "ELO": 2130,
+    "GP": 9
    },
    "person": {
-    "id": "p.sahaj-grover",
+    "id": "p.jasper-zwirs",
     "name": {
-     "full": "Sahaj Grover"
+     "full": "Jasper Zwirs"
     },
     "nationalities": [
-     "IN"
+     "NL"
     ],
-    "isCuban": false,
-    "title": "GM"
+    "isCuban": false
    },
    "extra": {
     "performance": {
-     "rating": 2204,
+     "rating": 2256,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 52,
+   "rank": 62,
+   "participantId": "p.alex-z-xu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 62,
+    "PTS": 4.5,
+    "ELO": 2103,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.alex-z-xu",
+    "name": {
+     "full": "Alex Z Xu"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2322,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 63,
+   "participantId": "p.matei-govoreanu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 63,
+    "PTS": 4.5,
+    "ELO": 2071,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.matei-govoreanu",
+    "name": {
+     "full": "Matei Govoreanu"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2192,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 64,
    "participantId": "p.ege-tuna-oktem",
    "participantType": "person",
    "stats": {
-    "RANK": 52,
+    "RANK": 64,
     "PTS": 4.0,
     "ELO": 2344,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.ege-tuna-oktem",
@@ -1528,19 +1859,47 @@
    }
   },
   {
-   "rank": 53,
-   "participantId": "p.wouter-terlouw",
+   "rank": 65,
+   "participantId": "p.jan-murawski",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 65,
     "PTS": 4.0,
-    "ELO": 2294,
-    "GP": 8
+    "ELO": 2320,
+    "GP": 9
    },
    "person": {
-    "id": "p.wouter-terlouw",
+    "id": "p.jan-murawski",
     "name": {
-     "full": "Wouter Terlouw"
+     "full": "Jan Murawski"
+    },
+    "nationalities": [
+     "GB"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2090,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 66,
+   "participantId": "p.colin-stolwijk",
+   "participantType": "person",
+   "stats": {
+    "RANK": 66,
+    "PTS": 4.0,
+    "ELO": 2312,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.colin-stolwijk",
+    "name": {
+     "full": "Colin Stolwijk"
     },
     "nationalities": [
      "NL"
@@ -1550,76 +1909,103 @@
    },
    "extra": {
     "performance": {
-     "rating": 2144,
+     "rating": 2215,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 54,
-   "participantId": "p.stefan-moisei-vieira-lima",
+   "rank": 67,
+   "participantId": "p.gachatur-kazarjan",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 67,
     "PTS": 4.0,
-    "ELO": 2247,
-    "GP": 8
+    "ELO": 2305,
+    "GP": 9
    },
    "person": {
-    "id": "p.stefan-moisei-vieira-lima",
+    "id": "p.gachatur-kazarjan",
     "name": {
-     "full": "Stefan Moisei VIeira Lima"
+     "full": "Gachatur Kazarjan"
     },
     "nationalities": [
-     "BR"
+     "NL"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2193,
+     "rating": 2113,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 55,
-   "participantId": "p.nagarkatte-vedant",
+   "rank": 68,
+   "participantId": "p.mees-van-batenburg",
    "participantType": "person",
    "stats": {
-    "RANK": 55,
+    "RANK": 68,
     "PTS": 4.0,
-    "ELO": 2241,
-    "GP": 8
+    "ELO": 2300,
+    "GP": 9
    },
    "person": {
-    "id": "p.nagarkatte-vedant",
+    "id": "p.mees-van-batenburg",
     "name": {
-     "full": "Nagarkatte Vedant"
+     "full": "Mees Van Batenburg"
     },
     "nationalities": [
-     "IN"
+     "NL"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
     "performance": {
-     "rating": 2291,
+     "rating": 2136,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 56,
+   "rank": 69,
+   "participantId": "p.harvey-hanchen-zhu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 69,
+    "PTS": 4.0,
+    "ELO": 2229,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.harvey-hanchen-zhu",
+    "name": {
+     "full": "Harvey (Hanchen) Zhu"
+    },
+    "nationalities": [
+     "AU"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2188,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 70,
    "participantId": "p.rik-van-rootselaar",
    "participantType": "person",
    "stats": {
-    "RANK": 56,
+    "RANK": 70,
     "PTS": 4.0,
     "ELO": 2224,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.rik-van-rootselaar",
@@ -1633,20 +2019,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2218,
+     "rating": 2161,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 57,
+   "rank": 71,
+   "participantId": "p.achyuth-aravindhan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 71,
+    "PTS": 4.0,
+    "ELO": 2207,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.achyuth-aravindhan",
+    "name": {
+     "full": "Achyuth Aravindhan"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2107,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 72,
    "participantId": "p.fabian-mueller",
    "participantType": "person",
    "stats": {
-    "RANK": 57,
+    "RANK": 72,
     "PTS": 4.0,
     "ELO": 2204,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.fabian-mueller",
@@ -1661,53 +2075,135 @@
    },
    "extra": {
     "performance": {
-     "rating": 2299,
+     "rating": 2275,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 58,
-   "participantId": "p.pratik-mulay",
+   "rank": 73,
+   "participantId": "p.dylan-edwardss",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 73,
     "PTS": 4.0,
-    "ELO": 2132,
+    "ELO": 2160,
     "GP": 8
    },
    "person": {
-    "id": "p.pratik-mulay",
+    "id": "p.dylan-edwardss",
     "name": {
-     "full": "Pratik Mulay"
+     "full": "Dylan Edwardss"
     },
     "nationalities": [
-     "IN"
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2205,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 74,
+   "participantId": "p.denis-k-dupuis",
+   "participantType": "person",
+   "stats": {
+    "RANK": 74,
+    "PTS": 4.0,
+    "ELO": 2157,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.denis-k-dupuis",
+    "name": {
+     "full": "Denis K Dupuis"
+    },
+    "nationalities": [
+     "GB"
     ],
     "isCuban": false,
     "title": "CM"
    },
    "extra": {
     "performance": {
-     "rating": 2225,
+     "rating": 2164,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 59,
-   "participantId": "p.alex-z-xu",
+   "rank": 75,
+   "participantId": "p.neeraj-harish",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 75,
     "PTS": 4.0,
-    "ELO": 2103,
-    "GP": 8
+    "ELO": 2138,
+    "GP": 9
    },
    "person": {
-    "id": "p.alex-z-xu",
+    "id": "p.neeraj-harish",
     "name": {
-     "full": "Alex Z Xu"
+     "full": "Neeraj Harish"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2233,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 76,
+   "participantId": "p.khoi-nguyen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 76,
+    "PTS": 4.0,
+    "ELO": 2128,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.khoi-nguyen",
+    "name": {
+     "full": "Khoi Nguyen"
+    },
+    "nationalities": [
+     "BE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2156,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 77,
+   "participantId": "p.tycho-bruggink",
+   "participantType": "person",
+   "stats": {
+    "RANK": 77,
+    "PTS": 4.0,
+    "ELO": 2127,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.tycho-bruggink",
+    "name": {
+     "full": "Tycho Bruggink"
     },
     "nationalities": [
      "NL"
@@ -1716,47 +2212,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2332,
+     "rating": 2240,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 60,
-   "participantId": "p.raghav-pathak",
+   "rank": 78,
+   "participantId": "p.ilhami-goktug-ozen",
    "participantType": "person",
    "stats": {
-    "RANK": 60,
+    "RANK": 78,
     "PTS": 4.0,
-    "ELO": 2092,
-    "GP": 8
+    "ELO": 2105,
+    "GP": 9
    },
    "person": {
-    "id": "p.raghav-pathak",
+    "id": "p.ilhami-goktug-ozen",
     "name": {
-     "full": "Raghav Pathak"
+     "full": "Ilhami Goktug Ozen"
     },
     "nationalities": [
-     "NL"
+     "TR"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "CM"
    },
    "extra": {
     "performance": {
-     "rating": 2225,
+     "rating": 2172,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 61,
+   "rank": 79,
    "participantId": "p.harjith-rajbharath",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 79,
     "PTS": 4.0,
     "ELO": 2092,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.harjith-rajbharath",
@@ -1770,45 +2267,17 @@
    },
    "extra": {
     "performance": {
-     "rating": 2205,
+     "rating": 2172,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 62,
-   "participantId": "p.meylis-annaberdiyev",
-   "participantType": "person",
-   "stats": {
-    "RANK": 62,
-    "PTS": 3.5,
-    "ELO": 2424,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.meylis-annaberdiyev",
-    "name": {
-     "full": "Meylis Annaberdiyev"
-    },
-    "nationalities": [
-     "TM"
-    ],
-    "isCuban": false,
-    "title": "GM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2150,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 63,
+   "rank": 80,
    "participantId": "p.robert-stein",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 80,
     "PTS": 3.5,
     "ELO": 2391,
     "GP": 7
@@ -1832,154 +2301,14 @@
    }
   },
   {
-   "rank": 64,
-   "participantId": "p.kobe-smeets",
-   "participantType": "person",
-   "stats": {
-    "RANK": 64,
-    "PTS": 3.5,
-    "ELO": 2332,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.kobe-smeets",
-    "name": {
-     "full": "Kobe Smeets"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2206,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 65,
-   "participantId": "p.jan-murawski",
-   "participantType": "person",
-   "stats": {
-    "RANK": 65,
-    "PTS": 3.5,
-    "ELO": 2320,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.jan-murawski",
-    "name": {
-     "full": "Jan Murawski"
-    },
-    "nationalities": [
-     "GB"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2087,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 66,
-   "participantId": "p.colin-stolwijk",
-   "participantType": "person",
-   "stats": {
-    "RANK": 66,
-    "PTS": 3.5,
-    "ELO": 2312,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.colin-stolwijk",
-    "name": {
-     "full": "Colin Stolwijk"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2227,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 67,
-   "participantId": "p.gachatur-kazarjan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 67,
-    "PTS": 3.5,
-    "ELO": 2305,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.gachatur-kazarjan",
-    "name": {
-     "full": "Gachatur Kazarjan"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2115,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 68,
-   "participantId": "p.mees-van-batenburg",
-   "participantType": "person",
-   "stats": {
-    "RANK": 68,
-    "PTS": 3.5,
-    "ELO": 2300,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.mees-van-batenburg",
-    "name": {
-     "full": "Mees Van Batenburg"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2142,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 69,
+   "rank": 81,
    "participantId": "p.ilias-roinos",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 81,
     "PTS": 3.5,
     "ELO": 2259,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.ilias-roinos",
@@ -1993,75 +2322,47 @@
    },
    "extra": {
     "performance": {
-     "rating": 2236,
+     "rating": 2182,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 70,
-   "participantId": "p.kenneth-hobson",
+   "rank": 82,
+   "participantId": "p.selwin-keuning",
    "participantType": "person",
    "stats": {
-    "RANK": 70,
+    "RANK": 82,
     "PTS": 3.5,
-    "ELO": 2237,
-    "GP": 8
+    "ELO": 2219,
+    "GP": 9
    },
    "person": {
-    "id": "p.kenneth-hobson",
+    "id": "p.selwin-keuning",
     "name": {
-     "full": "Kenneth Hobson"
+     "full": "Selwin Keuning"
     },
     "nationalities": [
-     "GB"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2211,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 71,
-   "participantId": "p.harvey-hanchen-zhu",
-   "participantType": "person",
-   "stats": {
-    "RANK": 71,
-    "PTS": 3.5,
-    "ELO": 2229,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.harvey-hanchen-zhu",
-    "name": {
-     "full": "Harvey (Hanchen) Zhu"
-    },
-    "nationalities": [
-     "AU"
+     "NL"
     ],
     "isCuban": false
    },
    "extra": {
     "performance": {
-     "rating": 2201,
+     "rating": 2126,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 72,
+   "rank": 83,
    "participantId": "p.jouke-bakker",
    "participantType": "person",
    "stats": {
-    "RANK": 72,
+    "RANK": 83,
     "PTS": 3.5,
     "ELO": 2211,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.jouke-bakker",
@@ -2075,403 +2376,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2162,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 73,
-   "participantId": "p.achyuth-aravindhan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 73,
-    "PTS": 3.5,
-    "ELO": 2207,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.achyuth-aravindhan",
-    "name": {
-     "full": "Achyuth Aravindhan"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2112,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 74,
-   "participantId": "p.ethan-chua",
-   "participantType": "person",
-   "stats": {
-    "RANK": 74,
-    "PTS": 3.5,
-    "ELO": 2163,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.ethan-chua",
-    "name": {
-     "full": "Ethan Chua"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2264,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 75,
-   "participantId": "p.dylan-edwardss",
-   "participantType": "person",
-   "stats": {
-    "RANK": 75,
-    "PTS": 3.5,
-    "ELO": 2160,
-    "GP": 7
-   },
-   "person": {
-    "id": "p.dylan-edwardss",
-    "name": {
-     "full": "Dylan Edwardss"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2188,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 76,
-   "participantId": "p.denis-k-dupuis",
-   "participantType": "person",
-   "stats": {
-    "RANK": 76,
-    "PTS": 3.5,
-    "ELO": 2157,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.denis-k-dupuis",
-    "name": {
-     "full": "Denis K Dupuis"
-    },
-    "nationalities": [
-     "GB"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2150,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 77,
-   "participantId": "p.neeraj-harish",
-   "participantType": "person",
-   "stats": {
-    "RANK": 77,
-    "PTS": 3.5,
-    "ELO": 2138,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.neeraj-harish",
-    "name": {
-     "full": "Neeraj Harish"
-    },
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2230,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 78,
-   "participantId": "p.jasper-zwirs",
-   "participantType": "person",
-   "stats": {
-    "RANK": 78,
-    "PTS": 3.5,
-    "ELO": 2130,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.jasper-zwirs",
-    "name": {
-     "full": "Jasper Zwirs"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2203,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 79,
-   "participantId": "p.khoi-nguyen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 79,
-    "PTS": 3.5,
-    "ELO": 2128,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.khoi-nguyen",
-    "name": {
-     "full": "Khoi Nguyen"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2144,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 80,
-   "participantId": "p.noah-bevis",
-   "participantType": "person",
-   "stats": {
-    "RANK": 80,
-    "PTS": 3.5,
-    "ELO": 2127,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.noah-bevis",
-    "name": {
-     "full": "Noah Bevis"
-    },
-    "nationalities": [
-     "GB"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2244,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 81,
-   "participantId": "p.tycho-bruggink",
-   "participantType": "person",
-   "stats": {
-    "RANK": 81,
-    "PTS": 3.5,
-    "ELO": 2127,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.tycho-bruggink",
-    "name": {
-     "full": "Tycho Bruggink"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2247,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 82,
-   "participantId": "p.vasu-sanjay",
-   "participantType": "person",
-   "stats": {
-    "RANK": 82,
-    "PTS": 3.5,
-    "ELO": 2127,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.vasu-sanjay",
-    "name": {
-     "full": "Vasu Sanjay"
-    },
-    "nationalities": [
-     "SG"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2282,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 83,
-   "participantId": "p.lode-de-jong",
-   "participantType": "person",
-   "stats": {
-    "RANK": 83,
-    "PTS": 3.5,
-    "ELO": 2112,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.lode-de-jong",
-    "name": {
-     "full": "Lode De Jong"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2183,
+     "rating": 2110,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 84,
-   "participantId": "p.ilhami-goktug-ozen",
+   "participantId": "p.darshan-g",
    "participantType": "person",
    "stats": {
     "RANK": 84,
     "PTS": 3.5,
-    "ELO": 2105,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.ilhami-goktug-ozen",
-    "name": {
-     "full": "Ilhami Goktug Ozen"
-    },
-    "nationalities": [
-     "TR"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2173,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 85,
-   "participantId": "p.miransh-purven-vyas",
-   "participantType": "person",
-   "stats": {
-    "RANK": 85,
-    "PTS": 3.5,
-    "ELO": 2083,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.miransh-purven-vyas",
-    "name": {
-     "full": "Miransh Purven Vyas"
-    },
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2168,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 86,
-   "participantId": "p.matei-govoreanu",
-   "participantType": "person",
-   "stats": {
-    "RANK": 86,
-    "PTS": 3.5,
-    "ELO": 2071,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.matei-govoreanu",
-    "name": {
-     "full": "Matei Govoreanu"
-    },
-    "nationalities": [
-     "BE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2147,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 87,
-   "participantId": "p.darshan-g",
-   "participantType": "person",
-   "stats": {
-    "RANK": 87,
-    "PTS": 3.0,
     "ELO": 2208,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.darshan-g",
@@ -2486,20 +2404,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2085,
+     "rating": 2074,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 88,
+   "rank": 85,
    "participantId": "p.roger-labruyere",
    "participantType": "person",
    "stats": {
-    "RANK": 88,
-    "PTS": 3.0,
+    "RANK": 85,
+    "PTS": 3.5,
     "ELO": 2207,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.roger-labruyere",
@@ -2514,20 +2432,48 @@
    },
    "extra": {
     "performance": {
-     "rating": 2186,
+     "rating": 2180,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 89,
+   "rank": 86,
+   "participantId": "p.safin-safarullakhan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 86,
+    "PTS": 3.5,
+    "ELO": 2171,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.safin-safarullakhan",
+    "name": {
+     "full": "Safin Safarullakhan"
+    },
+    "nationalities": [
+     "AE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2079,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 87,
    "participantId": "p.joran-donkers",
    "participantType": "person",
    "stats": {
-    "RANK": 89,
-    "PTS": 3.0,
+    "RANK": 87,
+    "PTS": 3.5,
     "ELO": 2165,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.joran-donkers",
@@ -2541,7 +2487,62 @@
    },
    "extra": {
     "performance": {
-     "rating": 2029,
+     "rating": 2031,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 88,
+   "participantId": "p.guido-van-hesselingen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 88,
+    "PTS": 3.5,
+    "ELO": 2160,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.guido-van-hesselingen",
+    "name": {
+     "full": "Guido Van Hesselingen"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2126,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 89,
+   "participantId": "p.samarth-rajesh-ragavan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 89,
+    "PTS": 3.5,
+    "ELO": 2158,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.samarth-rajesh-ragavan",
+    "name": {
+     "full": "Samarth Rajesh Ragavan"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2128,
      "isUncertain": false
     }
    }
@@ -2552,9 +2553,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 90,
-    "PTS": 3.0,
+    "PTS": 3.5,
     "ELO": 2158,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.lachlan-wang",
@@ -2568,17 +2569,290 @@
    },
    "extra": {
     "performance": {
-     "rating": 2143,
+     "rating": 2148,
      "isUncertain": false
     }
    }
   },
   {
    "rank": 91,
-   "participantId": "p.alex-moreto-quintana",
+   "participantId": "p.gada-om",
    "participantType": "person",
    "stats": {
     "RANK": 91,
+    "PTS": 3.5,
+    "ELO": 2135,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.gada-om",
+    "name": {
+     "full": "Gada Om"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2169,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 92,
+   "participantId": "p.noah-bevis",
+   "participantType": "person",
+   "stats": {
+    "RANK": 92,
+    "PTS": 3.5,
+    "ELO": 2127,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.noah-bevis",
+    "name": {
+     "full": "Noah Bevis"
+    },
+    "nationalities": [
+     "GB"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2202,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 93,
+   "participantId": "p.vasu-sanjay",
+   "participantType": "person",
+   "stats": {
+    "RANK": 93,
+    "PTS": 3.5,
+    "ELO": 2127,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.vasu-sanjay",
+    "name": {
+     "full": "Vasu Sanjay"
+    },
+    "nationalities": [
+     "SG"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2256,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 94,
+   "participantId": "p.lode-de-jong",
+   "participantType": "person",
+   "stats": {
+    "RANK": 94,
+    "PTS": 3.5,
+    "ELO": 2112,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.lode-de-jong",
+    "name": {
+     "full": "Lode De Jong"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2158,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 95,
+   "participantId": "p.daksh-jain",
+   "participantType": "person",
+   "stats": {
+    "RANK": 95,
+    "PTS": 3.5,
+    "ELO": 2098,
+    "GP": 8
+   },
+   "person": {
+    "id": "p.daksh-jain",
+    "name": {
+     "full": "Daksh Jain"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2144,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 96,
+   "participantId": "p.miransh-purven-vyas",
+   "participantType": "person",
+   "stats": {
+    "RANK": 96,
+    "PTS": 3.5,
+    "ELO": 2083,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.miransh-purven-vyas",
+    "name": {
+     "full": "Miransh Purven Vyas"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2125,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 97,
+   "participantId": "p.nauanova-zhaniya",
+   "participantType": "person",
+   "stats": {
+    "RANK": 97,
+    "PTS": 3.5,
+    "ELO": 2076,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.nauanova-zhaniya",
+    "name": {
+     "full": "Nauanova Zhaniya"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2076,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 98,
+   "participantId": "p.anthony-fikh",
+   "participantType": "person",
+   "stats": {
+    "RANK": 98,
+    "PTS": 3.5,
+    "ELO": 2015,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.anthony-fikh",
+    "name": {
+     "full": "Anthony Fikh"
+    },
+    "nationalities": [
+     "AU"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "performance": {
+     "rating": 2119,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 99,
+   "participantId": "p.joel-van-der-werf",
+   "participantType": "person",
+   "stats": {
+    "RANK": 99,
+    "PTS": 3.0,
+    "ELO": 2144,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.joel-van-der-werf",
+    "name": {
+     "full": "Joel Van der Werf"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2026,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 100,
+   "participantId": "p.tom-van-t-hoff",
+   "participantType": "person",
+   "stats": {
+    "RANK": 100,
+    "PTS": 3.0,
+    "ELO": 2130,
+    "GP": 9
+   },
+   "person": {
+    "id": "p.tom-van-t-hoff",
+    "name": {
+     "full": "Tom Van 't Hoff"
+    },
+    "nationalities": [
+     "NL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "performance": {
+     "rating": 2044,
+     "isUncertain": false
+    }
+   }
+  },
+  {
+   "rank": 101,
+   "participantId": "p.alex-moreto-quintana",
+   "participantType": "person",
+   "stats": {
+    "RANK": 101,
     "PTS": 3.0,
     "ELO": 2119,
     "GP": 8
@@ -2601,41 +2875,14 @@
    }
   },
   {
-   "rank": 92,
-   "participantId": "p.daksh-jain",
-   "participantType": "person",
-   "stats": {
-    "RANK": 92,
-    "PTS": 3.0,
-    "ELO": 2098,
-    "GP": 7
-   },
-   "person": {
-    "id": "p.daksh-jain",
-    "name": {
-     "full": "Daksh Jain"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2153,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 93,
+   "rank": 102,
    "participantId": "p.xiheng-zhang",
    "participantType": "person",
    "stats": {
-    "RANK": 93,
+    "RANK": 102,
     "PTS": 3.0,
     "ELO": 2085,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.xiheng-zhang",
@@ -2649,45 +2896,45 @@
    },
    "extra": {
     "performance": {
-     "rating": 2071,
+     "rating": 2039,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 94,
-   "participantId": "p.nauanova-zhaniya",
+   "rank": 103,
+   "participantId": "p.hrdya-dinanath",
    "participantType": "person",
    "stats": {
-    "RANK": 94,
+    "RANK": 103,
     "PTS": 3.0,
-    "ELO": 2076,
+    "ELO": 2077,
     "GP": 8
    },
    "person": {
-    "id": "p.nauanova-zhaniya",
+    "id": "p.hrdya-dinanath",
     "name": {
-     "full": "Nauanova Zhaniya"
+     "full": "Hrdya Dinanath"
     },
     "nationalities": [
-     "KZ"
+     "NL"
     ],
     "isCuban": false,
-    "title": "WFM"
+    "title": "CM"
    },
    "extra": {
     "performance": {
-     "rating": 2068,
+     "rating": 2085,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 95,
+   "rank": 104,
    "participantId": "p.luka-vaupot",
    "participantType": "person",
    "stats": {
-    "RANK": 95,
+    "RANK": 104,
     "PTS": 3.0,
     "ELO": 2073,
     "GP": 7
@@ -2711,97 +2958,14 @@
    }
   },
   {
-   "rank": 96,
-   "participantId": "p.anthony-fikh",
-   "participantType": "person",
-   "stats": {
-    "RANK": 96,
-    "PTS": 3.0,
-    "ELO": 2015,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.anthony-fikh",
-    "name": {
-     "full": "Anthony Fikh"
-    },
-    "nationalities": [
-     "AU"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2110,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 97,
-   "participantId": "p.selwin-keuning",
-   "participantType": "person",
-   "stats": {
-    "RANK": 97,
-    "PTS": 2.5,
-    "ELO": 2219,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.selwin-keuning",
-    "name": {
-     "full": "Selwin Keuning"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2081,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 98,
-   "participantId": "p.safin-safarullakhan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 98,
-    "PTS": 2.5,
-    "ELO": 2171,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.safin-safarullakhan",
-    "name": {
-     "full": "Safin Safarullakhan"
-    },
-    "nationalities": [
-     "AE"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2079,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 99,
+   "rank": 105,
    "participantId": "p.polle-van-arendonk",
    "participantType": "person",
    "stats": {
-    "RANK": 99,
+    "RANK": 105,
     "PTS": 2.5,
     "ELO": 2160,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.polle-van-arendonk",
@@ -2815,75 +2979,20 @@
    },
    "extra": {
     "performance": {
-     "rating": 2094,
+     "rating": 2058,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 100,
-   "participantId": "p.guido-van-hesselingen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 100,
-    "PTS": 2.5,
-    "ELO": 2160,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.guido-van-hesselingen",
-    "name": {
-     "full": "Guido Van Hesselingen"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "performance": {
-     "rating": 2071,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 101,
-   "participantId": "p.samarth-rajesh-ragavan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 101,
-    "PTS": 2.5,
-    "ELO": 2158,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.samarth-rajesh-ragavan",
-    "name": {
-     "full": "Samarth Rajesh Ragavan"
-    },
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2090,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 102,
+   "rank": 106,
    "participantId": "p.anastasios-koukas",
    "participantType": "person",
    "stats": {
-    "RANK": 102,
+    "RANK": 106,
     "PTS": 2.5,
     "ELO": 2157,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.anastasios-koukas",
@@ -2897,102 +3006,47 @@
    },
    "extra": {
     "performance": {
-     "rating": 2123,
+     "rating": 2087,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 103,
-   "participantId": "p.gada-om",
+   "rank": 107,
+   "participantId": "p.thomas-van-veelen",
    "participantType": "person",
    "stats": {
-    "RANK": 103,
+    "RANK": 107,
     "PTS": 2.5,
-    "ELO": 2135,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.gada-om",
-    "name": {
-     "full": "Gada Om"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2119,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 104,
-   "participantId": "p.tom-van-t-hoff",
-   "participantType": "person",
-   "stats": {
-    "RANK": 104,
-    "PTS": 2.5,
-    "ELO": 2130,
-    "GP": 9
-   },
-   "person": {
-    "id": "p.tom-van-t-hoff",
-    "name": {
-     "full": "Tom Van 't Hoff"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 2003,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 105,
-   "participantId": "p.hrdya-dinanath",
-   "participantType": "person",
-   "stats": {
-    "RANK": 105,
-    "PTS": 2.5,
-    "ELO": 2077,
+    "ELO": 2105,
     "GP": 7
    },
    "person": {
-    "id": "p.hrdya-dinanath",
+    "id": "p.thomas-van-veelen",
     "name": {
-     "full": "Hrdya Dinanath"
+     "full": "Thomas Van Veelen"
     },
     "nationalities": [
      "NL"
     ],
-    "isCuban": false,
-    "title": "CM"
+    "isCuban": false
    },
    "extra": {
     "performance": {
-     "rating": 2081,
+     "rating": 2005,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 106,
+   "rank": 108,
    "participantId": "p.qixuan-han",
    "participantType": "person",
    "stats": {
-    "RANK": 106,
+    "RANK": 108,
     "PTS": 2.5,
     "ELO": 2022,
-    "GP": 8
+    "GP": 9
    },
    "person": {
     "id": "p.qixuan-han",
@@ -3006,17 +3060,17 @@
    },
    "extra": {
     "performance": {
-     "rating": 2042,
+     "rating": 2015,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 107,
+   "rank": 109,
    "participantId": "p.alan-bakija",
    "participantType": "person",
    "stats": {
-    "RANK": 107,
+    "RANK": 109,
     "PTS": 2.0,
     "ELO": 2176,
     "GP": 7
@@ -3039,41 +3093,14 @@
    }
   },
   {
-   "rank": 108,
-   "participantId": "p.joel-van-der-werf",
-   "participantType": "person",
-   "stats": {
-    "RANK": 108,
-    "PTS": 2.0,
-    "ELO": 2144,
-    "GP": 8
-   },
-   "person": {
-    "id": "p.joel-van-der-werf",
-    "name": {
-     "full": "Joel Van der Werf"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 1963,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 109,
+   "rank": 110,
    "participantId": "p.yi-rui-ray-tan",
    "participantType": "person",
    "stats": {
-    "RANK": 109,
+    "RANK": 110,
     "PTS": 1.5,
     "ELO": 2155,
-    "GP": 7
+    "GP": 8
    },
    "person": {
     "id": "p.yi-rui-ray-tan",
@@ -3094,19 +3121,19 @@
    }
   },
   {
-   "rank": 110,
-   "participantId": "p.thomas-van-veelen",
+   "rank": 111,
+   "participantId": "p.bryan-habig",
    "participantType": "person",
    "stats": {
-    "RANK": 110,
-    "PTS": 1.5,
-    "ELO": 2105,
-    "GP": 6
+    "RANK": 111,
+    "PTS": 1.0,
+    "ELO": 2101,
+    "GP": 8
    },
    "person": {
-    "id": "p.thomas-van-veelen",
+    "id": "p.bryan-habig",
     "name": {
-     "full": "Thomas Van Veelen"
+     "full": "Bryan Habig"
     },
     "nationalities": [
      "NL"
@@ -3115,18 +3142,18 @@
    },
    "extra": {
     "performance": {
-     "rating": 1916,
+     "rating": 1892,
      "isUncertain": false
     }
    }
   },
   {
-   "rank": 111,
+   "rank": 112,
    "participantId": "p.petr-marusenko",
    "participantType": "person",
    "stats": {
-    "RANK": 111,
-    "PTS": 1.5,
+    "RANK": 112,
+    "PTS": 1.0,
     "ELO": 2021,
     "GP": 8
    },
@@ -3143,34 +3170,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1912,
-     "isUncertain": false
-    }
-   }
-  },
-  {
-   "rank": 112,
-   "participantId": "p.bryan-habig",
-   "participantType": "person",
-   "stats": {
-    "RANK": 112,
-    "PTS": 1.0,
-    "ELO": 2101,
-    "GP": 7
-   },
-   "person": {
-    "id": "p.bryan-habig",
-    "name": {
-     "full": "Bryan Habig"
-    },
-    "nationalities": [
-     "NL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "performance": {
-     "rating": 1921,
+     "rating": 1841,
      "isUncertain": false
     }
    }
@@ -3183,7 +3183,7 @@
     "RANK": 113,
     "PTS": 0.5,
     "ELO": 2109,
-    "GP": 7
+    "GP": 8
    },
    "person": {
     "id": "p.erik-van-der-raaf",
@@ -3197,7 +3197,7 @@
    },
    "extra": {
     "performance": {
-     "rating": 1771,
+     "rating": 1743,
      "isUncertain": false
     }
    }
