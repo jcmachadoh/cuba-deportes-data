@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "baseball.lmp:2026-27",
- "updatedAt": "2026-12-24T08:50:17Z",
+ "updatedAt": "2026-12-26T05:51:07Z",
  "sources": [
   "mlb-statsapi"
  ],
@@ -18,27 +18,49 @@
      "participantType": "team",
      "rank": 1,
      "stats": {
-      "GP": 59,
+      "GP": 60,
       "W": 35,
-      "L": 24,
-      "PCT": 0.593,
-      "GB": -4.5,
-      "STRK": "W2",
-      "L10": "6-4",
+      "L": 25,
+      "PCT": 0.583,
+      "GB": -4.0,
+      "STRK": "L1",
+      "L10": "5-5",
       "HOME": "19-9",
-      "AWAY": "16-15",
-      "RS": 311,
-      "RA": 296,
-      "RD": 15
+      "AWAY": "16-16",
+      "RS": 313,
+      "RA": 303,
+      "RD": 10
      },
      "extra": {
       "leagueRank": "1"
      }
     },
     {
-     "participantId": "baseball.aguilas-de-mexicali",
+     "participantId": "baseball.tomateros-de-culiacan",
      "participantType": "team",
      "rank": 2,
+     "stats": {
+      "GP": 62,
+      "W": 36,
+      "L": 26,
+      "PCT": 0.581,
+      "GB": -4.0,
+      "STRK": "W2",
+      "L10": "7-3",
+      "HOME": "16-15",
+      "AWAY": "20-11",
+      "RS": 378,
+      "RA": 284,
+      "RD": 94
+     },
+     "extra": {
+      "leagueRank": "2"
+     }
+    },
+    {
+     "participantId": "baseball.aguilas-de-mexicali",
+     "participantType": "team",
+     "rank": 3,
      "stats": {
       "GP": 62,
       "W": 36,
@@ -54,48 +76,26 @@
       "RD": 76
      },
      "extra": {
-      "leagueRank": "2"
+      "leagueRank": "3"
      }
     },
     {
      "participantId": "baseball.caneros-de-los-mochis",
      "participantType": "team",
-     "rank": 3,
-     "stats": {
-      "GP": 62,
-      "W": 36,
-      "L": 26,
-      "PCT": 0.581,
-      "GB": -4.0,
-      "STRK": "L2",
-      "L10": "6-4",
-      "HOME": "21-10",
-      "AWAY": "15-16",
-      "RS": 346,
-      "RA": 312,
-      "RD": 34
-     },
-     "extra": {
-      "leagueRank": "3"
-     }
-    },
-    {
-     "participantId": "baseball.tomateros-de-culiacan",
-     "participantType": "team",
      "rank": 4,
      "stats": {
-      "GP": 61,
-      "W": 35,
-      "L": 26,
-      "PCT": 0.574,
+      "GP": 63,
+      "W": 36,
+      "L": 27,
+      "PCT": 0.571,
       "GB": -3.5,
-      "STRK": "W1",
-      "L10": "7-3",
-      "HOME": "16-15",
-      "AWAY": "19-11",
-      "RS": 370,
-      "RA": 277,
-      "RD": 93
+      "STRK": "L3",
+      "L10": "5-5",
+      "HOME": "21-11",
+      "AWAY": "15-16",
+      "RS": 353,
+      "RA": 320,
+      "RD": 33
      },
      "extra": {
       "leagueRank": "4"
@@ -106,18 +106,18 @@
      "participantType": "team",
      "rank": 5,
      "stats": {
-      "GP": 61,
+      "GP": 62,
       "W": 35,
-      "L": 26,
-      "PCT": 0.574,
-      "GB": -3.5,
-      "STRK": "W3",
+      "L": 27,
+      "PCT": 0.565,
+      "GB": -3.0,
+      "STRK": "L1",
       "L10": "6-4",
       "HOME": "19-12",
-      "AWAY": "16-14",
+      "AWAY": "16-15",
       "RS": 319,
-      "RA": 258,
-      "RD": 61
+      "RA": 260,
+      "RD": 59
      },
      "extra": {
       "leagueRank": "5"
@@ -149,18 +149,18 @@
      "participantType": "team",
      "rank": 7,
      "stats": {
-      "GP": 62,
-      "W": 30,
+      "GP": 63,
+      "W": 31,
       "L": 32,
-      "PCT": 0.484,
-      "GB": 2.0,
-      "STRK": "W2",
-      "L10": "5-5",
+      "PCT": 0.492,
+      "GB": 1.5,
+      "STRK": "W3",
+      "L10": "6-4",
       "HOME": "18-13",
-      "AWAY": "12-19",
-      "RS": 329,
+      "AWAY": "13-19",
+      "RS": 333,
       "RA": 391,
-      "RD": -62
+      "RD": -58
      },
      "extra": {
       "leagueRank": "7"
@@ -171,62 +171,62 @@
      "participantType": "team",
      "rank": 8,
      "stats": {
-      "GP": 57,
-      "W": 21,
+      "GP": 58,
+      "W": 22,
       "L": 36,
-      "PCT": 0.368,
-      "GB": 8.5,
-      "STRK": "L2",
-      "L10": "2-8",
-      "HOME": "10-22",
+      "PCT": 0.379,
+      "GB": 8.0,
+      "STRK": "W1",
+      "L10": "3-7",
+      "HOME": "11-22",
       "AWAY": "11-14",
-      "RS": 244,
-      "RA": 350,
-      "RD": -106
+      "RS": 251,
+      "RA": 352,
+      "RD": -101
      },
      "extra": {
       "leagueRank": "8"
      }
     },
     {
-     "participantId": "baseball.jaguares-de-nayarit",
+     "participantId": "baseball.mayos-de-navojoa",
      "participantType": "team",
      "rank": 9,
      "stats": {
-      "GP": 60,
-      "W": 22,
-      "L": 38,
-      "PCT": 0.367,
-      "GB": 9.0,
-      "STRK": "L1",
-      "L10": "2-8",
-      "HOME": "13-16",
-      "AWAY": "9-22",
-      "RS": 275,
-      "RA": 377,
-      "RD": -102
+      "GP": 63,
+      "W": 23,
+      "L": 40,
+      "PCT": 0.365,
+      "GB": 9.5,
+      "STRK": "W1",
+      "L10": "5-5",
+      "HOME": "13-15",
+      "AWAY": "10-25",
+      "RS": 291,
+      "RA": 366,
+      "RD": -75
      },
      "extra": {
       "leagueRank": "9"
      }
     },
     {
-     "participantId": "baseball.mayos-de-navojoa",
+     "participantId": "baseball.jaguares-de-nayarit",
      "participantType": "team",
      "rank": 10,
      "stats": {
-      "GP": 62,
+      "GP": 61,
       "W": 22,
-      "L": 40,
-      "PCT": 0.355,
-      "GB": 10.0,
+      "L": 39,
+      "PCT": 0.361,
+      "GB": 9.5,
       "STRK": "L2",
-      "L10": "5-5",
-      "HOME": "12-15",
-      "AWAY": "10-25",
-      "RS": 289,
-      "RA": 366,
-      "RD": -77
+      "L10": "2-8",
+      "HOME": "13-17",
+      "AWAY": "9-22",
+      "RS": 275,
+      "RA": 381,
+      "RD": -106
      },
      "extra": {
       "leagueRank": "10"
