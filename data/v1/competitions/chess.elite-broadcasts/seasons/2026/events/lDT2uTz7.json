@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:lDT2uTz7",
- "updatedAt": "2026-12-27T00:11:03Z",
+ "updatedAt": "2026-12-27T13:20:49Z",
  "sources": [
   "lichess"
  ],
@@ -24,19 +24,19 @@
   "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=wVv4GWTres-g.webp&w=800&sig=f80d8f25191543a6896e99b6b06e0e63214f77ca",
   "rounds": [
    {
-    "name": "Ronda 1",
+    "name": "Round 1",
     "startsAt": 1798283400000,
     "finished": true
    },
    {
-    "name": "Ronda 2",
-    "startsAt": 1798357200000,
-    "finished": null
+    "name": "Round 2",
+    "startsAt": 1798355400000,
+    "finished": true
    },
    {
-    "name": "Ronda 3",
-    "startsAt": 1798371600000,
-    "finished": null
+    "name": "Round 3",
+    "startsAt": 1798369800000,
+    "finished": true
    }
   ]
  },
@@ -47,9 +47,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 1,
-    "PTS": 1.0,
+    "PTS": 3.0,
     "ELO": 2385,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.abdumajid-botiraliev",
@@ -65,20 +65,48 @@
    "extra": {
     "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 2366,
+     "rating": 2558,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 2,
-   "participantId": "p.aren-mnatsakanyan",
+   "participantId": "p.ethan-sun",
    "participantType": "person",
    "stats": {
     "RANK": 2,
-    "PTS": 1.0,
+    "PTS": 3.0,
+    "ELO": 1825,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.ethan-sun",
+    "name": {
+     "full": "Ethan Sun"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 2432,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.aren-mnatsakanyan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 2.0,
     "ELO": 2218,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.aren-mnatsakanyan",
@@ -94,20 +122,20 @@
    "extra": {
     "team": "ARM - Mkhitar Sebastatsi Educational Comple",
     "performance": {
-     "rating": 3143,
+     "rating": 2223,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 3,
+   "rank": 4,
    "participantId": "p.biloliddin-obidov",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 1.0,
+    "RANK": 4,
+    "PTS": 2.0,
     "ELO": 2144,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.biloliddin-obidov",
@@ -122,49 +150,48 @@
    "extra": {
     "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 2340,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 4,
-   "participantId": "p.mokhinur-xikmatkhonova",
-   "participantType": "person",
-   "stats": {
-    "RANK": 4,
-    "PTS": 1.0,
-    "ELO": 1966,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.mokhinur-xikmatkhonova",
-    "name": {
-     "full": "Mokhinur Xikmatkhonova"
-    },
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "WCM"
-   },
-   "extra": {
-    "team": "UZB - Wisdom School",
-    "performance": {
-     "rating": 2218,
+     "rating": 1797,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 5,
-   "participantId": "p.alisher-abdukayumov",
+   "participantId": "p.zhuoyuan-wu",
    "participantType": "person",
    "stats": {
     "RANK": 5,
-    "PTS": 1.0,
+    "PTS": 2.0,
+    "ELO": 1964,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.zhuoyuan-wu",
+    "name": {
+     "full": "Zhuoyuan Wu"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 1929,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.alisher-abdukayumov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 2.0,
     "ELO": 1955,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.alisher-abdukayumov",
@@ -177,33 +204,9 @@
     "isCuban": false
    },
    "extra": {
-    "team": "UZB - Wisdom School"
-   }
-  },
-  {
-   "rank": 6,
-   "participantId": "p.ethan-sun",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 1.0,
-    "ELO": 1825,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.ethan-sun",
-    "name": {
-     "full": "Ethan Sun"
-    },
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "USA - Harvest Park Middle School",
+    "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 2312,
+     "rating": 2282,
      "isUncertain": true
     }
    }
@@ -214,9 +217,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 7,
-    "PTS": 1.0,
+    "PTS": 2.0,
     "ELO": 1729,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.artur-bazikyan",
@@ -231,7 +234,7 @@
    "extra": {
     "team": "ARM - Mkhitar Sebastatsi Educational Comple",
     "performance": {
-     "rating": 2764,
+     "rating": 2057,
      "isUncertain": true
     }
    }
@@ -242,9 +245,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 8,
-    "PTS": 1.0,
+    "PTS": 2.0,
     "ELO": 1456,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.ruyi-hu",
@@ -259,7 +262,7 @@
    "extra": {
     "team": "USA - Harvest Park Middle School",
     "performance": {
-     "rating": 2282,
+     "rating": 2313,
      "isUncertain": true
     }
    }
@@ -270,9 +273,9 @@
    "participantType": "person",
    "stats": {
     "RANK": 9,
-    "PTS": 0.0,
+    "PTS": 1.5,
     "ELO": 2343,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.patrick-liu",
@@ -288,132 +291,78 @@
    "extra": {
     "team": "USA - Harvest Park Middle School",
     "performance": {
-     "rating": 1418,
+     "rating": 2025,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 10,
-   "participantId": "p.zhuoyuan-wu",
+   "participantId": "p.oriyat-obidjonov",
    "participantType": "person",
    "stats": {
     "RANK": 10,
-    "PTS": 0.0,
-    "ELO": 1964,
-    "GP": 1
+    "PTS": 1.5,
+    "ELO": 2292,
+    "GP": 2
    },
    "person": {
-    "id": "p.zhuoyuan-wu",
+    "id": "p.oriyat-obidjonov",
     "name": {
-     "full": "Zhuoyuan Wu"
+     "full": "Oriyat Obidjonov"
     },
     "nationalities": [
-     "US"
+     "UZ"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "CM"
    },
    "extra": {
-    "team": "USA - Harvest Park Middle School",
+    "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 929,
+     "rating": 2229,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 11,
-   "participantId": "p.schalk-wolf-van-der-merwe",
+   "participantId": "p.mokhinur-xikmatkhonova",
    "participantType": "person",
    "stats": {
     "RANK": 11,
-    "PTS": 0.0,
-    "ELO": 1566,
-    "GP": 1
+    "PTS": 1.0,
+    "ELO": 1966,
+    "GP": 2
    },
    "person": {
-    "id": "p.schalk-wolf-van-der-merwe",
+    "id": "p.mokhinur-xikmatkhonova",
     "name": {
-     "full": "Schalk Wolf Van Der Merwe"
+     "full": "Mokhinur Xikmatkhonova"
     },
     "nationalities": [
-     "ZA"
+     "UZ"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "WCM"
    },
    "extra": {
-    "team": "RSA - Welgemoed Primary School",
+    "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 1585,
+     "rating": 1621,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 12,
-   "participantId": "p.charles-paul-nel",
-   "participantType": "person",
-   "stats": {
-    "RANK": 12,
-    "PTS": 0.0,
-    "ELO": 1540,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.charles-paul-nel",
-    "name": {
-     "full": "Charles Paul Nel"
-    },
-    "nationalities": [
-     "ZA"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "RSA - Welgemoed Primary School",
-    "performance": {
-     "rating": 1344,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 13,
-   "participantId": "p.aleksandr-gevorgyan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 13,
-    "PTS": 0.0,
-    "ELO": 1512,
-    "GP": 1
-   },
-   "person": {
-    "id": "p.aleksandr-gevorgyan",
-    "name": {
-     "full": "Aleksandr Gevorgyan"
-    },
-    "nationalities": [
-     "AM"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
-    "performance": {
-     "rating": 1025,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 14,
    "participantId": "p.rozi-ananyan",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
-    "PTS": 0.0,
+    "RANK": 12,
+    "PTS": 1.0,
     "ELO": 1482,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.rozi-ananyan",
@@ -428,20 +377,20 @@
    "extra": {
     "team": "ARM - Mkhitar Sebastatsi Educational Comple",
     "performance": {
-     "rating": 656,
+     "rating": 1527,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 15,
+   "rank": 13,
    "participantId": "p.lukas-louw",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
-    "PTS": 0.0,
+    "RANK": 13,
+    "PTS": 1.0,
     "ELO": 1418,
-    "GP": 1
+    "GP": 3
    },
    "person": {
     "id": "p.lukas-louw",
@@ -456,17 +405,157 @@
    "extra": {
     "team": "RSA - Welgemoed Primary School",
     "performance": {
-     "rating": 1166,
+     "rating": 1642,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 14,
+   "participantId": "p.schalk-wolf-van-der-merwe",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 0.0,
+    "ELO": 1566,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.schalk-wolf-van-der-merwe",
+    "name": {
+     "full": "Schalk Wolf Van Der Merwe"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Welgemoed Primary School",
+    "performance": {
+     "rating": 1515,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 15,
+   "participantId": "p.adiaan-vlok",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 0.0,
+    "ELO": 1545,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.adiaan-vlok",
+    "name": {
+     "full": "Adiaan Vlok"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Welgemoed Primary School",
+    "performance": {
+     "rating": 669,
      "isUncertain": true
     }
    }
   },
   {
    "rank": 16,
-   "participantId": "p.albe-retief",
+   "participantId": "p.charles-paul-nel",
    "participantType": "person",
    "stats": {
     "RANK": 16,
+    "PTS": 0.0,
+    "ELO": 1540,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.charles-paul-nel",
+    "name": {
+     "full": "Charles Paul Nel"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Welgemoed Primary School",
+    "performance": {
+     "rating": 1145,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 17,
+   "participantId": "p.aleksandr-gevorgyan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 17,
+    "PTS": 0.0,
+    "ELO": 1512,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.aleksandr-gevorgyan",
+    "name": {
+     "full": "Aleksandr Gevorgyan"
+    },
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
+    "performance": {
+     "rating": 995,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 18,
+   "participantId": "p.yinuo-hu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 18,
+    "PTS": 0.0,
+    "ELO": 1490,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.yinuo-hu",
+    "name": {
+     "full": "Yinuo Hu"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 1585,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 19,
+   "participantId": "p.albe-retief",
+   "participantType": "person",
+   "stats": {
+    "RANK": 19,
     "PTS": 0.0,
     "GP": 1
    },
