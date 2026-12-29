@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "event",
  "id": "chess.elite-broadcasts:2026:qoozGJm3",
- "updatedAt": "2026-12-29T03:31:35Z",
+ "updatedAt": "2026-12-29T12:34:48Z",
  "sources": [
   "lichess"
  ],
@@ -21,15 +21,502 @@
   "tc": "45 min + 10 sec / move",
   "website": "https://worldschoolteam2026.fide.com/",
   "tier": 4,
-  "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=wVv4GWTres-g.webp&w=800&sig=f80d8f25191543a6896e99b6b06e0e63214f77ca"
+  "image": "https://image.lichess.org/display?fmt=webp&h=400&op=thumbnail&path=wVv4GWTres-g.webp&w=800&sig=f80d8f25191543a6896e99b6b06e0e63214f77ca",
+  "rounds": [
+   {
+    "name": "Quarterfinals",
+    "startsAt": 1798441800000,
+    "finished": true
+   },
+   {
+    "name": "Semifinals",
+    "startsAt": 1798456200000,
+    "finished": true
+   },
+   {
+    "name": "Semifinals | Tiebreaks",
+    "startsAt": 1798464000000,
+    "finished": true
+   },
+   {
+    "name": "Finals",
+    "startsAt": 1798528200000,
+    "finished": true
+   },
+   {
+    "name": "Finals | Tiebreaks",
+    "startsAt": 1798536000000,
+    "finished": true
+   },
+   {
+    "name": "Finals | Armageddon",
+    "startsAt": 1798537500000,
+    "finished": true
+   }
+  ]
  },
  "standings": [
   {
    "rank": 1,
-   "participantId": "p.alisher-abdukayumov",
+   "participantId": "p.gabriel-gabadadze",
    "participantType": "person",
    "stats": {
     "RANK": 1,
+    "PTS": 4.0,
+    "ELO": 2212,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.gabriel-gabadadze",
+    "name": {
+     "full": "Gabriel Gabadadze"
+    },
+    "nationalities": [
+     "GE"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
+    "performance": {
+     "rating": 2766,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 2,
+   "participantId": "p.nurali-nurshin",
+   "participantType": "person",
+   "stats": {
+    "RANK": 2,
+    "PTS": 3.5,
+    "ELO": 2018,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.nurali-nurshin",
+    "name": {
+     "full": "Nurali Nurshin"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "team": "KAZ - Seed School",
+    "performance": {
+     "rating": 2181,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 3,
+   "participantId": "p.matfey-yurasov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 3,
+    "PTS": 3.0,
+    "ELO": 2432,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.matfey-yurasov",
+    "name": {
+     "full": "Matfey Yurasov"
+    },
+    "nationalities": [
+     "XX"
+    ],
+    "isCuban": false,
+    "title": "IM"
+   },
+   "extra": {
+    "team": "RUS - Kurchatov School",
+    "performance": {
+     "rating": 2767,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 4,
+   "participantId": "p.patrick-liu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 4,
+    "PTS": 3.0,
+    "ELO": 2343,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.patrick-liu",
+    "name": {
+     "full": "Patrick Liu"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 2925,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 5,
+   "participantId": "p.davit-tatvidze",
+   "participantType": "person",
+   "stats": {
+    "RANK": 5,
+    "PTS": 3.0,
+    "ELO": 2244,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.davit-tatvidze",
+    "name": {
+     "full": "Davit Tatvidze"
+    },
+    "nationalities": [
+     "GE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
+    "performance": {
+     "rating": 2233,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 6,
+   "participantId": "p.aren-mnatsakanyan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 6,
+    "PTS": 3.0,
+    "ELO": 2218,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.aren-mnatsakanyan",
+    "name": {
+     "full": "Aren Mnatsakanyan"
+    },
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
+    "performance": {
+     "rating": 2763,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 7,
+   "participantId": "p.mikhail-al-ippolitov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 7,
+    "PTS": 3.0,
+    "ELO": 2096,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.mikhail-al-ippolitov",
+    "name": {
+     "full": "Mikhail Al Ippolitov"
+    },
+    "nationalities": [
+     "RU"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RUS - Kurchatov School",
+    "performance": {
+     "rating": 2898,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 8,
+   "participantId": "p.aiden-yin",
+   "participantType": "person",
+   "stats": {
+    "RANK": 8,
+    "PTS": 3.0,
+    "ELO": 1829,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.aiden-yin",
+    "name": {
+     "full": "Aiden Yin"
+    },
+    "nationalities": [
+     "CA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "CAN - Crescent Heights Academy",
+    "performance": {
+     "rating": 2449,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 9,
+   "participantId": "p.rozi-ananyan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 9,
+    "PTS": 3.0,
+    "ELO": 1482,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.rozi-ananyan",
+    "name": {
+     "full": "Rozi Ananyan"
+    },
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
+    "performance": {
+     "rating": 2493,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 10,
+   "participantId": "p.martin-munoz-venegas",
+   "participantType": "person",
+   "stats": {
+    "RANK": 10,
+    "PTS": 3.0,
+    "ELO": 1445,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.martin-munoz-venegas",
+    "name": {
+     "full": "Martin Munoz Venegas"
+    },
+    "nationalities": [
+     "CL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "CHI - Saint Gabriel's School",
+    "performance": {
+     "rating": 2293,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 11,
+   "participantId": "p.jk-mpuru",
+   "participantType": "person",
+   "stats": {
+    "RANK": 11,
+    "PTS": 3.0,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.jk-mpuru",
+    "name": {
+     "full": "Jk Mpuru"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Holy Cross Primary",
+    "performance": {
+     "rating": 2389,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 12,
+   "participantId": "p.damir-bulgak",
+   "participantType": "person",
+   "stats": {
+    "RANK": 12,
+    "PTS": 2.5,
+    "ELO": 2325,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.damir-bulgak",
+    "name": {
+     "full": "Damir Bulgak"
+    },
+    "nationalities": [
+     "XX"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "BLR - Gymnasium No. 50 of Minsk",
+    "performance": {
+     "rating": 2310,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 13,
+   "participantId": "p.ramazan-tulegen",
+   "participantType": "person",
+   "stats": {
+    "RANK": 13,
+    "PTS": 2.5,
+    "ELO": 2291,
+    "GP": 5
+   },
+   "person": {
+    "id": "p.ramazan-tulegen",
+    "name": {
+     "full": "Ramazan Tulegen"
+    },
+    "nationalities": [
+     "KZ"
+    ],
+    "isCuban": false,
+    "title": "FM"
+   },
+   "extra": {
+    "team": "KAZ - Seed School",
+    "performance": {
+     "rating": 2277,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 14,
+   "participantId": "p.daniel-beniosev",
+   "participantType": "person",
+   "stats": {
+    "RANK": 14,
+    "PTS": 2.5,
+    "ELO": 2163,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.daniel-beniosev",
+    "name": {
+     "full": "Daniel Beniosev"
+    },
+    "nationalities": [
+     "LV"
+    ],
+    "isCuban": false,
+    "title": "CM"
+   },
+   "extra": {
+    "team": "LAT - Riga State Gymnasium No. 1",
+    "performance": {
+     "rating": 2291,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 15,
+   "participantId": "p.biloliddin-obidov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 15,
+    "PTS": 2.5,
+    "ELO": 2144,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.biloliddin-obidov",
+    "name": {
+     "full": "Biloliddin Obidov"
+    },
+    "nationalities": [
+     "UZ"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "UZB - Wisdom School",
+    "performance": {
+     "rating": 2080,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 16,
+   "participantId": "p.dante-ivan-vilca-contreras",
+   "participantType": "person",
+   "stats": {
+    "RANK": 16,
+    "PTS": 2.5,
+    "ELO": 2053,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.dante-ivan-vilca-contreras",
+    "name": {
+     "full": "Dante Ivan Vilca Contreras"
+    },
+    "nationalities": [
+     "PE"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "PER - Saco Oliveros de Lince",
+    "performance": {
+     "rating": 1951,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 17,
+   "participantId": "p.alisher-abdukayumov",
+   "participantType": "person",
+   "stats": {
+    "RANK": 17,
     "PTS": 2.5,
     "ELO": 1955,
     "GP": 3
@@ -53,72 +540,155 @@
    }
   },
   {
-   "rank": 2,
-   "participantId": "p.matfey-yurasov",
+   "rank": 18,
+   "participantId": "p.marcos-beltran-meneses-morales",
    "participantType": "person",
    "stats": {
-    "RANK": 2,
-    "PTS": 2.0,
-    "ELO": 2432,
-    "GP": 2
+    "RANK": 18,
+    "PTS": 2.5,
+    "ELO": 1943,
+    "GP": 3
    },
    "person": {
-    "id": "p.matfey-yurasov",
+    "id": "p.marcos-beltran-meneses-morales",
     "name": {
-     "full": "Matfey Yurasov"
+     "full": "Marcos Beltran Meneses Morales"
     },
     "nationalities": [
-     "XX"
+     "PE"
     ],
-    "isCuban": false,
-    "title": "IM"
+    "isCuban": false
    },
    "extra": {
-    "team": "RUS - Kurchatov School",
+    "team": "PER - Saco Oliveros de Lince",
     "performance": {
-     "rating": 2604,
+     "rating": 2062,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 3,
-   "participantId": "p.patrick-liu",
+   "rank": 19,
+   "participantId": "p.kiryl-babeikin",
    "participantType": "person",
    "stats": {
-    "RANK": 3,
-    "PTS": 2.0,
-    "ELO": 2343,
-    "GP": 2
+    "RANK": 19,
+    "PTS": 2.5,
+    "ELO": 1928,
+    "GP": 4
    },
    "person": {
-    "id": "p.patrick-liu",
+    "id": "p.kiryl-babeikin",
     "name": {
-     "full": "Patrick Liu"
+     "full": "Kiryl Babeikin"
     },
     "nationalities": [
-     "US"
+     "XX"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "BLR - Gymnasium No. 50 of Minsk",
+    "performance": {
+     "rating": 2355,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 20,
+   "participantId": "p.katrina-yakovleva",
+   "participantType": "person",
+   "stats": {
+    "RANK": 20,
+    "PTS": 2.5,
+    "ELO": 1800,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.katrina-yakovleva",
+    "name": {
+     "full": "Katrina Yakovleva"
+    },
+    "nationalities": [
+     "BY"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "BLR - Gymnasium No. 50 of Minsk",
+    "performance": {
+     "rating": 1829,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 21,
+   "participantId": "p.artur-bazikyan",
+   "participantType": "person",
+   "stats": {
+    "RANK": 21,
+    "PTS": 2.5,
+    "ELO": 1729,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.artur-bazikyan",
+    "name": {
+     "full": "Artur Bazikyan"
+    },
+    "nationalities": [
+     "AM"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
+    "performance": {
+     "rating": 2001,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 22,
+   "participantId": "p.abdumajid-botiraliev",
+   "participantType": "person",
+   "stats": {
+    "RANK": 22,
+    "PTS": 2.0,
+    "ELO": 2385,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.abdumajid-botiraliev",
+    "name": {
+     "full": "Abdumajid Botiraliev"
+    },
+    "nationalities": [
+     "UZ"
     ],
     "isCuban": false,
     "title": "FM"
    },
    "extra": {
-    "team": "USA - Harvest Park Middle School",
+    "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 3069,
+     "rating": 2241,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 4,
+   "rank": 23,
    "participantId": "p.oriyat-obidjonov",
    "participantType": "person",
    "stats": {
-    "RANK": 4,
+    "RANK": 23,
     "PTS": 2.0,
     "ELO": 2292,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.oriyat-obidjonov",
@@ -134,191 +704,48 @@
    "extra": {
     "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 2038,
+     "rating": 2040,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 5,
-   "participantId": "p.aren-mnatsakanyan",
+   "rank": 24,
+   "participantId": "p.yuriy-pak",
    "participantType": "person",
    "stats": {
-    "RANK": 5,
+    "RANK": 24,
     "PTS": 2.0,
-    "ELO": 2218,
-    "GP": 2
+    "ELO": 2075,
+    "GP": 4
    },
    "person": {
-    "id": "p.aren-mnatsakanyan",
+    "id": "p.yuriy-pak",
     "name": {
-     "full": "Aren Mnatsakanyan"
+     "full": "Yuriy Pak"
     },
     "nationalities": [
-     "AM"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
-    "performance": {
-     "rating": 2693,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 6,
-   "participantId": "p.gabriel-gabadadze",
-   "participantType": "person",
-   "stats": {
-    "RANK": 6,
-    "PTS": 2.0,
-    "ELO": 2212,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.gabriel-gabadadze",
-    "name": {
-     "full": "Gabriel Gabadadze"
-    },
-    "nationalities": [
-     "GE"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
-    "performance": {
-     "rating": 2604,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 7,
-   "participantId": "p.daniel-beniosev",
-   "participantType": "person",
-   "stats": {
-    "RANK": 7,
-    "PTS": 2.0,
-    "ELO": 2163,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.daniel-beniosev",
-    "name": {
-     "full": "Daniel Beniosev"
-    },
-    "nationalities": [
-     "LV"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "team": "LAT - Riga State Gymnasium No. 1",
-    "performance": {
-     "rating": 2645,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 8,
-   "participantId": "p.biloliddin-obidov",
-   "participantType": "person",
-   "stats": {
-    "RANK": 8,
-    "PTS": 2.0,
-    "ELO": 2144,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.biloliddin-obidov",
-    "name": {
-     "full": "Biloliddin Obidov"
-    },
-    "nationalities": [
-     "UZ"
+     "KZ"
     ],
     "isCuban": false
    },
    "extra": {
-    "team": "UZB - Wisdom School",
+    "team": "KAZ - Seed School",
     "performance": {
-     "rating": 1973,
+     "rating": 1925,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 9,
-   "participantId": "p.mikhail-al-ippolitov",
-   "participantType": "person",
-   "stats": {
-    "RANK": 9,
-    "PTS": 2.0,
-    "ELO": 2096,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.mikhail-al-ippolitov",
-    "name": {
-     "full": "Mikhail Al Ippolitov"
-    },
-    "nationalities": [
-     "RU"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "RUS - Kurchatov School",
-    "performance": {
-     "rating": 2964,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 10,
-   "participantId": "p.dante-ivan-vilca-contreras",
-   "participantType": "person",
-   "stats": {
-    "RANK": 10,
-    "PTS": 2.0,
-    "ELO": 2053,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.dante-ivan-vilca-contreras",
-    "name": {
-     "full": "Dante Ivan Vilca Contreras"
-    },
-    "nationalities": [
-     "PE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "PER - Saco Oliveros de Lince",
-    "performance": {
-     "rating": 2366,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 11,
+   "rank": 25,
    "participantId": "p.andrew-yin",
    "participantType": "person",
    "stats": {
-    "RANK": 11,
+    "RANK": 25,
     "PTS": 2.0,
     "ELO": 1976,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.andrew-yin",
@@ -334,17 +761,17 @@
    "extra": {
     "team": "CAN - Crescent Heights Academy",
     "performance": {
-     "rating": 2595,
+     "rating": 1898,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 12,
+   "rank": 26,
    "participantId": "p.iliana-in-masaeva",
    "participantType": "person",
    "stats": {
-    "RANK": 12,
+    "RANK": 26,
     "PTS": 2.0,
     "ELO": 1961,
     "GP": 2
@@ -369,42 +796,99 @@
    }
   },
   {
-   "rank": 13,
-   "participantId": "p.aiden-yin",
+   "rank": 27,
+   "participantId": "p.rihanna-irina-rojas-salas",
    "participantType": "person",
    "stats": {
-    "RANK": 13,
+    "RANK": 27,
     "PTS": 2.0,
-    "ELO": 1829,
-    "GP": 2
+    "ELO": 1940,
+    "GP": 3
    },
    "person": {
-    "id": "p.aiden-yin",
+    "id": "p.rihanna-irina-rojas-salas",
     "name": {
-     "full": "Aiden Yin"
+     "full": "Rihanna Irina Rojas Salas"
     },
     "nationalities": [
-     "CA"
+     "PE"
     ],
     "isCuban": false
    },
    "extra": {
-    "team": "CAN - Crescent Heights Academy",
+    "team": "PER - Saco Oliveros de Lince",
     "performance": {
-     "rating": 2517,
+     "rating": 1824,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 14,
+   "rank": 28,
+   "participantId": "p.tobias-passmore-bowman",
+   "participantType": "person",
+   "stats": {
+    "RANK": 28,
+    "PTS": 2.0,
+    "ELO": 1868,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.tobias-passmore-bowman",
+    "name": {
+     "full": "Tobias Passmore Bowman"
+    },
+    "nationalities": [
+     "CL"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "CHI - Saint Gabriel's School",
+    "performance": {
+     "rating": 1960,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 29,
+   "participantId": "p.lile-svanadze",
+   "participantType": "person",
+   "stats": {
+    "RANK": 29,
+    "PTS": 2.0,
+    "ELO": 1855,
+    "GP": 4
+   },
+   "person": {
+    "id": "p.lile-svanadze",
+    "name": {
+     "full": "Lile Svanadze"
+    },
+    "nationalities": [
+     "GE"
+    ],
+    "isCuban": false,
+    "title": "WCM"
+   },
+   "extra": {
+    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
+    "performance": {
+     "rating": 1844,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 30,
    "participantId": "p.odokonyero-daniel",
    "participantType": "person",
    "stats": {
-    "RANK": 14,
+    "RANK": 30,
     "PTS": 2.0,
     "ELO": 1809,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.odokonyero-daniel",
@@ -419,53 +903,54 @@
    "extra": {
     "team": "UGA - Sr. Miriam Duggan Primary School",
     "performance": {
-     "rating": 2312,
+     "rating": 1657,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 15,
-   "participantId": "p.rozi-ananyan",
+   "rank": 31,
+   "participantId": "p.fabiana-jimenez-salas",
    "participantType": "person",
    "stats": {
-    "RANK": 15,
+    "RANK": 31,
     "PTS": 2.0,
-    "ELO": 1482,
-    "GP": 2
+    "ELO": 1803,
+    "GP": 3
    },
    "person": {
-    "id": "p.rozi-ananyan",
+    "id": "p.fabiana-jimenez-salas",
     "name": {
-     "full": "Rozi Ananyan"
+     "full": "Fabiana Jimenez Salas"
     },
     "nationalities": [
-     "AM"
+     "PE"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "WCM"
    },
    "extra": {
-    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
+    "team": "PER - Saco Oliveros de Lince",
     "performance": {
-     "rating": 2493,
+     "rating": 1892,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 16,
-   "participantId": "p.martin-munoz-venegas",
+   "rank": 32,
+   "participantId": "p.vicente-munoz-venegas",
    "participantType": "person",
    "stats": {
-    "RANK": 16,
+    "RANK": 32,
     "PTS": 2.0,
-    "ELO": 1445,
-    "GP": 2
+    "ELO": 1787,
+    "GP": 3
    },
    "person": {
-    "id": "p.martin-munoz-venegas",
+    "id": "p.vicente-munoz-venegas",
     "name": {
-     "full": "Martin Munoz Venegas"
+     "full": "Vicente Munoz Venegas"
     },
     "nationalities": [
      "CL"
@@ -473,307 +958,27 @@
     "isCuban": false
    },
    "extra": {
-    "team": "CHI - Saint Gabriel's School"
+    "team": "CHI - Saint Gabriel's School",
+    "performance": {
+     "rating": 1792,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 17,
-   "participantId": "p.jk-mpuru",
+   "rank": 33,
+   "participantId": "p.waweru-trevor-kipngetich",
    "participantType": "person",
    "stats": {
-    "RANK": 17,
+    "RANK": 33,
     "PTS": 2.0,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.jk-mpuru",
-    "name": {
-     "full": "Jk Mpuru"
-    },
-    "nationalities": [
-     "ZA"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "RSA - Holy Cross Primary",
-    "performance": {
-     "rating": 2412,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 18,
-   "participantId": "p.abdumajid-botiraliev",
-   "participantType": "person",
-   "stats": {
-    "RANK": 18,
-    "PTS": 1.5,
-    "ELO": 2385,
+    "ELO": 1612,
     "GP": 3
    },
    "person": {
-    "id": "p.abdumajid-botiraliev",
+    "id": "p.waweru-trevor-kipngetich",
     "name": {
-     "full": "Abdumajid Botiraliev"
-    },
-    "nationalities": [
-     "UZ"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "UZB - Wisdom School",
-    "performance": {
-     "rating": 2115,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 19,
-   "participantId": "p.damir-bulgak",
-   "participantType": "person",
-   "stats": {
-    "RANK": 19,
-    "PTS": 1.5,
-    "ELO": 2325,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.damir-bulgak",
-    "name": {
-     "full": "Damir Bulgak"
-    },
-    "nationalities": [
-     "XX"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "BLR - Gymnasium No. 50 of Minsk",
-    "performance": {
-     "rating": 2503,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 20,
-   "participantId": "p.ramazan-tulegen",
-   "participantType": "person",
-   "stats": {
-    "RANK": 20,
-    "PTS": 1.5,
-    "ELO": 2291,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.ramazan-tulegen",
-    "name": {
-     "full": "Ramazan Tulegen"
-    },
-    "nationalities": [
-     "KZ"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "KAZ - Seed School",
-    "performance": {
-     "rating": 2503,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 21,
-   "participantId": "p.lucas-mason-pin-qian-yao",
-   "participantType": "person",
-   "stats": {
-    "RANK": 21,
-    "PTS": 1.5,
-    "ELO": 2104,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.lucas-mason-pin-qian-yao",
-    "name": {
-     "full": "Lucas Mason Pin Qian Yao"
-    },
-    "nationalities": [
-     "CA"
-    ],
-    "isCuban": false,
-    "title": "FM"
-   },
-   "extra": {
-    "team": "CAN - Crescent Heights Academy",
-    "performance": {
-     "rating": 2098,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 22,
-   "participantId": "p.nurali-nurshin",
-   "participantType": "person",
-   "stats": {
-    "RANK": 22,
-    "PTS": 1.5,
-    "ELO": 2018,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.nurali-nurshin",
-    "name": {
-     "full": "Nurali Nurshin"
-    },
-    "nationalities": [
-     "KZ"
-    ],
-    "isCuban": false,
-    "title": "CM"
-   },
-   "extra": {
-    "team": "KAZ - Seed School",
-    "performance": {
-     "rating": 2334,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 23,
-   "participantId": "p.marcos-beltran-meneses-morales",
-   "participantType": "person",
-   "stats": {
-    "RANK": 23,
-    "PTS": 1.5,
-    "ELO": 1943,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.marcos-beltran-meneses-morales",
-    "name": {
-     "full": "Marcos Beltran Meneses Morales"
-    },
-    "nationalities": [
-     "PE"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "PER - Saco Oliveros de Lince",
-    "performance": {
-     "rating": 2015,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 24,
-   "participantId": "p.kiryl-babeikin",
-   "participantType": "person",
-   "stats": {
-    "RANK": 24,
-    "PTS": 1.5,
-    "ELO": 1928,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.kiryl-babeikin",
-    "name": {
-     "full": "Kiryl Babeikin"
-    },
-    "nationalities": [
-     "XX"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "BLR - Gymnasium No. 50 of Minsk",
-    "performance": {
-     "rating": 2334,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 25,
-   "participantId": "p.katrina-yakovleva",
-   "participantType": "person",
-   "stats": {
-    "RANK": 25,
-    "PTS": 1.5,
-    "ELO": 1800,
-    "GP": 3
-   },
-   "person": {
-    "id": "p.katrina-yakovleva",
-    "name": {
-     "full": "Katrina Yakovleva"
-    },
-    "nationalities": [
-     "BY"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "BLR - Gymnasium No. 50 of Minsk",
-    "performance": {
-     "rating": 1828,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 26,
-   "participantId": "p.artur-bazikyan",
-   "participantType": "person",
-   "stats": {
-    "RANK": 26,
-    "PTS": 1.5,
-    "ELO": 1729,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.artur-bazikyan",
-    "name": {
-     "full": "Artur Bazikyan"
-    },
-    "nationalities": [
-     "AM"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "ARM - Mkhitar Sebastatsi Educational Comple",
-    "performance": {
-     "rating": 1798,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 27,
-   "participantId": "p.ndegwa-irwin-ndege",
-   "participantType": "person",
-   "stats": {
-    "RANK": 27,
-    "PTS": 1.5,
-    "ELO": 1486,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.ndegwa-irwin-ndege",
-    "name": {
-     "full": "Ndegwa Irwin Ndege"
+     "full": "Waweru Trevor Kipngetich"
     },
     "nationalities": [
      "KE"
@@ -783,20 +988,48 @@
    "extra": {
     "team": "KEN - Moi Nyeri Complex Primary School",
     "performance": {
-     "rating": 1729,
+     "rating": 1503,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 28,
+   "rank": 34,
+   "participantId": "p.lukas-louw",
+   "participantType": "person",
+   "stats": {
+    "RANK": 34,
+    "PTS": 2.0,
+    "ELO": 1418,
+    "GP": 2
+   },
+   "person": {
+    "id": "p.lukas-louw",
+    "name": {
+     "full": "Lukas Louw"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Welgemoed Primary School",
+    "performance": {
+     "rating": 2295,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 35,
    "participantId": "p.aarav-a",
    "participantType": "person",
    "stats": {
-    "RANK": 28,
-    "PTS": 1.0,
+    "RANK": 35,
+    "PTS": 1.5,
     "ELO": 2364,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.aarav-a",
@@ -812,20 +1045,20 @@
    "extra": {
     "team": "IND - Velammal MHS School",
     "performance": {
-     "rating": 1770,
+     "rating": 1901,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 29,
+   "rank": 36,
    "participantId": "p.arseny-kleschevnikov",
    "participantType": "person",
    "stats": {
-    "RANK": 29,
-    "PTS": 1.0,
+    "RANK": 36,
+    "PTS": 1.5,
     "ELO": 2295,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.arseny-kleschevnikov",
@@ -841,104 +1074,49 @@
    "extra": {
     "team": "RUS - Kurchatov School",
     "performance": {
-     "rating": 2235,
+     "rating": 2204,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 30,
-   "participantId": "p.davit-tatvidze",
+   "rank": 37,
+   "participantId": "p.lucas-mason-pin-qian-yao",
    "participantType": "person",
    "stats": {
-    "RANK": 30,
-    "PTS": 1.0,
-    "ELO": 2244,
-    "GP": 2
+    "RANK": 37,
+    "PTS": 1.5,
+    "ELO": 2104,
+    "GP": 3
    },
    "person": {
-    "id": "p.davit-tatvidze",
+    "id": "p.lucas-mason-pin-qian-yao",
     "name": {
-     "full": "Davit Tatvidze"
+     "full": "Lucas Mason Pin Qian Yao"
     },
     "nationalities": [
-     "GE"
+     "CA"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "FM"
    },
    "extra": {
-    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
+    "team": "CAN - Crescent Heights Academy",
     "performance": {
-     "rating": 2235,
+     "rating": 2009,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 31,
-   "participantId": "p.yuriy-pak",
-   "participantType": "person",
-   "stats": {
-    "RANK": 31,
-    "PTS": 1.0,
-    "ELO": 2075,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.yuriy-pak",
-    "name": {
-     "full": "Yuriy Pak"
-    },
-    "nationalities": [
-     "KZ"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "KAZ - Seed School",
-    "performance": {
-     "rating": 1773,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 32,
-   "participantId": "p.zhuoyuan-wu",
-   "participantType": "person",
-   "stats": {
-    "RANK": 32,
-    "PTS": 1.0,
-    "ELO": 1964,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.zhuoyuan-wu",
-    "name": {
-     "full": "Zhuoyuan Wu"
-    },
-    "nationalities": [
-     "US"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "USA - Harvest Park Middle School",
-    "performance": {
-     "rating": 1822,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 33,
+   "rank": 38,
    "participantId": "p.wabwire-ronald",
    "participantType": "person",
    "stats": {
-    "RANK": 33,
-    "PTS": 1.0,
+    "RANK": 38,
+    "PTS": 1.5,
     "ELO": 1951,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.wabwire-ronald",
@@ -953,45 +1131,131 @@
    "extra": {
     "team": "UGA - Sr. Miriam Duggan Primary School",
     "performance": {
-     "rating": 1886,
+     "rating": 1941,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 34,
-   "participantId": "p.rihanna-irina-rojas-salas",
+   "rank": 39,
+   "participantId": "p.ndegwa-irwin-ndege",
    "participantType": "person",
    "stats": {
-    "RANK": 34,
-    "PTS": 1.0,
-    "ELO": 1940,
-    "GP": 2
+    "RANK": 39,
+    "PTS": 1.5,
+    "ELO": 1486,
+    "GP": 3
    },
    "person": {
-    "id": "p.rihanna-irina-rojas-salas",
+    "id": "p.ndegwa-irwin-ndege",
     "name": {
-     "full": "Rihanna Irina Rojas Salas"
+     "full": "Ndegwa Irwin Ndege"
     },
     "nationalities": [
-     "PE"
+     "KE"
     ],
     "isCuban": false
    },
    "extra": {
-    "team": "PER - Saco Oliveros de Lince",
+    "team": "KEN - Moi Nyeri Complex Primary School",
     "performance": {
-     "rating": 1687,
+     "rating": 1565,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 35,
+   "rank": 40,
+   "participantId": "p.pavithra-r-v",
+   "participantType": "person",
+   "stats": {
+    "RANK": 40,
+    "PTS": 1.0,
+    "ELO": 2127,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.pavithra-r-v",
+    "name": {
+     "full": "Pavithra R V"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "WFM"
+   },
+   "extra": {
+    "team": "IND - Velammal MHS School",
+    "performance": {
+     "rating": 2133,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 41,
+   "participantId": "p.pooja-shree-r",
+   "participantType": "person",
+   "stats": {
+    "RANK": 41,
+    "PTS": 1.0,
+    "ELO": 2009,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.pooja-shree-r",
+    "name": {
+     "full": "Pooja Shree R"
+    },
+    "nationalities": [
+     "IN"
+    ],
+    "isCuban": false,
+    "title": "WCM"
+   },
+   "extra": {
+    "team": "IND - Velammal MHS School",
+    "performance": {
+     "rating": 1859,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 42,
+   "participantId": "p.zhuoyuan-wu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 42,
+    "PTS": 1.0,
+    "ELO": 1964,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.zhuoyuan-wu",
+    "name": {
+     "full": "Zhuoyuan Wu"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 1732,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 43,
    "participantId": "p.asaba-juliet",
    "participantType": "person",
    "stats": {
-    "RANK": 35,
+    "RANK": 43,
     "PTS": 1.0,
     "ELO": 1893,
     "GP": 2
@@ -1016,71 +1280,14 @@
    }
   },
   {
-   "rank": 36,
-   "participantId": "p.tobias-passmore-bowman",
-   "participantType": "person",
-   "stats": {
-    "RANK": 36,
-    "PTS": 1.0,
-    "ELO": 1868,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.tobias-passmore-bowman",
-    "name": {
-     "full": "Tobias Passmore Bowman"
-    },
-    "nationalities": [
-     "CL"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "CHI - Saint Gabriel's School",
-    "performance": {
-     "rating": 1835,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 37,
-   "participantId": "p.lile-svanadze",
-   "participantType": "person",
-   "stats": {
-    "RANK": 37,
-    "PTS": 1.0,
-    "ELO": 1855,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.lile-svanadze",
-    "name": {
-     "full": "Lile Svanadze"
-    },
-    "nationalities": [
-     "GE"
-    ],
-    "isCuban": false,
-    "title": "WCM"
-   },
-   "extra": {
-    "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
-    "performance": {
-     "rating": 1917,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 38,
+   "rank": 44,
    "participantId": "p.mikita-mazanik",
    "participantType": "person",
    "stats": {
-    "RANK": 38,
+    "RANK": 44,
     "PTS": 1.0,
     "ELO": 1836,
-    "GP": 3
+    "GP": 4
    },
    "person": {
     "id": "p.mikita-mazanik",
@@ -1095,20 +1302,20 @@
    "extra": {
     "team": "BLR - Gymnasium No. 50 of Minsk",
     "performance": {
-     "rating": 2034,
+     "rating": 1993,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 39,
+   "rank": 45,
    "participantId": "p.waweru-davidson-mugo",
    "participantType": "person",
    "stats": {
-    "RANK": 39,
+    "RANK": 45,
     "PTS": 1.0,
     "ELO": 1835,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.waweru-davidson-mugo",
@@ -1123,17 +1330,17 @@
    "extra": {
     "team": "KEN - Moi Nyeri Complex Primary School",
     "performance": {
-     "rating": 1886,
+     "rating": 1755,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 40,
+   "rank": 46,
    "participantId": "p.ethan-sun",
    "participantType": "person",
    "stats": {
-    "RANK": 40,
+    "RANK": 46,
     "PTS": 1.0,
     "ELO": 1825,
     "GP": 2
@@ -1157,99 +1364,98 @@
    }
   },
   {
-   "rank": 41,
-   "participantId": "p.fabiana-jimenez-salas",
+   "rank": 47,
+   "participantId": "p.mithun-pranav",
    "participantType": "person",
    "stats": {
-    "RANK": 41,
+    "RANK": 47,
     "PTS": 1.0,
-    "ELO": 1803,
-    "GP": 2
+    "ELO": 1778,
+    "GP": 1
    },
    "person": {
-    "id": "p.fabiana-jimenez-salas",
+    "id": "p.mithun-pranav",
     "name": {
-     "full": "Fabiana Jimenez Salas"
+     "full": "Mithun Pranav"
     },
     "nationalities": [
-     "PE"
-    ],
-    "isCuban": false,
-    "title": "WCM"
-   },
-   "extra": {
-    "team": "PER - Saco Oliveros de Lince",
-    "performance": {
-     "rating": 1176,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 42,
-   "participantId": "p.vicente-munoz-venegas",
-   "participantType": "person",
-   "stats": {
-    "RANK": 42,
-    "PTS": 1.0,
-    "ELO": 1787,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.vicente-munoz-venegas",
-    "name": {
-     "full": "Vicente Munoz Venegas"
-    },
-    "nationalities": [
-     "CL"
+     "IN"
     ],
     "isCuban": false
    },
    "extra": {
-    "team": "CHI - Saint Gabriel's School",
+    "team": "IND - Velammal MHS School",
     "performance": {
-     "rating": 1758,
+     "rating": 2501,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 43,
-   "participantId": "p.waweru-trevor-kipngetich",
+   "rank": 48,
+   "participantId": "p.schalk-wolf-van-der-merwe",
    "participantType": "person",
    "stats": {
-    "RANK": 43,
+    "RANK": 48,
     "PTS": 1.0,
-    "ELO": 1612,
-    "GP": 2
+    "ELO": 1566,
+    "GP": 3
    },
    "person": {
-    "id": "p.waweru-trevor-kipngetich",
+    "id": "p.schalk-wolf-van-der-merwe",
     "name": {
-     "full": "Waweru Trevor Kipngetich"
+     "full": "Schalk Wolf Van Der Merwe"
     },
     "nationalities": [
-     "KE"
+     "ZA"
     ],
     "isCuban": false
    },
    "extra": {
-    "team": "KEN - Moi Nyeri Complex Primary School",
+    "team": "RSA - Welgemoed Primary School",
     "performance": {
-     "rating": 712,
+     "rating": 1700,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 44,
+   "rank": 49,
+   "participantId": "p.charles-paul-nel",
+   "participantType": "person",
+   "stats": {
+    "RANK": 49,
+    "PTS": 1.0,
+    "ELO": 1540,
+    "GP": 3
+   },
+   "person": {
+    "id": "p.charles-paul-nel",
+    "name": {
+     "full": "Charles Paul Nel"
+    },
+    "nationalities": [
+     "ZA"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "RSA - Welgemoed Primary School",
+    "performance": {
+     "rating": 1065,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 50,
    "participantId": "p.aleksandr-gevorgyan",
    "participantType": "person",
    "stats": {
-    "RANK": 44,
+    "RANK": 50,
     "PTS": 1.0,
     "ELO": 1512,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.aleksandr-gevorgyan",
@@ -1264,48 +1470,50 @@
    "extra": {
     "team": "ARM - Mkhitar Sebastatsi Educational Comple",
     "performance": {
-     "rating": 1710,
+     "rating": 1625,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 45,
-   "participantId": "p.lukas-louw",
+   "rank": 51,
+   "participantId": "p.roman-shogdzhiev",
    "participantType": "person",
    "stats": {
-    "RANK": 45,
-    "PTS": 1.0,
-    "ELO": 1418,
+    "RANK": 51,
+    "PTS": 0.5,
+    "ELO": 2484,
     "GP": 1
    },
    "person": {
-    "id": "p.lukas-louw",
+    "id": "p.roman-shogdzhiev",
     "name": {
-     "full": "Lukas Louw"
+     "full": "Roman Shogdzhiev"
     },
+    "birthDate": "2015",
     "nationalities": [
-     "ZA"
+     "XX"
     ],
-    "isCuban": false
+    "isCuban": false,
+    "title": "IM"
    },
    "extra": {
-    "team": "RSA - Welgemoed Primary School",
+    "team": "RUS - Kurchatov School",
     "performance": {
-     "rating": 2295,
+     "rating": 2385,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 46,
+   "rank": 52,
    "participantId": "p.nikolajs-platonovs",
    "participantType": "person",
    "stats": {
-    "RANK": 46,
+    "RANK": 52,
     "PTS": 0.5,
     "ELO": 2236,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.nikolajs-platonovs",
@@ -1321,20 +1529,20 @@
    "extra": {
     "team": "LAT - Riga State Gymnasium No. 1",
     "performance": {
-     "rating": 2115,
+     "rating": 1974,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 47,
+   "rank": 53,
    "participantId": "p.krisjanis-lazars",
    "participantType": "person",
    "stats": {
-    "RANK": 47,
+    "RANK": 53,
     "PTS": 0.0,
     "ELO": 2138,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.krisjanis-lazars",
@@ -1350,46 +1558,17 @@
    "extra": {
     "team": "LAT - Riga State Gymnasium No. 1",
     "performance": {
-     "rating": 1173,
+     "rating": 1185,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 48,
-   "participantId": "p.pavithra-r-v",
-   "participantType": "person",
-   "stats": {
-    "RANK": 48,
-    "PTS": 0.0,
-    "ELO": 2127,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.pavithra-r-v",
-    "name": {
-     "full": "Pavithra R V"
-    },
-    "nationalities": [
-     "IN"
-    ],
-    "isCuban": false,
-    "title": "WFM"
-   },
-   "extra": {
-    "team": "IND - Velammal MHS School",
-    "performance": {
-     "rating": 1469,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 49,
+   "rank": 54,
    "participantId": "p.athvik-m",
    "participantType": "person",
    "stats": {
-    "RANK": 49,
+    "RANK": 54,
     "PTS": 0.0,
     "ELO": 2119,
     "GP": 2
@@ -1413,43 +1592,43 @@
    }
   },
   {
-   "rank": 50,
-   "participantId": "p.pooja-shree-r",
+   "rank": 55,
+   "participantId": "p.mokhinur-xikmatkhonova",
    "participantType": "person",
    "stats": {
-    "RANK": 50,
+    "RANK": 55,
     "PTS": 0.0,
-    "ELO": 2009,
-    "GP": 2
+    "ELO": 1966,
+    "GP": 1
    },
    "person": {
-    "id": "p.pooja-shree-r",
+    "id": "p.mokhinur-xikmatkhonova",
     "name": {
-     "full": "Pooja Shree R"
+     "full": "Mokhinur Xikmatkhonova"
     },
     "nationalities": [
-     "IN"
+     "UZ"
     ],
     "isCuban": false,
     "title": "WCM"
    },
    "extra": {
-    "team": "IND - Velammal MHS School",
+    "team": "UZB - Wisdom School",
     "performance": {
-     "rating": 1108,
+     "rating": 1296,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 51,
+   "rank": 56,
    "participantId": "p.daliya-diaskyzy",
    "participantType": "person",
    "stats": {
-    "RANK": 51,
+    "RANK": 56,
     "PTS": 0.0,
     "ELO": 1854,
-    "GP": 2
+    "GP": 4
    },
    "person": {
     "id": "p.daliya-diaskyzy",
@@ -1464,20 +1643,20 @@
    "extra": {
     "team": "KAZ - Seed School",
     "performance": {
-     "rating": 1427,
+     "rating": 1433,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 52,
+   "rank": 57,
    "participantId": "p.tumukunde-trevor",
    "participantType": "person",
    "stats": {
-    "RANK": 52,
+    "RANK": 57,
     "PTS": 0.0,
     "ELO": 1724,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.tumukunde-trevor",
@@ -1492,20 +1671,20 @@
    "extra": {
     "team": "UGA - Sr. Miriam Duggan Primary School",
     "performance": {
-     "rating": 929,
+     "rating": 1036,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 53,
+   "rank": 58,
    "participantId": "p.tumusiime-elvis",
    "participantType": "person",
    "stats": {
-    "RANK": 53,
+    "RANK": 58,
     "PTS": 0.0,
     "ELO": 1724,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.tumusiime-elvis",
@@ -1518,18 +1697,22 @@
     "isCuban": false
    },
    "extra": {
-    "team": "UGA - Sr. Miriam Duggan Primary School"
+    "team": "UGA - Sr. Miriam Duggan Primary School",
+    "performance": {
+     "rating": 1140,
+     "isUncertain": true
+    }
    }
   },
   {
-   "rank": 54,
+   "rank": 59,
    "participantId": "p.edvards-ladisevs",
    "participantType": "person",
    "stats": {
-    "RANK": 54,
+    "RANK": 59,
     "PTS": 0.0,
     "ELO": 1701,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.edvards-ladisevs",
@@ -1544,17 +1727,17 @@
    "extra": {
     "team": "LAT - Riga State Gymnasium No. 1",
     "performance": {
-     "rating": 1000,
+     "rating": 989,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 55,
+   "rank": 60,
    "participantId": "p.jevgenija-daineko",
    "participantType": "person",
    "stats": {
-    "RANK": 55,
+    "RANK": 60,
     "PTS": 0.0,
     "ELO": 1592,
     "GP": 1
@@ -1578,42 +1761,14 @@
    }
   },
   {
-   "rank": 56,
-   "participantId": "p.schalk-wolf-van-der-merwe",
-   "participantType": "person",
-   "stats": {
-    "RANK": 56,
-    "PTS": 0.0,
-    "ELO": 1566,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.schalk-wolf-van-der-merwe",
-    "name": {
-     "full": "Schalk Wolf Van Der Merwe"
-    },
-    "nationalities": [
-     "ZA"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "RSA - Welgemoed Primary School",
-    "performance": {
-     "rating": 1160,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 57,
+   "rank": 61,
    "participantId": "p.riley-simon",
    "participantType": "person",
    "stats": {
-    "RANK": 57,
+    "RANK": 61,
     "PTS": 0.0,
     "ELO": 1554,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.riley-simon",
@@ -1628,20 +1783,20 @@
    "extra": {
     "team": "RSA - Holy Cross Primary",
     "performance": {
-     "rating": 1093,
+     "rating": 984,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 58,
+   "rank": 62,
    "participantId": "p.luka-nemsitsveridze",
    "participantType": "person",
    "stats": {
-    "RANK": 58,
+    "RANK": 62,
     "PTS": 0.0,
     "ELO": 1549,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.luka-nemsitsveridze",
@@ -1662,14 +1817,14 @@
    }
   },
   {
-   "rank": 59,
+   "rank": 63,
    "participantId": "p.adiaan-vlok",
    "participantType": "person",
    "stats": {
-    "RANK": 59,
+    "RANK": 63,
     "PTS": 0.0,
     "ELO": 1545,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.adiaan-vlok",
@@ -1690,39 +1845,11 @@
    }
   },
   {
-   "rank": 60,
-   "participantId": "p.charles-paul-nel",
-   "participantType": "person",
-   "stats": {
-    "RANK": 60,
-    "PTS": 0.0,
-    "ELO": 1540,
-    "GP": 2
-   },
-   "person": {
-    "id": "p.charles-paul-nel",
-    "name": {
-     "full": "Charles Paul Nel"
-    },
-    "nationalities": [
-     "ZA"
-    ],
-    "isCuban": false
-   },
-   "extra": {
-    "team": "RSA - Welgemoed Primary School",
-    "performance": {
-     "rating": 1065,
-     "isUncertain": true
-    }
-   }
-  },
-  {
-   "rank": 61,
+   "rank": 64,
    "participantId": "p.nathaniel-waithaka",
    "participantType": "person",
    "stats": {
-    "RANK": 61,
+    "RANK": 64,
     "PTS": 0.0,
     "ELO": 1500,
     "GP": 1
@@ -1742,14 +1869,14 @@
    }
   },
   {
-   "rank": 62,
+   "rank": 65,
    "participantId": "p.felipe-brunstein-hauyon",
    "participantType": "person",
    "stats": {
-    "RANK": 62,
+    "RANK": 65,
     "PTS": 0.0,
     "ELO": 1495,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.felipe-brunstein-hauyon",
@@ -1764,20 +1891,20 @@
    "extra": {
     "team": "CHI - Saint Gabriel's School",
     "performance": {
-     "rating": 823,
+     "rating": 819,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 63,
+   "rank": 66,
    "participantId": "p.waweru-patricia-wairimu",
    "participantType": "person",
    "stats": {
-    "RANK": 63,
+    "RANK": 66,
     "PTS": 0.0,
     "ELO": 1493,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.waweru-patricia-wairimu",
@@ -1792,20 +1919,20 @@
    "extra": {
     "team": "KEN - Moi Nyeri Complex Primary School",
     "performance": {
-     "rating": 682,
+     "rating": 663,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 64,
+   "rank": 67,
    "participantId": "p.yinuo-hu",
    "participantType": "person",
    "stats": {
-    "RANK": 64,
+    "RANK": 67,
     "PTS": 0.0,
     "ELO": 1490,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.yinuo-hu",
@@ -1820,20 +1947,48 @@
    "extra": {
     "team": "USA - Harvest Park Middle School",
     "performance": {
-     "rating": 1522,
+     "rating": 1523,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 65,
+   "rank": 68,
+   "participantId": "p.ruyi-hu",
+   "participantType": "person",
+   "stats": {
+    "RANK": 68,
+    "PTS": 0.0,
+    "ELO": 1456,
+    "GP": 1
+   },
+   "person": {
+    "id": "p.ruyi-hu",
+    "name": {
+     "full": "Ruyi Hu"
+    },
+    "nationalities": [
+     "US"
+    ],
+    "isCuban": false
+   },
+   "extra": {
+    "team": "USA - Harvest Park Middle School",
+    "performance": {
+     "rating": 1000,
+     "isUncertain": true
+    }
+   }
+  },
+  {
+   "rank": 69,
    "participantId": "p.tsotne-arsenidze",
    "participantType": "person",
    "stats": {
-    "RANK": 65,
+    "RANK": 69,
     "PTS": 0.0,
     "ELO": 1444,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.tsotne-arsenidze",
@@ -1848,19 +2003,19 @@
    "extra": {
     "team": "GEO - LEPL Georgia, Kutaisi Andria Razmadze P",
     "performance": {
-     "rating": 1564,
+     "rating": 1391,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 66,
+   "rank": 70,
    "participantId": "p.cullen-ahrense",
    "participantType": "person",
    "stats": {
-    "RANK": 66,
+    "RANK": 70,
     "PTS": 0.0,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.cullen-ahrense",
@@ -1875,19 +2030,19 @@
    "extra": {
     "team": "RSA - Holy Cross Primary",
     "performance": {
-     "rating": 847,
+     "rating": 811,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 67,
+   "rank": 71,
    "participantId": "p.kyler-bruntlett",
    "participantType": "person",
    "stats": {
-    "RANK": 67,
+    "RANK": 71,
     "PTS": 0.0,
-    "GP": 1
+    "GP": 2
    },
    "person": {
     "id": "p.kyler-bruntlett",
@@ -1899,19 +2054,19 @@
    "extra": {
     "team": "CAN - Crescent Heights Academy",
     "performance": {
-     "rating": 645,
+     "rating": 663,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 68,
+   "rank": 72,
    "participantId": "p.alexander-pringle",
    "participantType": "person",
    "stats": {
-    "RANK": 68,
+    "RANK": 72,
     "PTS": 0.0,
-    "GP": 2
+    "GP": 3
    },
    "person": {
     "id": "p.alexander-pringle",
@@ -1926,17 +2081,17 @@
    "extra": {
     "team": "RSA - Holy Cross Primary",
     "performance": {
-     "rating": 952,
+     "rating": 841,
      "isUncertain": true
     }
    }
   },
   {
-   "rank": 69,
+   "rank": 73,
    "participantId": "p.albe-retief",
    "participantType": "person",
    "stats": {
-    "RANK": 69,
+    "RANK": 73,
     "PTS": 0.0,
     "GP": 2
    },
@@ -1959,11 +2114,11 @@
    }
   },
   {
-   "rank": 70,
+   "rank": 74,
    "participantId": "p.adela-sun",
    "participantType": "person",
    "stats": {
-    "RANK": 70,
+    "RANK": 74,
     "PTS": 0.0,
     "GP": 1
    },
