@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "type": "standings",
  "id": "soccer.eng-1:2026-27",
- "updatedAt": "2026-12-27T23:51:49Z",
+ "updatedAt": "2026-12-30T02:42:01Z",
  "sources": [
   "espn"
  ],
@@ -39,14 +39,14 @@
      "participantType": "team",
      "rank": 2,
      "stats": {
-      "GP": 17,
+      "GP": 18,
       "W": 10,
-      "D": 4,
+      "D": 5,
       "L": 3,
       "GF": 34,
       "GA": 22,
       "GD": 12,
-      "PTS": 34
+      "PTS": 35
      },
      "extra": {
       "note": {
@@ -60,14 +60,35 @@
      "participantType": "team",
      "rank": 3,
      "stats": {
-      "GP": 17,
+      "GP": 18,
       "W": 10,
-      "D": 3,
+      "D": 4,
       "L": 4,
-      "GF": 36,
-      "GA": 11,
+      "GF": 37,
+      "GA": 12,
       "GD": 25,
-      "PTS": 33
+      "PTS": 34
+     },
+     "extra": {
+      "note": {
+       "text": "Champions League",
+       "color": "#81D6AC"
+      }
+     }
+    },
+    {
+     "participantId": "soccer.leeds-united",
+     "participantType": "team",
+     "rank": 4,
+     "stats": {
+      "GP": 18,
+      "W": 8,
+      "D": 6,
+      "L": 4,
+      "GF": 27,
+      "GA": 14,
+      "GD": 13,
+      "PTS": 30
      },
      "extra": {
       "note": {
@@ -79,7 +100,7 @@
     {
      "participantId": "soccer.liverpool",
      "participantType": "team",
-     "rank": 4,
+     "rank": 5,
      "stats": {
       "GP": 17,
       "W": 8,
@@ -92,15 +113,15 @@
      },
      "extra": {
       "note": {
-       "text": "Champions League",
-       "color": "#81D6AC"
+       "text": "Europa League",
+       "color": "##B5E7CE"
       }
      }
     },
     {
      "participantId": "soccer.aston-villa",
      "participantType": "team",
-     "rank": 5,
+     "rank": 6,
      "stats": {
       "GP": 17,
       "W": 7,
@@ -110,27 +131,6 @@
       "GA": 23,
       "GD": 8,
       "PTS": 28
-     },
-     "extra": {
-      "note": {
-       "text": "Europa League",
-       "color": "##B5E7CE"
-      }
-     }
-    },
-    {
-     "participantId": "soccer.leeds-united",
-     "participantType": "team",
-     "rank": 6,
-     "stats": {
-      "GP": 17,
-      "W": 7,
-      "D": 6,
-      "L": 4,
-      "GF": 22,
-      "GA": 14,
-      "GD": 8,
-      "PTS": 27
      }
     },
     {
@@ -164,24 +164,9 @@
      }
     },
     {
-     "participantId": "soccer.hull-city",
-     "participantType": "team",
-     "rank": 9,
-     "stats": {
-      "GP": 17,
-      "W": 6,
-      "D": 7,
-      "L": 4,
-      "GF": 23,
-      "GA": 17,
-      "GD": 6,
-      "PTS": 25
-     }
-    },
-    {
      "participantId": "soccer.newcastle-united",
      "participantType": "team",
-     "rank": 10,
+     "rank": 9,
      "stats": {
       "GP": 17,
       "W": 7,
@@ -194,18 +179,33 @@
      }
     },
     {
+     "participantId": "soccer.hull-city",
+     "participantType": "team",
+     "rank": 10,
+     "stats": {
+      "GP": 18,
+      "W": 6,
+      "D": 7,
+      "L": 5,
+      "GF": 23,
+      "GA": 22,
+      "GD": 1,
+      "PTS": 25
+     }
+    },
+    {
      "participantId": "soccer.tottenham-hotspur",
      "participantType": "team",
      "rank": 11,
      "stats": {
-      "GP": 17,
+      "GP": 18,
       "W": 6,
-      "D": 5,
+      "D": 6,
       "L": 6,
-      "GF": 18,
-      "GA": 17,
+      "GF": 19,
+      "GA": 18,
       "GD": 1,
-      "PTS": 23
+      "PTS": 24
      }
     },
     {
@@ -224,9 +224,24 @@
      }
     },
     {
-     "participantId": "soccer.nottingham-forest",
+     "participantId": "soccer.everton",
      "participantType": "team",
      "rank": 13,
+     "stats": {
+      "GP": 18,
+      "W": 4,
+      "D": 7,
+      "L": 7,
+      "GF": 18,
+      "GA": 25,
+      "GD": -7,
+      "PTS": 19
+     }
+    },
+    {
+     "participantId": "soccer.nottingham-forest",
+     "participantType": "team",
+     "rank": 14,
      "stats": {
       "GP": 17,
       "W": 4,
@@ -235,21 +250,6 @@
       "GF": 17,
       "GA": 23,
       "GD": -6,
-      "PTS": 18
-     }
-    },
-    {
-     "participantId": "soccer.everton",
-     "participantType": "team",
-     "rank": 14,
-     "stats": {
-      "GP": 17,
-      "W": 4,
-      "D": 6,
-      "L": 7,
-      "GF": 18,
-      "GA": 25,
-      "GD": -7,
       "PTS": 18
      }
     },
