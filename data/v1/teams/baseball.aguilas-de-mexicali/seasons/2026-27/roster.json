@@ -2,14 +2,14 @@
  "schemaVersion": 1,
  "type": "roster",
  "id": "baseball.aguilas-de-mexicali:2026-27",
- "updatedAt": "2026-12-29T16:47:18Z",
+ "updatedAt": "2026-12-31T16:50:05Z",
  "sources": [
   "mlb-statsapi"
  ],
  "teamId": "baseball.aguilas-de-mexicali",
  "competitionId": "baseball.lmp",
  "season": "2026-27",
- "count": 44,
+ "count": 45,
  "groups": [
   {
    "code": "P",
@@ -36,6 +36,24 @@
      }
     },
     {
+     "personId": "p.alain-pena.2003",
+     "number": "18",
+     "position": "P",
+     "role": "player",
+     "status": "Active",
+     "person": {
+      "id": "p.alain-pena.2003",
+      "name": {
+       "full": "Alain Pena",
+       "first": "Alain",
+       "last": "Pena"
+      },
+      "birthDate": "2003-04-10",
+      "isCuban": false,
+      "birthCountry": "MX"
+     }
+    },
+    {
      "personId": "p.gabriel-ponce.1999",
      "number": "29",
      "position": "P",
@@ -51,24 +69,6 @@
       "birthDate": "1999-04-29",
       "isCuban": false,
       "birthCountry": "US"
-     }
-    },
-    {
-     "personId": "p.angel-lopez.2002",
-     "number": "32",
-     "position": "P",
-     "role": "player",
-     "status": "Active",
-     "person": {
-      "id": "p.angel-lopez.2002",
-      "name": {
-       "full": "Angel Lopez",
-       "first": "Angel",
-       "last": "Lopez"
-      },
-      "birthDate": "2002-09-16",
-      "isCuban": false,
-      "birthCountry": "MX"
      }
     },
     {
@@ -162,24 +162,6 @@
      }
     },
     {
-     "personId": "p.sergio-garcia-repper.2004",
-     "number": "64",
-     "position": "P",
-     "role": "player",
-     "status": "Active",
-     "person": {
-      "id": "p.sergio-garcia-repper.2004",
-      "name": {
-       "full": "Sergio Garcia-Repper",
-       "first": "Sergio",
-       "last": "Garcia-Repper"
-      },
-      "birthDate": "2004-04-15",
-      "isCuban": false,
-      "birthCountry": "MX"
-     }
-    },
-    {
      "personId": "p.alonso-becerra.2004",
      "number": "66",
      "position": "P",
@@ -231,6 +213,24 @@
       "birthDate": "1998-04-29",
       "isCuban": false,
       "birthCountry": "DO"
+     }
+    },
+    {
+     "personId": "p.ernesto-zaragoza.1992",
+     "number": "82",
+     "position": "P",
+     "role": "player",
+     "status": "Active",
+     "person": {
+      "id": "p.ernesto-zaragoza.1992",
+      "name": {
+       "full": "Ernesto Zaragoza",
+       "first": "Ernesto",
+       "last": "Zaragoza"
+      },
+      "birthDate": "1992-09-26",
+      "isCuban": false,
+      "birthCountry": "US"
      }
     },
     {
@@ -611,6 +611,19 @@
       "id": "p.roberto-vizcarra",
       "name": {
        "full": "Roberto Vizcarra"
+      },
+      "isCuban": false
+     }
+    },
+    {
+     "personId": "p.javier-colina",
+     "number": "13",
+     "role": "staff",
+     "roleName": "Batting Coach",
+     "person": {
+      "id": "p.javier-colina",
+      "name": {
+       "full": "Javier Colina"
       },
       "isCuban": false
      }
