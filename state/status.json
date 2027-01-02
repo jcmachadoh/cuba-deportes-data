@@ -97,7 +97,7 @@
  },
  "baseball.lbprc:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:41:50Z",
+  "at": "2027-01-02T06:08:04Z",
   "mode": "standings",
   "counts": {
    "teams": 6,
@@ -109,7 +109,7 @@
   },
   "warnings": [],
   "seconds": 0.5,
-  "lastOk": "2027-01-01T23:41:50Z"
+  "lastOk": "2027-01-02T06:08:04Z"
  },
  "baseball.lidom:2021-22": {
   "ok": true,
@@ -193,7 +193,7 @@
  },
  "baseball.lidom:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:41:49Z",
+  "at": "2027-01-02T06:08:03Z",
   "mode": "standings",
   "counts": {
    "teams": 6,
@@ -204,8 +204,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.4,
-  "lastOk": "2027-01-01T23:41:49Z"
+  "seconds": 0.3,
+  "lastOk": "2027-01-02T06:08:03Z"
  },
  "baseball.lmb:2021": {
   "ok": true,
@@ -385,7 +385,7 @@
  },
  "baseball.lmp:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:41:50Z",
+  "at": "2027-01-02T06:08:04Z",
   "mode": "standings",
   "counts": {
    "teams": 10,
@@ -397,7 +397,7 @@
   },
   "warnings": [],
   "seconds": 0.5,
-  "lastOk": "2027-01-01T23:41:50Z"
+  "lastOk": "2027-01-02T06:08:04Z"
  },
  "baseball.lpb-colombia:2025-26": {
   "ok": false,
@@ -408,7 +408,7 @@
  },
  "baseball.lpb-colombia:2026-27": {
   "ok": false,
-  "at": "2027-01-01T23:42:41Z",
+  "at": "2027-01-02T06:08:55Z",
   "mode": "standings",
   "error": "HttpError: HTTP 0 https://www.lpbcol.com.co/posiciones/ HTTPSConnectionPool(host='www.lpbcol.com.co', port=443): Max retries exceeded with url: /posiciones/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.lpbcol.com.co', port=443): Failed to resolve 'www.lpbcol.com.co' ([Errno -2] Name or service not known)\"))"
  },
@@ -494,7 +494,7 @@
  },
  "baseball.lvbp:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:41:49Z",
+  "at": "2027-01-02T06:08:03Z",
   "mode": "standings",
   "counts": {
    "teams": 8,
@@ -506,7 +506,7 @@
   },
   "warnings": [],
   "seconds": 0.5,
-  "lastOk": "2027-01-01T23:41:49Z"
+  "lastOk": "2027-01-02T06:08:03Z"
  },
  "baseball.mlb:2021": {
   "ok": true,
@@ -750,7 +750,7 @@
  },
  "baseball.serie-del-caribe:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:41:51Z",
+  "at": "2027-01-02T06:08:05Z",
   "mode": "standings",
   "counts": {
    "teams": 5,
@@ -761,15 +761,24 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.4,
-  "lastOk": "2027-01-01T23:41:51Z"
+  "seconds": 0.5,
+  "lastOk": "2027-01-02T06:08:05Z"
  },
  "baseball.snb:2026-27": {
-  "ok": false,
-  "at": "2027-01-01T23:41:48Z",
+  "ok": true,
+  "at": "2027-01-02T06:08:02Z",
   "mode": "standings",
-  "error": "HttpError: HTTP 0 https://www.beisbolcubano.cu/estadisticas/posiciones HTTPSConnectionPool(host='www.beisbolcubano.cu', port=443): Max retries exceeded with url: /estadisticas/posiciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.beisbolcubano.cu', port=443) at 0x7fc6635f86b0>, 'Connection to www.beisbolcubano.cu timed out. (connect timeout=60.0)'))",
-  "lastOk": "2027-01-01T16:41:08Z"
+  "counts": {
+   "teams": 16,
+   "persons": 0,
+   "rosters": 0,
+   "standings": 16,
+   "rankings": 0,
+   "events": 0
+  },
+  "warnings": [],
+  "seconds": 2.6,
+  "lastOk": "2027-01-02T06:08:02Z"
  },
  "boxing.wbc:2026": {
   "ok": true,
@@ -789,7 +798,7 @@
  },
  "boxing.wbc:2027": {
   "ok": true,
-  "at": "2027-01-01T23:43:59Z",
+  "at": "2027-01-02T06:10:12Z",
   "mode": "standings",
   "counts": {
    "teams": 0,
@@ -801,7 +810,7 @@
   },
   "warnings": [],
   "seconds": 66.3,
-  "lastOk": "2027-01-01T23:43:59Z"
+  "lastOk": "2027-01-02T06:10:12Z"
  },
  "chess.capablanca:2026": {
   "ok": true,
@@ -837,7 +846,7 @@
  },
  "chess.elite-broadcasts:2027": {
   "ok": true,
-  "at": "2027-01-02T00:10:04Z",
+  "at": "2027-01-02T06:32:16Z",
   "mode": "standings",
   "counts": {
    "teams": 0,
@@ -847,11 +856,9 @@
    "rankings": 0,
    "events": 3
   },
-  "warnings": [
-   "tour 7xJ1L23Z: HTTP 429 https://lichess.org/api/broadcast/7xJ1L23Z agotados los reintentos"
-  ],
-  "seconds": 263.0,
-  "lastOk": "2027-01-02T00:10:04Z"
+  "warnings": [],
+  "seconds": 21.3,
+  "lastOk": "2027-01-02T06:32:16Z"
  },
  "chess.fide-cuba:2026": {
   "ok": false,
@@ -862,9 +869,9 @@
  },
  "chess.fide-cuba:2027": {
   "ok": false,
-  "at": "2027-01-02T00:05:40Z",
+  "at": "2027-01-02T06:31:54Z",
   "mode": "standings",
-  "error": "HttpError: HTTP 0 https://ratings.fide.com/download/standard_rating_list_xml.zip HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7fc6602d1f70>, 'Connection to ratings.fide.com timed out. (connect timeout=120.0)'))"
+  "error": "HttpError: HTTP 0 https://ratings.fide.com/download/standard_rating_list_xml.zip HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /download/standard_rating_list_xml.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7fc25d936e10>, 'Connection to ratings.fide.com timed out. (connect timeout=120.0)'))"
  },
  "chess.fide-ranking:2026": {
   "ok": false,
@@ -875,9 +882,9 @@
  },
  "chess.fide-ranking:2027": {
   "ok": false,
-  "at": "2027-01-01T23:54:49Z",
+  "at": "2027-01-02T06:21:03Z",
   "mode": "standings",
-  "error": "HttpError: HTTP 0 https://ratings.fide.com/a_top.php?list=open HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /a_top.php?list=open (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7fc65fc178f0>, 'Connection to ratings.fide.com timed out. (connect timeout=120.0)'))"
+  "error": "HttpError: HTTP 0 https://ratings.fide.com/a_top.php?list=open HTTPSConnectionPool(host='ratings.fide.com', port=443): Max retries exceeded with url: /a_top.php?list=open (Caused by ConnectTimeoutError(<HTTPSConnection(host='ratings.fide.com', port=443) at 0x7fc25db72b70>, 'Connection to ratings.fide.com timed out. (connect timeout=120.0)'))"
  },
  "mma.ufc:2026": {
   "ok": true,
@@ -897,7 +904,7 @@
  },
  "mma.ufc:2027": {
   "ok": true,
-  "at": "2027-01-01T23:42:52Z",
+  "at": "2027-01-02T06:09:05Z",
   "mode": "standings",
   "counts": {
    "teams": 0,
@@ -908,8 +915,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.3,
-  "lastOk": "2027-01-01T23:42:52Z"
+  "seconds": 0.2,
+  "lastOk": "2027-01-02T06:09:05Z"
  },
  "soccer.arg-1:2026": {
   "ok": true,
@@ -929,7 +936,7 @@
  },
  "soccer.arg-1:2027": {
   "ok": true,
-  "at": "2027-01-01T23:42:50Z",
+  "at": "2027-01-02T06:09:03Z",
   "mode": "standings",
   "counts": {
    "teams": 30,
@@ -940,8 +947,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.8,
-  "lastOk": "2027-01-01T23:42:50Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:09:03Z"
  },
  "soccer.bol-1:2026": {
   "ok": true,
@@ -1009,7 +1016,7 @@
  },
  "soccer.col-1:2027": {
   "ok": true,
-  "at": "2027-01-01T23:42:50Z",
+  "at": "2027-01-02T06:09:04Z",
   "mode": "standings",
   "counts": {
    "teams": 20,
@@ -1021,7 +1028,7 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:50Z"
+  "lastOk": "2027-01-02T06:09:04Z"
  },
  "soccer.concacaf-champions:2026": {
   "ok": true,
@@ -1057,7 +1064,7 @@
  },
  "soccer.eng-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:41Z",
+  "at": "2027-01-02T06:08:55Z",
   "mode": "standings",
   "counts": {
    "teams": 20,
@@ -1069,11 +1076,11 @@
   },
   "warnings": [],
   "seconds": 0.4,
-  "lastOk": "2027-01-01T23:42:41Z"
+  "lastOk": "2027-01-02T06:08:55Z"
  },
  "soccer.esp-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:42Z",
+  "at": "2027-01-02T06:08:56Z",
   "mode": "standings",
   "counts": {
    "teams": 20,
@@ -1085,11 +1092,11 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:42Z"
+  "lastOk": "2027-01-02T06:08:56Z"
  },
  "soccer.fra-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:45Z",
+  "at": "2027-01-02T06:08:58Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1100,12 +1107,12 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.8,
-  "lastOk": "2027-01-01T23:42:45Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:08:58Z"
  },
  "soccer.ger-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:44Z",
+  "at": "2027-01-02T06:08:57Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1116,12 +1123,12 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 1.2,
-  "lastOk": "2027-01-01T23:42:44Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:08:57Z"
  },
  "soccer.ita-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:43Z",
+  "at": "2027-01-02T06:08:57Z",
   "mode": "standings",
   "counts": {
    "teams": 20,
@@ -1132,8 +1139,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.8,
-  "lastOk": "2027-01-01T23:42:43Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:08:57Z"
  },
  "soccer.libertadores:2026": {
   "ok": true,
@@ -1153,7 +1160,7 @@
  },
  "soccer.mex-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:49Z",
+  "at": "2027-01-02T06:09:02Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1165,11 +1172,11 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:49Z"
+  "lastOk": "2027-01-02T06:09:02Z"
  },
  "soccer.ned-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:46Z",
+  "at": "2027-01-02T06:08:59Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1181,7 +1188,7 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:46Z"
+  "lastOk": "2027-01-02T06:08:59Z"
  },
  "soccer.par-1:2026": {
   "ok": true,
@@ -1201,7 +1208,7 @@
  },
  "soccer.par-1:2027": {
   "ok": true,
-  "at": "2027-01-01T23:42:51Z",
+  "at": "2027-01-02T06:09:04Z",
   "mode": "standings",
   "counts": {
    "teams": 12,
@@ -1213,7 +1220,7 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:51Z"
+  "lastOk": "2027-01-02T06:09:04Z"
  },
  "soccer.per-1:2026": {
   "ok": true,
@@ -1233,7 +1240,7 @@
  },
  "soccer.por-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:45Z",
+  "at": "2027-01-02T06:08:59Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1244,8 +1251,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.6,
-  "lastOk": "2027-01-01T23:42:45Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:08:59Z"
  },
  "soccer.sudamericana:2026": {
   "ok": true,
@@ -1265,7 +1272,7 @@
  },
  "soccer.tur-1:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:47Z",
+  "at": "2027-01-02T06:09:00Z",
   "mode": "standings",
   "counts": {
    "teams": 18,
@@ -1277,11 +1284,11 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:47Z"
+  "lastOk": "2027-01-02T06:09:00Z"
  },
  "soccer.uefa-champions:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:47Z",
+  "at": "2027-01-02T06:09:01Z",
   "mode": "standings",
   "counts": {
    "teams": 36,
@@ -1293,11 +1300,11 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:47Z"
+  "lastOk": "2027-01-02T06:09:01Z"
  },
  "soccer.uefa-europa:2026-27": {
   "ok": true,
-  "at": "2027-01-01T23:42:48Z",
+  "at": "2027-01-02T06:09:01Z",
   "mode": "standings",
   "counts": {
    "teams": 36,
@@ -1309,7 +1316,7 @@
   },
   "warnings": [],
   "seconds": 0.7,
-  "lastOk": "2027-01-01T23:42:48Z"
+  "lastOk": "2027-01-02T06:09:01Z"
  },
  "soccer.uru-1:2026": {
   "ok": true,
@@ -1361,7 +1368,7 @@
  },
  "soccer.ven-1:2027": {
   "ok": true,
-  "at": "2027-01-01T23:42:52Z",
+  "at": "2027-01-02T06:09:05Z",
   "mode": "standings",
   "counts": {
    "teams": 12,
@@ -1372,8 +1379,8 @@
    "events": 0
   },
   "warnings": [],
-  "seconds": 0.6,
-  "lastOk": "2027-01-01T23:42:52Z"
+  "seconds": 0.7,
+  "lastOk": "2027-01-02T06:09:05Z"
  },
  "volleyball.superlega:2023-24": {
   "ok": true,
@@ -1425,7 +1432,7 @@
  },
  "volleyball.superlega:2026-27": {
   "ok": false,
-  "at": "2027-01-01T23:42:52Z",
+  "at": "2027-01-02T06:09:05Z",
   "mode": "standings",
   "error": "HttpError: HTTP 403 https://www.legavolley.it/classifica/?Anno=2026&IdCampionato=999",
   "lastOk": "2026-12-26T15:20:07Z"
